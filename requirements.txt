@@ -1,0 +1,5 @@
+# Dependências propostas; versões a validar
+pyserial
+numpy
+pandas
+matplotlib

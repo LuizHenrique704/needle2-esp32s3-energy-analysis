@@ -1,0 +1,1 @@
+Base congelada original, preservada byte a byte. Manifesto original refere-se ao projeto de origem; alguns caminhos históricos não foram copiados. SHA-256 da base: becf137d69b5eb39ad727f10be70b48672d2909d75a1c1563617e53f5a5fda18

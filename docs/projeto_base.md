@@ -1,0 +1,2 @@
+# Proveniência
+Snapshot: colmeia-embarcada-publicacao-pt16.zip. PT-16 físico: 36 frases, uma execução, max_new=96, think=false, timeout 240 s, sem execução física de ferramentas. Novo estudo: 180 frases, três repetições. Firmware exato da coleta histórica não estabelecido. Motor externo: https://github.com/andrisgauracs/needle-2-esp32 ; commit de referência 61cafad7014a5664bb3ffd5f0c457ce5aa6598ae. Modelo externo SHA-256 b43aabfcaf1a6db6acf488076eab71d823c08697c7af4521fc1d174b60ede5ba. Licenças e autorização pendentes.

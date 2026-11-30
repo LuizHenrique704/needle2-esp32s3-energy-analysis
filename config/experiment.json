@@ -1,0 +1,26 @@
+{
+  "experiment": "needle2_energy_analysis",
+  "platform": "esp32s3",
+  "model": "needle2.cact",
+  "dataset": {
+    "version": "1.0.0",
+    "total_cases": 180,
+    "path": "dataset/frozen/colmeia-needle2-sintetico-v1-homologado.json"
+  },
+  "inference": {
+    "max_new": 96,
+    "think": false,
+    "timeout_per_case_seconds": 240,
+    "physical_tool_execution": false
+  },
+  "experiment_config": {
+    "repetitions_per_category": 3,
+    "categories": [
+      "diretos",
+      "variacoes_fala",
+      "parametro_implicito",
+      "ambiguos",
+      "fora_escopo"
+    ]
+  }
+}

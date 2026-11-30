@@ -1,0 +1,7 @@
+{
+  "sensor_model": null,
+  "sampling_rate_hz": null,
+  "serial_inference": null,
+  "serial_monitor": null,
+  "measurement_boundary": "alimentacao da placa sob teste"
+}

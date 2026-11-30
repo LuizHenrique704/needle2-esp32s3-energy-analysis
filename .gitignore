@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.cact
+build/
+sdkconfig
+.env

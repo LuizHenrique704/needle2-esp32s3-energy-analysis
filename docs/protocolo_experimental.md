@@ -1,0 +1,2 @@
+# Protocolo (proposta)
+Medir alimentação da placa sob teste separadamente do monitor. Registrar tensão, corrente, tempo, marcadores de início e fim, saídas e tokens. Medir baseline ocioso. Integrar potência ao longo do tempo por inferência. Comparar energia média por frase e variabilidade por categoria; preservar falhas. Definir antes da coleta: calibração, taxa amostral, ordem das rodadas, reset de contexto, aquecimento, critérios de exclusão e sincronização. Não confundir energia por categoria (tamanhos diferentes) com energia por inferência.
