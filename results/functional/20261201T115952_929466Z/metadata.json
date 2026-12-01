@@ -1,0 +1,16 @@
+{
+  "mode": "piloto",
+  "category": null,
+  "repetitions": 1,
+  "planned": 5,
+  "port": "/dev/ttyUSB0",
+  "baud": 115200,
+  "think": false,
+  "dataset_sha256": "becf137d69b5eb39ad727f10be70b48672d2909d75a1c1563617e53f5a5fda18",
+  "start_utc": "2026-12-01T11:59:52.929650+00:00",
+  "status": "aborted",
+  "energy_measured": false,
+  "failure": "device reports readiness to read but returned no data (device disconnected or multiple access on port?)",
+  "end_utc": "2026-12-01T12:02:15.517836+00:00",
+  "completed": 0
+}
