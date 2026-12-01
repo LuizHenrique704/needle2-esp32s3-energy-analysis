@@ -1,0 +1,15 @@
+{
+  "mode": "piloto",
+  "category": null,
+  "repetitions": 1,
+  "planned": 5,
+  "port": "/dev/ttyUSB0",
+  "baud": 115200,
+  "think": false,
+  "dataset_sha256": "becf137d69b5eb39ad727f10be70b48672d2909d75a1c1563617e53f5a5fda18",
+  "start_utc": "2026-12-01T12:04:19.501638+00:00",
+  "status": "completed",
+  "energy_measured": false,
+  "end_utc": "2026-12-01T12:09:22.344765+00:00",
+  "completed": 5
+}

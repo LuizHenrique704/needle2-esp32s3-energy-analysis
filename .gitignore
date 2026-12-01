@@ -1,6 +1,27 @@
+# Python
 __pycache__/
+*.pyc
 .venv/
+.env
+
+# Dependencias externas
+/external/
+
+# Pesos dos modelos
+/models/
 *.cact
+
+# ESP-IDF
 build/
 sdkconfig
-.env
+sdkconfig.old
+sdkconfig.uart.bak
+build.log
+managed_components/
+
+# Editores
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
