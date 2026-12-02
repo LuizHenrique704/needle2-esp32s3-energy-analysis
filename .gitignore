@@ -1,27 +1,14 @@
+# Build do monitor energetico
+/firmware/energy_monitor/build/
+/firmware/energy_monitor/sdkconfig
+/firmware/energy_monitor/sdkconfig.old
+/firmware/energy_monitor/build.log
+/firmware/energy_monitor/managed_components/
+
 # Python
 __pycache__/
 *.pyc
 .venv/
-.env
 
-# Dependencias externas
-/external/
-
-# Pesos dos modelos
-/models/
-*.cact
-
-# ESP-IDF
-build/
-sdkconfig
-sdkconfig.old
-sdkconfig.uart.bak
-build.log
-managed_components/
-
-# Editores
-.vscode/
-.idea/
-
-# Jupyter
-.ipynb_checkpoints/
+# Coletas piloto
+/results/energy_pilot/

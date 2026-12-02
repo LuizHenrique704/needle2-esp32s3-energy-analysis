@@ -14,7 +14,7 @@
     "physical_tool_execution": false
   },
   "experiment_config": {
-    "repetitions_per_category": 3,
+    "repetitions_per_category": 5,
     "categories": [
       "diretos",
       "variacoes_fala",
