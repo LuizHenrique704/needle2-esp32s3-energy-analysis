@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/CMakeFiles/bootloader
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/CMakeFiles/bootloader.rule
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/CMakeFiles/bootloader-complete.rule
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

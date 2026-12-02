@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

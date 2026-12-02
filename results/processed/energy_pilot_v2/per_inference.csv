@@ -1,0 +1,3 @@
+category,repetition,id,outcome,status,duration_s,energy_j,mean_power_mw,baseline_mw,net_energy_j,measurement_valid,reason,run
+diretos,1,37,correct,completed,32.512274276,16.363751302173938,503.30995498070644,227.4350424662674,8.969320821536945,True,,results/energy_pilot/diretos/R01/20261202T120959_628640Z
+diretos,1,38,correct,completed,48.025035135,24.231090430430164,504.55122754862634,227.4350424662674,13.308514525057456,True,,results/energy_pilot/diretos/R01/20261202T120959_628640Z

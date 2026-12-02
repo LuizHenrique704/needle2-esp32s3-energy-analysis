@@ -1,0 +1,510 @@
+Command: /home/luiz/.espressif/python_env/idf5.5_py3.14_env/bin/python /home/luiz/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/needle_demo.elf /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader/bootloader.elf -m '/home/luiz/.espressif/python_env/idf5.5_py3.14_env/bin/python' '/home/luiz/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+[0;32mI (104) esp_image: segment 1: paddr=0001b4dc vaddr=3fc97500 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x28 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4200e71e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1710
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x31d4
+entry 0x403c894c
+[0;32mI (24) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 30 2026 10:50:59[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.4[0m
+[0;32mI (31) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (35) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (39) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (47) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (73) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (80) boot:  3 model            Unknown data     01 40 00210000 00d20000[0m
+[0;32mI (86) boot: End of partition table[0m
+[0;32mI (90) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0b4b4h ( 46260) map[0m
+[0;32mI (104) esp_image: segment 1: paddr=0001b4dc vaddr=3fc97500 size=02e68h ( 11880) load[0m
+[0;32mI (107) esp_image: segment 2: paddr=0001e34c vaddr=40378000 size=01ccch (  7372) load[0m
+[0;32mI (113) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=233a0h (144288) map[0m
+[0;32mI (141) esp_image: segment 4: paddr=000433c8 vaddr=40379ccc size=0d7b8h ( 55224) load[0m
+[0;32mI (152) esp_image: segment 5: paddr=00050b88 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (158) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (159) boot: Disabling RNG early entropy source...[0m
+[0;32mI (170) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (170) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (170) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (172) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (176) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (181) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (185) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (190) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (195) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (199) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (204) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (209) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (213) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (217) esp_psram: Speed: 80MHz[0m
+[0;32mI (220) cpu_start: Multicore app[0m
+[0;32mI (508) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (516) cpu_start: Pro cpu start user code[0m
+[0;32mI (516) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (517) app_init: Application information:[0m
+[0;32mI (517) app_init: Project name:     needle_demo[0m
+[0;32mI (521) app_init: App version:      8d0d2fc[0m
+[0;32mI (525) app_init: Compile time:     Nov 30 2026 10:50:54[0m
+[0;32mI (530) app_init: ELF file SHA256:  725bb9f11...[0m
+[0;32mI (534) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (538) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (542) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (546) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (549) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (556) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM[0m
+[0;32mI (561) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (566) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (571) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (578) spi_flash: detected chip: boya[0m
+[0;32mI (581) spi_flash: flash io: qio[0m
+[0;32mI (584) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (590) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (597) main_task: Started on CPU0[0m
+[0;32mI (600) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (608) main_task: Calling app_main()[0m
+EVT mapped partition=13762560 bytes at 0x3c840000
+EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979
+EVT priming tokens=205 (one-time; every later request reuses this)
+EVT priming 8/205  4%  elapsed=4s  eta=94s
+EVT priming 16/205  8%  elapsed=8s  eta=89s
+EVT priming 24/205  12%  elapsed=11s  eta=86s
+EVT priming 32/205  16%  elapsed=15s  eta=82s
+EVT priming 40/205  20%  elapsed=19s  eta=79s
+EVT priming 48/205  23%  elapsed=23s  eta=76s
+EVT priming 56/205  27%  elapsed=27s  eta=72s
+EVT priming 64/205  31%  elapsed=31s  eta=69s
+EVT priming 72/205  35%  elapsed=35s  eta=65s
+EVT priming 80/205  39%  elapsed=40s  eta=62s
+EVT priming 88/205  43%  elapsed=44s  eta=58s
+EVT priming 96/205  47%  elapsed=48s  eta=55s
+EVT priming 104/205  51%  elapsed=52s  eta=51s
+EVT priming 112/205  55%  elapsed=57s  eta=47s
+EVT priming 120/205  59%  elapsed=61s  eta=43s
+EVT priming 128/205  62%  elapsed=66s  eta=40s
+EVT priming 136/205  66%  elapsed=71s  eta=36s
+EVT priming 144/205  70%  elapsed=75s  eta=32s
+EVT priming 152/205  74%  elapsed=80s  eta=28s
+EVT priming 160/205  78%  elapsed=85s  eta=24s
+EVT priming 168/205  82%  elapsed=90s  eta=20s
+EVT priming 176/205  86%  elapsed=95s  eta=16s
+EVT priming 184/205  90%  elapsed=100s  eta=11s
+EVT priming 192/205  94%  elapsed=106s  eta=7s
+EVT priming 200/205  98%  elapsed=111s  eta=3s
+EVT priming 205/205  100%  elapsed=114s  eta=0s
+KV_DIAG phase=after_snapshot pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS
+EVT prefix tokens=205 ms=114370 sink=192 (cached for all requests)
+EVT bench tokens=6 ms=4090 ms_per_tok=682 tps=1.467
+
+EVT ==================================================
+EVT  READY - type a request and press enter
+EVT  e.g. "Qual e o status da colmeia 5?"
+EVT  commands: !think (toggle reasoning; default=0)
+EVT ==================================================
+
+[0;32mI (505) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (513) cpu_start: Pro cpu start user code[0m
+[0;32mI (513) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (513) app_init: Application information:[0m
+[0;32mI (514) app_init: Project name:     needle_demo[0m
+[0;32mI (518) app_init: App version:      8d0d2fc[0m
+[0;32mI (522) app_init: Compile time:     Nov 30 2026 10:50:54[0m
+[0;32mI (527) app_init: ELF file SHA256:  725bb9f11...[0m
+[0;32mI (531) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (535) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (538) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (542) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (546) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (553) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM[0m
+[0;32mI (558) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (563) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (568) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (575) spi_flash: detected chip: boya[0m
+[0;32mI (578) spi_flash: flash io: qio[0m
+[0;32mI (581) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (587) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (594) main_task: Started on CPU0[0m
+[0;32mI (597) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (605) main_task: Calling app_main()[0m
+EVT mapped partition=13762560 bytes at 0x3c840000
+EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979
+EVT priming tokens=205 (one-time; every later request reuses this)
+EVT priming 8/205  4%  elapsed=4s  eta=94s
+EVT priming 16/205  8%  elapsed=8s  eta=89s
+EVT priming 24/205  12%  elapsed=11s  eta=86s
+EVT priming 32/205  16%  elapsed=15s  eta=82s
+EVT priming 40/205  20%  elapsed=19s  eta=79s
+EVT priming 48/205  23%  elapsed=23s  eta=76s
+EVT priming 56/205  27%  elapsed=27s  eta=72s
+EVT priming 64/205  31%  elapsed=31s  eta=69s
+EVT priming 72/205  35%  elapsed=35s  eta=65s
+EVT priming 80/205  39%  elapsed=39s  eta=62s
+EVT priming 88/205  43%  elapsed=44s  eta=58s
+EVT priming 96/205  47%  elapsed=48s  eta=55s
+EVT priming 104/205  51%  elapsed=52s  eta=51s
+EVT priming 112/205  55%  elapsed=57s  eta=47s
+EVT priming 120/205  59%  elapsed=61s  eta=43s
+EVT priming 128/205  62%  elapsed=66s  eta=40s
+EVT priming 136/205  66%  elapsed=71s  eta=36s
+EVT priming 144/205  70%  elapsed=75s  eta=32s
+EVT priming 152/205  74%  elapsed=80s  eta=28s
+EVT priming 160/205  78%  elapsed=85s  eta=24s
+EVT priming 168/205  82%  elapsed=90s  eta=20s
+EVT priming 176/205  86%  elapsed=95s  eta=16s
+EVT priming 184/205  90%  elapsed=100s  eta=11s
+EVT priming 192/205  94%  elapsed=106s  eta=7s
+EVT priming 200/205  98%  elapsed=111s  eta=3s
+EVT priming 205/205  100%  elapsed=114s  eta=0s
+KV_DIAG phase=after_snapshot pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS
+EVT prefix tokens=205 ms=114255 sink=192 (cached for all requests)
+EVT bench tokens=6 ms=4083 ms_per_tok=680 tps=1.470
+
+EVT ==================================================
+EVT  READY - type a request and press enter
+EVT  e.g. "Qual e o status da colmeia 5?"
+EVT  commands: !think (toggle reasoning; default=0)
+EVT ==================================================
+
+[0;32mI (505) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (513) cpu_start: Pro cpu start user code[0m
+[0;32mI (513) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (513) app_init: Application information:[0m
+[0;32mI (514) app_init: Project name:     needle_demo[0m
+[0;32mI (518) app_init: App version:      8d0d2fc[0m
+[0;32mI (522) app_init: Compile time:     Nov 30 2026 10:50:54[0m
+[0;32mI (527) app_init: ELF file SHA256:  725bb9f11...[0m
+[0;32mI (531) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (535) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (538) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (542) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (546) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (553) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM[0m
+[0;32mI (558) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (563) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (568) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (575) spi_flash: detected chip: boya[0m
+[0;32mI (578) spi_flash: flash io: qio[0m
+[0;32mI (581) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (587) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (594) main_task: Started on CPU0[0m
+[0;32mI (597) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (605) main_task: Calling app_main()[0m
+EVT mapped partition=13762560 bytes at 0x3c840000
+EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979
+EVT priming tokens=205 (one-time; every later request reuses this)
+EVT priming 8/205  4%  elapsed=4s  eta=94s
+EVT priming 16/205  8%  elapsed=8s  eta=89s
+EVT priming 24/205  12%  elapsed=11s  eta=86s
+EVT priming 32/205  16%  elapsed=15s  eta=82s
+EVT priming 40/205  20%  elapsed=19s  eta=79s
+EVT priming 48/205  23%  elapsed=23s  eta=76s
+EVT priming 56/205  27%  elapsed=27s  eta=72s
+EVT priming 64/205  31%  elapsed=31s  eta=69s
+EVT priming 72/205  35%  elapsed=35s  eta=65s
+EVT priming 80/205  39%  elapsed=39s  eta=62s
+EVT priming 88/205  43%  elapsed=44s  eta=58s
+EVT priming 96/205  47%  elapsed=48s  eta=55s
+EVT priming 104/205  51%  elapsed=52s  eta=51s
+EVT priming 112/205  55%  elapsed=57s  eta=47s
+EVT priming 120/205  59%  elapsed=61s  eta=43s
+EVT priming 128/205  62%  elapsed=66s  eta=40s
+EVT priming 136/205  66%  elapsed=71s  eta=36s
+EVT priming 144/205  70%  elapsed=75s  eta=32s
+EVT priming 152/205  74%  elapsed=80s  eta=28s
+EVT priming 160/205  78%  elapsed=85s  eta=24s
+EVT priming 168/205  82%  elapsed=90s  eta=20s
+EVT priming 176/205  86%  elapsed=95s  eta=16s
+EVT priming 184/205  90%  elapsed=100s  eta=11s
+EVT priming 192/205  94%  elapsed=106s  eta=7s
+EVT priming 200/205  98%  elapsed=111s  eta=3s
+EVT priming 205/205  100%  elapsed=114s  eta=0s
+KV_DIAG phase=after_snapshot pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS
+EVT prefix tokens=205 ms=114254 sink=192 (cached for all requests)
+EVT bench tokens=6 ms=4083 ms_per_tok=681 tps=1.469
+
+EVT ==================================================
+EVT  READY - type a request and press enter
+EVT  e.g. "Qual e o status da colmeia 5?"
+EVT  commands: !think (toggle reasoning; default=0)
+EVT ==================================================
+
+EVT mapped partition=13762560 bytes at 0x3c840000
+EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979
+EVT priming tokens=205 (one-time; every later request reuses this)
+EVT priming 8/205  4%  elapsed=4s  eta=94s
+EVT priming 16/205  8%  elapsed=8s  eta=89s
+EVT priming 24/205  12%  elapsed=11s  eta=86s
+EVT priming 32/205  16%  elapsed=15s  eta=82s
+EVT priming 40/205  20%  elapsed=19s  eta=79s
+EVT priming 48/205  23%  elapsed=23s  eta=76s
+EVT priming 56/205  27%  elapsed=27s  eta=72s
+EVT priming 64/205  31%  elapsed=31s  eta=69s
+EVT priming 72/205  35%  elapsed=35s  eta=65s
+EVT priming 80/205  39%  elapsed=39s  eta=62s
+EVT priming 88/205  43%  elapsed=44s  eta=58s
+EVT priming 96/205  47%  elapsed=48s  eta=55s
+EVT priming 104/205  51%  elapsed=52s  eta=51s
+EVT priming 112/205  55%  elapsed=57s  eta=47s
+EVT priming 120/205  59%  elapsed=61s  eta=43s
+EVT priming 128/205  62%  elapsed=66s  eta=40s
+EVT priming 136/205  66%  elapsed=71s  eta=36s
+EVT priming 144/205  70%  elapsed=75s  eta=32s
+EVT priming 152/205  74%  elapsed=80s  eta=28s
+EVT priming 160/205  78%  elapsed=85s  eta=24s
+EVT priming 168/205  82%  elapsed=90s  eta=20s
+EVT priming 176/205  86%  elapsed=95s  eta=16s
+EVT priming 184/205  90%  elapsed=100s  eta=11s
+EVT priming 192/205  94%  elapsed=106s  eta=7s
+EVT priming 200/205  98%  elapsed=111s  eta=3s
+EVT priming 205/205  100%  elapsed=114s  eta=0s
+KV_DIAG phase=after_snapshot pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS
+EVT prefix tokens=205 ms=114254 sink=192 (cached for all requests)
+EVT bench tokens=6 ms=4084 ms_per_tok=681 tps=1.469
+
+EVT ==================================================
+EVT  READY - type a request and press enter
+EVT  e.g. "Qual e o status da colmeia 5?"
+EVT  commands: !think (toggle reasoning; default=0)
+EVT ==================================================
+
+Executing action: flash
+Running ninja in directory /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build
+Executing "ninja flash"...
+[1/5] cd /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/esp-idf/esptool_py && /home/luiz/.espressif/python_env/idf5.5_py3.14_env/bin/python /home/luiz/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/partition_table/partition-table.bin /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/needle_demo.bin
+needle_demo.bin binary size 0x40bd0 bytes. Smallest app partition is 0x200000 bytes. 0x1bf430 bytes (87%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader/esp-idf/esptool_py && /home/luiz/.espressif/python_env/idf5.5_py3.14_env/bin/python /home/luiz/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/bootloader/bootloader.bin
+Bootloader binary size 0x5800 bytes. 0x2800 bytes (31%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] cd /home/luiz/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/luiz/esp/esp-idf -D "SERIAL_TOOL=/home/luiz/.espressif/python_env/idf5.5_py3.14_env/bin/python;;/home/luiz/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build -P /home/luiz/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s3 -p /dev/ttyACM0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x10000 needle_demo.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.14.0
+Serial port /dev/ttyACM0
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: 28:84:85:65:3f:cc
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x00050fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 22528 bytes to 14316...
+Writing at 0x00000000... (100 %)
+Wrote 22528 bytes (14316 compressed) at 0x00000000 in 0.4 seconds (effective 504.0 kbit/s)...
+Hash of data verified.
+Compressed 265168 bytes to 150554...
+Writing at 0x00010000... (10 %)
+Writing at 0x0001b744... (20 %)
+Writing at 0x00023286... (30 %)
+Writing at 0x00028f93... (40 %)
+Writing at 0x0002e2b8... (50 %)
+Writing at 0x000337f9... (60 %)
+Writing at 0x0003c231... (70 %)
+Writing at 0x00043cea... (80 %)
+Writing at 0x00049721... (90 %)
+Writing at 0x0004f438... (100 %)
+Wrote 265168 bytes (150554 compressed) at 0x00010000 in 2.5 seconds (effective 839.9 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 120...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (120 compressed) at 0x00008000 in 0.0 seconds (effective 719.4 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+Done
+[0;32mI (104) esp_image: segment 1: paddr=0001b4dc vaddr=3fc97500 size94) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (199) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (204) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (209) MSPI Timing: PSRAM timing tuning index: 4[0m
+[0;32mI (213) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (216) esp_psram: Speed: 80MHz[0m
+[0;32mI (219) cpu_start: Multicore app[0m
+[0;32mI (504) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (513) cpu_start: Pro cpu start user code[0m
+[0;32mI (513) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (513) app_init: Application information:[0m
+[0;32mI (513) app_init: Project name:     needle_demo[0m
+[0;32mI (517) app_init: App version:      8d0d2fc[0m
+[0;32mI (521) app_init: Compile time:     Nov 30 2026 10:50:54[0m
+[0;32mI (526) app_init: ELF file SHA256:  725bb9f11...[0m
+[0;32mI (531) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (534) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (538) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (542) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (546) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (552) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM[0m
+[0;32mI (557) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (562) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (568) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (575) spi_flash: detected chip: boya[0m
+[0;32mI (578) spi_flash: flash io: qio[0m
+[0;32mI (581) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (587) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (594) main_task: Started on CPU0[0m
+[0;32mI (597) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (605) main_task: Calling app_main()[0m
+EVT mapped partition=13762560 bytes at 0x3c840000
+EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979
+EVT priming tokens=205 (one-time; every later request reuses this)
+EVT priming 8/205  4%  elapsed=4s  eta=94s
+EVT priming 16/205  8%  elapsed=8s  eta=89s
+EVT priming 24/205  12%  elapsed=11s  eta=86s
+EVT priming 32/205  16%  elapsed=15s  eta=82s
+[0;32mI (502) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (510) cpu_start: Pro cpu start user code[0m
+[0;32mI (510) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (511) app_init: Application information:[0m
+[0;32mI (511) app_init: Project name:     needle_demo[0m
+[0;32mI (515) app_init: App version:      8d0d2fc[0m
+[0;32mI (519) app_init: Compile time:     Nov 30 2026 10:50:54[0m
+[0;32mI (524) app_init: ELF file SHA256:  725bb9f11...[0m
+[0;32mI (528) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (532) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (536) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (540) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (543) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (550) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM[0m
+[0;32mI (555) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (560) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (565) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (572) spi_flash: detected chip: boya[0m
+[0;32mI (575) spi_flash: flash io: qio[0m
+[0;32mI (578) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (584) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (591) main_task: Started on CPU0[0m
+[0;32mI (594) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (602) main_task: Calling app_main()[0m
+EVT mapped partition=13762560 bytes at 0x3c840000
+EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979
+EVT priming tokens=205 (one-time; every later request reuses this)
+EVT priming 8/205  4%  elapsed=4s  eta=94s
+I BOD: Brownout detector was triggered
+
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037a9de
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1710
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x31d4
+entry 0x403c894c
+[0;32mI (24) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 30 2026 10:50:59[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.4[0m
+[0;32mI (30) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (35) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (39) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (42) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (73) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (79) boot:  3 model            Unknown data     01 40 00210000 00d20000[0m
+[0;32mI (86) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0b4b4h ( 46260) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=0001b4dc vaddr=3fc97500 size=02e68h ( 11880) load[0m
+[0;32mI (106) esp_image: segment 2: paddr=0001e34c vaddr=40378000 size=01ccch (  7372) load[0m
+[0;32mI (113) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=233a0h (144288) map[0m
+[0;32mI (140) esp_image: segment 4: paddr=000433c8 vaddr=40379ccc size=0d7b8h ( 55224) load[0m
+[0;32mI (151) esp_image: segment 5: paddr=00050b88 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (158) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (158) boot: Disabling RNG early entropy source...[0m
+[0;32mI (169) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (169) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (170) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (172) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (176) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (180) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (184) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (189) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (194) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (199) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (204) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (209) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (212) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (216) esp_psram: Speed: 80MHz[0m
+[0;32mI (219) cpu_start: Multicore app[0m
+[0;32mI (507) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (516) cpu_start: Pro cpu start user code[0m
+[0;32mI (516) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (516) app_init: Application information:[0m
+[0;32mI (516) app_init: Project name:     needle_demo[0m
+[0;32mI (520) app_init: App version:      8d0d2fc[0m
+[0;32mI (524) app_init: Compile time:     Nov 30 2026 10:50:54[0m
+[0;32mI (529) app_init: ELF file SHA256:  725bb9f11...[0m
+[0;32mI (533) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (537) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (541) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (545) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (549) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (555) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM[0m
+[0;32mI (560) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (565) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (571) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (578) spi_flash: detected chip: boya[0m
+[0;32mI (581) spi_flash: flash io: qio[0m
+[0;32mI (584) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (590) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (597) main_task: Started on CPU0[0m
+[0;32mI (600) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (608) main_task: Calling app_main()[0m
+EVT mapped partition=13762560 bytes at 0x3c840000
+EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979
+EVT priming tokens=205 (one-time; every later request reuses this)
+EVT priming 8/205  4%  elapsed=4s  eta=94s
+[0;32mI (508) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (517) cpu_start: Pro cpu start user code[0m
+[0;32mI (517) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (517) app_init: Application information:[0m
+[0;32mI (517) app_init: Project name:     needle_demo[0m
+[0;32mI (521) app_init: App version:      8d0d2fc[0m
+[0;32mI (525) app_init: Compile time:     Nov 30 2026 10:50:54[0m
+[0;32mI (530) app_init: ELF file SHA256:  725bb9f11...[0m
+[0;32mI (534) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (538) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (542) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (546) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (550) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (556) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM[0m
+[0;32mI (561) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (566) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (571) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (578) spi_flash: detected chip: boya[0m
+[0;32mI (581) spi_flash: flash io: qio[0m
+[0;32mI (584) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (591) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (597) main_task: Started on CPU0[0m
+[0;32mI (600) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (608) main_task: Calling app_main()[0m
+EVT mapped partition=13762560 bytes at 0x3c840000
+EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979
+EVT priming tokens=205 (one-time; every later request reuses this)
+EVT priming 8/205  4%  elapsed=4s  eta=94s
+EVT priming 16/205  8%  elapsed=8s  eta=89s

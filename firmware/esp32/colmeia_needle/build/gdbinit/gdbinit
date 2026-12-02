@@ -1,0 +1,2 @@
+source /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/gdbinit/symbols
+source /home/luiz/Documentos/GitHub/needle2-esp32s3-energy-analysis/firmware/esp32/colmeia_needle/build/gdbinit/connect

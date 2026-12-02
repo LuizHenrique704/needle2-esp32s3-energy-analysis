@@ -1,0 +1,5 @@
+category,repetition,outcome,n_calls,n_valid_energy,mean_energy_j,median_energy_j,sd_energy_j,mean_net_energy_j,mean_power_mw,mean_duration_s
+diretos,all,correct,2,2,20.29742086630205,20.29742086630205,5.5630488474842394,11.1389176732972,503.9305912646664,40.2686547055
+diretos,all,incorrect,0,0,,,,,,
+diretos,1,correct,2,2,20.29742086630205,20.29742086630205,5.5630488474842394,11.1389176732972,503.9305912646664,40.2686547055
+diretos,1,incorrect,0,0,,,,,,
