@@ -2,7 +2,7 @@
 """Integra potência por fase e compara acertos/erros; apenas rodadas v2 completas."""
 import argparse, bisect, csv, json, math, statistics as st
 from pathlib import Path
-from run_inference import ROOT
+from run_inference import ROOT, CATEGORIES
 
 
 def integrate(t, p, ids, start, end, max_gap):
@@ -29,6 +29,7 @@ def write_csv(path, rows, fields):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--category', choices=CATEGORIES, help='Processar somente esta categoria')
     parser.add_argument('--pilot', action='store_true')
     parser.add_argument('--max-gap-ms', type=float, default=100)
     a=parser.parse_args()
@@ -39,6 +40,7 @@ def main():
     for mf in sorted(root.glob('*/R*/*/metadata.json')):
         m=json.loads(mf.read_text())
         if m.get('status')!='completed' or m.get('protocol_version')!=2: continue
+        if a.category and m['category'] != a.category: continue
         key=(m['category'],m['repetition'])
         if key in selected: raise SystemExit(f'Rodadas completas duplicadas: {key}. Mantenha apenas uma na pasta de entrada (arquive as demais).')
         selected[key]=mf.parent
@@ -64,7 +66,6 @@ def main():
             except ValueError as exc: row['reason']=str(exc)
             rows.append(row)
     fields='category repetition id outcome status duration_s energy_j mean_power_mw baseline_mw net_energy_j measurement_valid reason run'.split()
-    write_csv(out/'per_inference.csv',rows,fields)
     summary=[]
     for cat in sorted({r['category'] for r in rows}):
         for rep in [None,*range(1,6)]:
@@ -75,7 +76,12 @@ def main():
                 e=[r['energy_j'] for r in group]; net=[r['net_energy_j'] for r in group if r['net_energy_j'] is not None]
                 mean=lambda v: st.mean(v) if v else None
                 summary.append(dict(category=cat,repetition=rep or 'all',outcome=outcome,n_calls=len(all_group),n_valid_energy=len(group),mean_energy_j=mean(e),median_energy_j=st.median(e) if e else None,sd_energy_j=st.stdev(e) if len(e)>1 else None,mean_net_energy_j=mean(net),mean_power_mw=mean([r['mean_power_mw'] for r in group]),mean_duration_s=mean([r['duration_s'] for r in group])))
-    write_csv(out/'comparison.csv',summary,'category repetition outcome n_calls n_valid_energy mean_energy_j median_energy_j sd_energy_j mean_net_energy_j mean_power_mw mean_duration_s'.split())
+    summary_fields='category repetition outcome n_calls n_valid_energy mean_energy_j median_energy_j sd_energy_j mean_net_energy_j mean_power_mw mean_duration_s'.split()
+    for cat in sorted({r['category'] for r in rows}):
+        category_out=out/cat
+        category_out.mkdir(parents=True, exist_ok=True)
+        write_csv(category_out/'per_inference.csv',[r for r in rows if r['category']==cat],fields)
+        write_csv(category_out/'comparison.csv',[r for r in summary if r['category']==cat],summary_fields)
     print(f'{len(selected)} rodadas; {len(rows)} inferências; resultados em {out}')
     if not rows: return 1
     return 0

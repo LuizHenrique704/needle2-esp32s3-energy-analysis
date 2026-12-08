@@ -1,0 +1,1789 @@
+{"utc": "2026-12-08T10:34:14.717910+00:00", "monotonic_ns": 356546242658, "tx": "!think 0"}
+{"utc": "2026-12-08T10:34:14.718337+00:00", "monotonic_ns": 356546671945, "rx": "ESP-ROM:esp32s3-20210327"}
+{"utc": "2026-12-08T10:34:14.718541+00:00", "monotonic_ns": 356546870440, "rx": "Build:Mar 27 2021"}
+{"utc": "2026-12-08T10:34:14.718915+00:00", "monotonic_ns": 356547243036, "rx": "rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)"}
+{"utc": "2026-12-08T10:34:14.719016+00:00", "monotonic_ns": 356547344285, "rx": "SPIWP:0xee"}
+{"utc": "2026-12-08T10:34:14.719189+00:00", "monotonic_ns": 356547516378, "rx": "mode:DIO, clock div:1"}
+{"utc": "2026-12-08T10:34:14.719395+00:00", "monotonic_ns": 356547722504, "rx": "load:0x3fce2820,len:0x1710"}
+{"utc": "2026-12-08T10:34:14.719592+00:00", "monotonic_ns": 356547919609, "rx": "load:0x403c8700,len:0xec0"}
+{"utc": "2026-12-08T10:34:14.719800+00:00", "monotonic_ns": 356548127352, "rx": "load:0x403cb700,len:0x31d4"}
+{"utc": "2026-12-08T10:34:14.719948+00:00", "monotonic_ns": 356548275128, "rx": "entry 0x403c894c"}
+{"utc": "2026-12-08T10:34:14.720285+00:00", "monotonic_ns": 356548612906, "rx": "I (25) boot: ESP-IDF v5.5 2nd stage bootloader"}
+{"utc": "2026-12-08T10:34:14.720624+00:00", "monotonic_ns": 356548951024, "rx": "I (25) boot: compile time Nov 30 2026 10:50:59"}
+{"utc": "2026-12-08T10:34:14.720881+00:00", "monotonic_ns": 356549208400, "rx": "I (25) boot: Multicore bootloader"}
+{"utc": "2026-12-08T10:34:14.721126+00:00", "monotonic_ns": 356549453501, "rx": "I (25) boot: chip revision: v0.2"}
+{"utc": "2026-12-08T10:34:14.721415+00:00", "monotonic_ns": 356549742377, "rx": "I (28) boot: efuse block revision: v1.4"}
+{"utc": "2026-12-08T10:34:14.721774+00:00", "monotonic_ns": 356550101286, "rx": "I (31) qio_mode: Enabling default flash chip QIO"}
+{"utc": "2026-12-08T10:34:14.722090+00:00", "monotonic_ns": 356550417033, "rx": "I (36) boot.esp32s3: Boot SPI Speed : 80MHz"}
+{"utc": "2026-12-08T10:34:14.722392+00:00", "monotonic_ns": 356550718940, "rx": "I (40) boot.esp32s3: SPI Mode       : QIO"}
+{"utc": "2026-12-08T10:34:14.722702+00:00", "monotonic_ns": 356551029816, "rx": "I (43) boot.esp32s3: SPI Flash Size : 16MB"}
+{"utc": "2026-12-08T10:34:14.723059+00:00", "monotonic_ns": 356551385931, "rx": "I (47) boot: Enabling RNG early entropy source..."}
+{"utc": "2026-12-08T10:34:14.723283+00:00", "monotonic_ns": 356551610424, "rx": "I (52) boot: Partition Table:"}
+{"utc": "2026-12-08T10:34:14.723621+00:00", "monotonic_ns": 356551957349, "rx": "I (54) boot: ## Label            Usage          Type ST Offset   Length"}
+{"utc": "2026-12-08T10:34:14.723835+00:00", "monotonic_ns": 356552161938, "rx": "I (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000"}
+{"utc": "2026-12-08T10:34:14.724041+00:00", "monotonic_ns": 356552367765, "rx": "I (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000"}
+{"utc": "2026-12-08T10:34:14.724210+00:00", "monotonic_ns": 356552535628, "rx": "I (74) boot:  2 factory          factory app      00 00 00010000 00200000"}
+{"utc": "2026-12-08T10:34:14.724370+00:00", "monotonic_ns": 356552695928, "rx": "I (80) boot:  3 model            Unknown data     01 40 00210000 00d20000"}
+{"utc": "2026-12-08T10:34:14.724453+00:00", "monotonic_ns": 356552778397, "rx": "I (87) boot: End of partition table"}
+{"utc": "2026-12-08T10:34:14.724634+00:00", "monotonic_ns": 356552959647, "rx": "I (90) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0b4b4h ( 46260) map"}
+{"utc": "2026-12-08T10:34:14.724822+00:00", "monotonic_ns": 356553147627, "rx": "I (104) esp_image: segment 1: paddr=0001b4dc vaddr=3fc97500 size=02e68h ( 11880) load"}
+{"utc": "2026-12-08T10:34:14.725007+00:00", "monotonic_ns": 356553333020, "rx": "I (107) esp_image: segment 2: paddr=0001e34c vaddr=40378000 size=01ccch (  7372) load"}
+{"utc": "2026-12-08T10:34:14.725189+00:00", "monotonic_ns": 356553514546, "rx": "I (114) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=233a0h (144288) map"}
+{"utc": "2026-12-08T10:34:14.725372+00:00", "monotonic_ns": 356553698158, "rx": "I (141) esp_image: segment 4: paddr=000433c8 vaddr=40379ccc size=0d7b8h ( 55224) load"}
+{"utc": "2026-12-08T10:34:14.725561+00:00", "monotonic_ns": 356553886912, "rx": "I (152) esp_image: segment 5: paddr=00050b88 vaddr=600fe000 size=00020h (    32) load"}
+{"utc": "2026-12-08T10:34:14.725697+00:00", "monotonic_ns": 356554022787, "rx": "I (158) boot: Loaded app from partition at offset 0x10000"}
+{"utc": "2026-12-08T10:34:14.725812+00:00", "monotonic_ns": 356554137623, "rx": "I (159) boot: Disabling RNG early entropy source..."}
+{"utc": "2026-12-08T10:34:14.725924+00:00", "monotonic_ns": 356554249619, "rx": "I (170) octal_psram: vendor id    : 0x0d (AP)"}
+{"utc": "2026-12-08T10:34:14.726177+00:00", "monotonic_ns": 356554502814, "rx": "I (170) octal_psram: dev id       : 0x02 (generation 3)"}
+{"utc": "2026-12-08T10:34:14.726332+00:00", "monotonic_ns": 356554657505, "rx": "I (170) octal_psram: density      : 0x03 (64 Mbit)"}
+{"utc": "2026-12-08T10:34:14.726438+00:00", "monotonic_ns": 356554763482, "rx": "I (172) octal_psram: good-die     : 0x01 (Pass)"}
+{"utc": "2026-12-08T10:34:14.726546+00:00", "monotonic_ns": 356554871207, "rx": "I (177) octal_psram: Latency      : 0x01 (Fixed)"}
+{"utc": "2026-12-08T10:34:14.726646+00:00", "monotonic_ns": 356554972059, "rx": "I (181) octal_psram: VCC          : 0x01 (3V)"}
+{"utc": "2026-12-08T10:34:14.726778+00:00", "monotonic_ns": 356555103711, "rx": "I (185) octal_psram: SRF          : 0x01 (Fast Refresh)"}
+{"utc": "2026-12-08T10:34:14.726901+00:00", "monotonic_ns": 356555226446, "rx": "I (190) octal_psram: BurstType    : 0x01 (Hybrid Wrap)"}
+{"utc": "2026-12-08T10:34:14.727052+00:00", "monotonic_ns": 356555377407, "rx": "I (195) octal_psram: BurstLen     : 0x01 (32 Byte)"}
+{"utc": "2026-12-08T10:34:14.727271+00:00", "monotonic_ns": 356555597525, "rx": "I (199) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)"}
+{"utc": "2026-12-08T10:34:14.727378+00:00", "monotonic_ns": 356555703665, "rx": "I (205) octal_psram: DriveStrength: 0x00 (1/1)"}
+{"utc": "2026-12-08T10:34:14.727488+00:00", "monotonic_ns": 356555813943, "rx": "I (209) MSPI Timing: PSRAM timing tuning index: 5"}
+{"utc": "2026-12-08T10:34:14.727582+00:00", "monotonic_ns": 356555907832, "rx": "I (213) esp_psram: Found 8MB PSRAM device"}
+{"utc": "2026-12-08T10:34:14.727655+00:00", "monotonic_ns": 356555981240, "rx": "I (217) esp_psram: Speed: 80MHz"}
+{"utc": "2026-12-08T10:34:14.727734+00:00", "monotonic_ns": 356556059230, "rx": "I (220) cpu_start: Multicore app"}
+{"utc": "2026-12-08T10:34:14.727830+00:00", "monotonic_ns": 356556155609, "rx": "I (508) esp_psram: SPI SRAM memory test OK"}
+{"utc": "2026-12-08T10:34:14.728372+00:00", "monotonic_ns": 356556701142, "rx": "I (517) cpu_start: Pro cpu start user code"}
+{"utc": "2026-12-08T10:34:14.728960+00:00", "monotonic_ns": 356557288996, "rx": "I (517) cpu_start: cpu freq: 240000000 Hz"}
+{"utc": "2026-12-08T10:34:14.729154+00:00", "monotonic_ns": 356557481151, "rx": "I (517) app_init: Application information:"}
+{"utc": "2026-12-08T10:34:14.729275+00:00", "monotonic_ns": 356557600755, "rx": "I (517) app_init: Project name:     needle_demo"}
+{"utc": "2026-12-08T10:34:14.729382+00:00", "monotonic_ns": 356557707506, "rx": "I (521) app_init: App version:      8d0d2fc"}
+{"utc": "2026-12-08T10:34:14.729515+00:00", "monotonic_ns": 356557840830, "rx": "I (525) app_init: Compile time:     Nov 30 2026 10:50:54"}
+{"utc": "2026-12-08T10:34:14.729632+00:00", "monotonic_ns": 356557958052, "rx": "I (530) app_init: ELF file SHA256:  725bb9f11..."}
+{"utc": "2026-12-08T10:34:14.729735+00:00", "monotonic_ns": 356558061184, "rx": "I (534) app_init: ESP-IDF:          v5.5"}
+{"utc": "2026-12-08T10:34:14.729838+00:00", "monotonic_ns": 356558164105, "rx": "I (538) efuse_init: Min chip rev:     v0.0"}
+{"utc": "2026-12-08T10:34:14.729946+00:00", "monotonic_ns": 356558271806, "rx": "I (542) efuse_init: Max chip rev:     v0.99 "}
+{"utc": "2026-12-08T10:34:14.730049+00:00", "monotonic_ns": 356558374800, "rx": "I (546) efuse_init: Chip rev:         v0.2"}
+{"utc": "2026-12-08T10:34:14.730214+00:00", "monotonic_ns": 356558539655, "rx": "I (550) heap_init: Initializing. RAM available for dynamic allocation:"}
+{"utc": "2026-12-08T10:34:14.730356+00:00", "monotonic_ns": 356558681393, "rx": "I (556) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM"}
+{"utc": "2026-12-08T10:34:14.730495+00:00", "monotonic_ns": 356558821002, "rx": "I (561) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM"}
+{"utc": "2026-12-08T10:34:14.730635+00:00", "monotonic_ns": 356558960791, "rx": "I (566) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM"}
+{"utc": "2026-12-08T10:34:14.730809+00:00", "monotonic_ns": 356559134982, "rx": "I (571) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator"}
+{"utc": "2026-12-08T10:34:14.730903+00:00", "monotonic_ns": 356559229024, "rx": "I (578) spi_flash: detected chip: boya"}
+{"utc": "2026-12-08T10:34:14.730984+00:00", "monotonic_ns": 356559309741, "rx": "I (581) spi_flash: flash io: qio"}
+{"utc": "2026-12-08T10:34:14.731146+00:00", "monotonic_ns": 356559471437, "rx": "I (584) sleep_gpio: Configure to isolate all GPIO pins in sleep state"}
+{"utc": "2026-12-08T10:34:14.731319+00:00", "monotonic_ns": 356559644837, "rx": "I (591) sleep_gpio: Enable automatic switching of GPIO sleep configuration"}
+{"utc": "2026-12-08T10:34:14.731404+00:00", "monotonic_ns": 356559729310, "rx": "I (597) main_task: Started on CPU0"}
+{"utc": "2026-12-08T10:34:14.731611+00:00", "monotonic_ns": 356559937338, "rx": "I (621) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations"}
+{"utc": "2026-12-08T10:34:14.731706+00:00", "monotonic_ns": 356560031540, "rx": "I (621) main_task: Calling app_main()"}
+{"utc": "2026-12-08T10:34:14.731824+00:00", "monotonic_ns": 356560150186, "rx": "EVT mapped partition=13762560 bytes at 0x3c840000"}
+{"utc": "2026-12-08T10:34:14.732089+00:00", "monotonic_ns": 356560414999, "rx": "EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979"}
+{"utc": "2026-12-08T10:34:14.732246+00:00", "monotonic_ns": 356560571696, "rx": "EVT priming tokens=205 (one-time; every later request reuses this)"}
+{"utc": "2026-12-08T10:34:18.260704+00:00", "monotonic_ns": 360089041006, "rx": "EVT priming 8/205  4%  elapsed=4s  eta=94s"}
+{"utc": "2026-12-08T10:34:22.009931+00:00", "monotonic_ns": 363838268468, "rx": "EVT priming 16/205  8%  elapsed=8s  eta=89s"}
+{"utc": "2026-12-08T10:34:25.814554+00:00", "monotonic_ns": 367642891116, "rx": "EVT priming 24/205  12%  elapsed=11s  eta=86s"}
+{"utc": "2026-12-08T10:34:29.673764+00:00", "monotonic_ns": 371502100184, "rx": "EVT priming 32/205  16%  elapsed=15s  eta=82s"}
+{"utc": "2026-12-08T10:34:33.587314+00:00", "monotonic_ns": 375415646853, "rx": "EVT priming 40/205  20%  elapsed=19s  eta=79s"}
+{"utc": "2026-12-08T10:34:37.553280+00:00", "monotonic_ns": 379381610128, "rx": "EVT priming 48/205  23%  elapsed=23s  eta=76s"}
+{"utc": "2026-12-08T10:34:41.573327+00:00", "monotonic_ns": 383401669731, "rx": "EVT priming 56/205  27%  elapsed=27s  eta=72s"}
+{"utc": "2026-12-08T10:34:45.649608+00:00", "monotonic_ns": 387477945924, "rx": "EVT priming 64/205  31%  elapsed=31s  eta=69s"}
+{"utc": "2026-12-08T10:34:49.785366+00:00", "monotonic_ns": 391613702987, "rx": "EVT priming 72/205  35%  elapsed=35s  eta=65s"}
+{"utc": "2026-12-08T10:34:53.976375+00:00", "monotonic_ns": 395804709372, "rx": "EVT priming 80/205  39%  elapsed=40s  eta=62s"}
+{"utc": "2026-12-08T10:34:58.228909+00:00", "monotonic_ns": 400057243347, "rx": "EVT priming 88/205  43%  elapsed=44s  eta=58s"}
+{"utc": "2026-12-08T10:35:02.542194+00:00", "monotonic_ns": 404370531640, "rx": "EVT priming 96/205  47%  elapsed=48s  eta=55s"}
+{"utc": "2026-12-08T10:35:06.917920+00:00", "monotonic_ns": 408746253139, "rx": "EVT priming 104/205  51%  elapsed=52s  eta=51s"}
+{"utc": "2026-12-08T10:35:11.355021+00:00", "monotonic_ns": 413183362226, "rx": "EVT priming 112/205  55%  elapsed=57s  eta=47s"}
+{"utc": "2026-12-08T10:35:15.856134+00:00", "monotonic_ns": 417684463867, "rx": "EVT priming 120/205  59%  elapsed=61s  eta=43s"}
+{"utc": "2026-12-08T10:35:20.423807+00:00", "monotonic_ns": 422252145495, "rx": "EVT priming 128/205  62%  elapsed=66s  eta=40s"}
+{"utc": "2026-12-08T10:35:25.015955+00:00", "monotonic_ns": 426844284676, "rx": "EVT priming 136/205  66%  elapsed=71s  eta=36s"}
+{"utc": "2026-12-08T10:35:29.716345+00:00", "monotonic_ns": 431544681790, "rx": "EVT priming 144/205  70%  elapsed=75s  eta=32s"}
+{"utc": "2026-12-08T10:35:34.522000+00:00", "monotonic_ns": 436350337758, "rx": "EVT priming 152/205  74%  elapsed=80s  eta=28s"}
+{"utc": "2026-12-08T10:35:39.425139+00:00", "monotonic_ns": 441253475865, "rx": "EVT priming 160/205  78%  elapsed=85s  eta=24s"}
+{"utc": "2026-12-08T10:35:44.426458+00:00", "monotonic_ns": 446254788790, "rx": "EVT priming 168/205  82%  elapsed=90s  eta=20s"}
+{"utc": "2026-12-08T10:35:49.517892+00:00", "monotonic_ns": 451346223450, "rx": "EVT priming 176/205  86%  elapsed=95s  eta=16s"}
+{"utc": "2026-12-08T10:35:54.709407+00:00", "monotonic_ns": 456537736702, "rx": "EVT priming 184/205  90%  elapsed=100s  eta=11s"}
+{"utc": "2026-12-08T10:35:59.996279+00:00", "monotonic_ns": 461824615376, "rx": "EVT priming 192/205  94%  elapsed=106s  eta=7s"}
+{"utc": "2026-12-08T10:36:05.363274+00:00", "monotonic_ns": 467191614500, "rx": "EVT priming 200/205  98%  elapsed=111s  eta=3s"}
+{"utc": "2026-12-08T10:36:08.750712+00:00", "monotonic_ns": 470579049386, "rx": "EVT priming 205/205  100%  elapsed=114s  eta=0s"}
+{"utc": "2026-12-08T10:36:08.769458+00:00", "monotonic_ns": 470597796051, "rx": "KV_DIAG phase=after_snapshot pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:36:08.775550+00:00", "monotonic_ns": 470603887238, "rx": "EVT prefix tokens=205 ms=114369 sink=192 (cached for all requests)"}
+{"utc": "2026-12-08T10:36:12.870148+00:00", "monotonic_ns": 474698478152, "rx": "EVT bench tokens=6 ms=4090 ms_per_tok=682 tps=1.467"}
+{"utc": "2026-12-08T10:36:12.874526+00:00", "monotonic_ns": 474702856840, "rx": ""}
+{"utc": "2026-12-08T10:36:12.877349+00:00", "monotonic_ns": 474705678692, "rx": "EVT =================================================="}
+{"utc": "2026-12-08T10:36:12.882857+00:00", "monotonic_ns": 474711187765, "rx": "EVT  READY - type a request and press enter"}
+{"utc": "2026-12-08T10:36:12.885871+00:00", "monotonic_ns": 474714201777, "rx": "EVT  e.g. \"Qual e o status da colmeia 5?\""}
+{"utc": "2026-12-08T10:36:12.891122+00:00", "monotonic_ns": 474719454720, "rx": "EVT  commands: !think (toggle reasoning; default=0)"}
+{"utc": "2026-12-08T10:36:12.893824+00:00", "monotonic_ns": 474722154885, "rx": "EVT =================================================="}
+{"utc": "2026-12-08T10:36:12.897013+00:00", "monotonic_ns": 474725355003, "rx": ""}
+{"utc": "2026-12-08T10:36:12.897091+00:00", "monotonic_ns": 474725417796, "rx": "EVT think=0"}
+{"utc": "2026-12-08T10:36:42.897409+00:00", "monotonic_ns": 504725735394, "tx": "Formate a memória do dispositivo."}
+{"utc": "2026-12-08T10:36:42.927616+00:00", "monotonic_ns": 504755950124, "rx": "KV_DIAG phase=before_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:36:42.940973+00:00", "monotonic_ns": 504769304138, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:36:43.614556+00:00", "monotonic_ns": 505442888871, "rx": "EVT reading 1/19"}
+{"utc": "2026-12-08T10:36:44.295133+00:00", "monotonic_ns": 506123470545, "rx": "EVT reading 2/19"}
+{"utc": "2026-12-08T10:36:44.976943+00:00", "monotonic_ns": 506805273301, "rx": "EVT reading 3/19"}
+{"utc": "2026-12-08T10:36:45.659610+00:00", "monotonic_ns": 507487942784, "rx": "EVT reading 4/19"}
+{"utc": "2026-12-08T10:36:46.343415+00:00", "monotonic_ns": 508171745463, "rx": "EVT reading 5/19"}
+{"utc": "2026-12-08T10:36:47.029158+00:00", "monotonic_ns": 508857495507, "rx": "EVT reading 6/19"}
+{"utc": "2026-12-08T10:36:47.715619+00:00", "monotonic_ns": 509543955811, "rx": "EVT reading 7/19"}
+{"utc": "2026-12-08T10:36:48.402513+00:00", "monotonic_ns": 510230844959, "rx": "EVT reading 8/19"}
+{"utc": "2026-12-08T10:36:49.090449+00:00", "monotonic_ns": 510918784323, "rx": "EVT reading 9/19"}
+{"utc": "2026-12-08T10:36:49.780005+00:00", "monotonic_ns": 511608334716, "rx": "EVT reading 10/19"}
+{"utc": "2026-12-08T10:36:50.470853+00:00", "monotonic_ns": 512299188288, "rx": "EVT reading 11/19"}
+{"utc": "2026-12-08T10:36:51.162256+00:00", "monotonic_ns": 512990594366, "rx": "EVT reading 12/19"}
+{"utc": "2026-12-08T10:36:51.854971+00:00", "monotonic_ns": 513683300936, "rx": "EVT reading 13/19"}
+{"utc": "2026-12-08T10:36:52.548685+00:00", "monotonic_ns": 514377023729, "rx": "EVT reading 14/19"}
+{"utc": "2026-12-08T10:36:53.243840+00:00", "monotonic_ns": 515072179992, "rx": "EVT reading 15/19"}
+{"utc": "2026-12-08T10:36:53.939033+00:00", "monotonic_ns": 515767375920, "rx": "EVT reading 16/19"}
+{"utc": "2026-12-08T10:36:54.635933+00:00", "monotonic_ns": 516464264870, "rx": "EVT reading 17/19"}
+{"utc": "2026-12-08T10:36:55.333786+00:00", "monotonic_ns": 517162119360, "rx": "EVT reading 18/19"}
+{"utc": "2026-12-08T10:36:56.032102+00:00", "monotonic_ns": 517860437813, "rx": "EVT reading 19/19"}
+{"utc": "2026-12-08T10:36:56.037401+00:00", "monotonic_ns": 517865732231, "rx": "EVT prefill tokens=19 ms=13099 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:36:58.849908+00:00", "monotonic_ns": 520678251403, "rx": "TOK ["}
+{"utc": "2026-12-08T10:36:59.563850+00:00", "monotonic_ns": 521392187796, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:37:00.271714+00:00", "monotonic_ns": 522100051702, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:37:00.980152+00:00", "monotonic_ns": 522808489582, "rx": "CONF 0.9707"}
+{"utc": "2026-12-08T10:37:00.983049+00:00", "monotonic_ns": 522811387208, "rx": "EVT done tokens=3 ms=2134 tps=1.41"}
+{"utc": "2026-12-08T10:37:00.985795+00:00", "monotonic_ns": 522814130194, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:37:00.985877+00:00", "monotonic_ns": 522814203965, "rx": "ACT none"}
+{"utc": "2026-12-08T10:37:10.986385+00:00", "monotonic_ns": 532814712780, "tx": "Gere uma nota fiscal."}
+{"utc": "2026-12-08T10:37:11.024097+00:00", "monotonic_ns": 532852428363, "rx": "KV_DIAG phase=before_rewind pos=231 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:37:11.037301+00:00", "monotonic_ns": 532865632641, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:37:11.711244+00:00", "monotonic_ns": 533539574343, "rx": "EVT reading 1/14"}
+{"utc": "2026-12-08T10:37:12.392774+00:00", "monotonic_ns": 534221100972, "rx": "EVT reading 2/14"}
+{"utc": "2026-12-08T10:37:13.075365+00:00", "monotonic_ns": 534903702211, "rx": "EVT reading 3/14"}
+{"utc": "2026-12-08T10:37:13.758161+00:00", "monotonic_ns": 535586496888, "rx": "EVT reading 4/14"}
+{"utc": "2026-12-08T10:37:14.442784+00:00", "monotonic_ns": 536271121822, "rx": "EVT reading 5/14"}
+{"utc": "2026-12-08T10:37:15.128276+00:00", "monotonic_ns": 536956607086, "rx": "EVT reading 6/14"}
+{"utc": "2026-12-08T10:37:15.815852+00:00", "monotonic_ns": 537644189325, "rx": "EVT reading 7/14"}
+{"utc": "2026-12-08T10:37:16.503605+00:00", "monotonic_ns": 538331934947, "rx": "EVT reading 8/14"}
+{"utc": "2026-12-08T10:37:17.192629+00:00", "monotonic_ns": 539020959206, "rx": "EVT reading 9/14"}
+{"utc": "2026-12-08T10:37:17.882690+00:00", "monotonic_ns": 539711027931, "rx": "EVT reading 10/14"}
+{"utc": "2026-12-08T10:37:18.573411+00:00", "monotonic_ns": 540401751492, "rx": "EVT reading 11/14"}
+{"utc": "2026-12-08T10:37:19.265158+00:00", "monotonic_ns": 541093503401, "rx": "EVT reading 12/14"}
+{"utc": "2026-12-08T10:37:19.957985+00:00", "monotonic_ns": 541786318544, "rx": "EVT reading 13/14"}
+{"utc": "2026-12-08T10:37:20.651302+00:00", "monotonic_ns": 542479644503, "rx": "EVT reading 14/14"}
+{"utc": "2026-12-08T10:37:20.656352+00:00", "monotonic_ns": 542484683920, "rx": "EVT prefill tokens=14 ms=9614 tps=1.46 sink=192"}
+{"utc": "2026-12-08T10:37:23.447016+00:00", "monotonic_ns": 545275356924, "rx": "TOK ["}
+{"utc": "2026-12-08T10:37:24.154706+00:00", "monotonic_ns": 545983032865, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:37:24.856724+00:00", "monotonic_ns": 546685060699, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:37:25.559400+00:00", "monotonic_ns": 547387736861, "rx": "CONF 0.9457"}
+{"utc": "2026-12-08T10:37:25.562305+00:00", "monotonic_ns": 547390642238, "rx": "EVT done tokens=3 ms=2117 tps=1.42"}
+{"utc": "2026-12-08T10:37:25.565096+00:00", "monotonic_ns": 547393433766, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:37:25.565180+00:00", "monotonic_ns": 547393506871, "rx": "ACT none"}
+{"utc": "2026-12-08T10:37:35.565792+00:00", "monotonic_ns": 557394119466, "tx": "Desligue todos os sensores."}
+{"utc": "2026-12-08T10:37:35.597640+00:00", "monotonic_ns": 557425973341, "rx": "KV_DIAG phase=before_rewind pos=226 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:37:35.610908+00:00", "monotonic_ns": 557439245739, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:37:36.284233+00:00", "monotonic_ns": 558112566653, "rx": "EVT reading 1/18"}
+{"utc": "2026-12-08T10:37:36.965589+00:00", "monotonic_ns": 558793929810, "rx": "EVT reading 2/18"}
+{"utc": "2026-12-08T10:37:37.647967+00:00", "monotonic_ns": 559476304717, "rx": "EVT reading 3/18"}
+{"utc": "2026-12-08T10:37:38.330102+00:00", "monotonic_ns": 560158433247, "rx": "EVT reading 4/18"}
+{"utc": "2026-12-08T10:37:39.014517+00:00", "monotonic_ns": 560842846823, "rx": "EVT reading 5/18"}
+{"utc": "2026-12-08T10:37:39.699717+00:00", "monotonic_ns": 561528054233, "rx": "EVT reading 6/18"}
+{"utc": "2026-12-08T10:37:40.385882+00:00", "monotonic_ns": 562214212174, "rx": "EVT reading 7/18"}
+{"utc": "2026-12-08T10:37:41.073708+00:00", "monotonic_ns": 562902041822, "rx": "EVT reading 8/18"}
+{"utc": "2026-12-08T10:37:41.762160+00:00", "monotonic_ns": 563590496942, "rx": "EVT reading 9/18"}
+{"utc": "2026-12-08T10:37:42.452205+00:00", "monotonic_ns": 564280538014, "rx": "EVT reading 10/18"}
+{"utc": "2026-12-08T10:37:43.143503+00:00", "monotonic_ns": 564971843695, "rx": "EVT reading 11/18"}
+{"utc": "2026-12-08T10:37:43.835648+00:00", "monotonic_ns": 565663988548, "rx": "EVT reading 12/18"}
+{"utc": "2026-12-08T10:37:44.528874+00:00", "monotonic_ns": 566357207122, "rx": "EVT reading 13/18"}
+{"utc": "2026-12-08T10:37:45.223483+00:00", "monotonic_ns": 567051823276, "rx": "EVT reading 14/18"}
+{"utc": "2026-12-08T10:37:45.917612+00:00", "monotonic_ns": 567745944683, "rx": "EVT reading 15/18"}
+{"utc": "2026-12-08T10:37:46.613406+00:00", "monotonic_ns": 568441738351, "rx": "EVT reading 16/18"}
+{"utc": "2026-12-08T10:37:47.310298+00:00", "monotonic_ns": 569138630928, "rx": "EVT reading 17/18"}
+{"utc": "2026-12-08T10:37:48.007561+00:00", "monotonic_ns": 569835893856, "rx": "EVT reading 18/18"}
+{"utc": "2026-12-08T10:37:48.012313+00:00", "monotonic_ns": 569840649198, "rx": "EVT prefill tokens=18 ms=12400 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:37:50.819134+00:00", "monotonic_ns": 572647467408, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:37:51.530185+00:00", "monotonic_ns": 573358522644, "rx": "TOK name"}
+{"utc": "2026-12-08T10:37:52.242453+00:00", "monotonic_ns": 574070782607, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:37:52.958586+00:00", "monotonic_ns": 574786917935, "rx": "TOK list"}
+{"utc": "2026-12-08T10:37:53.675078+00:00", "monotonic_ns": 575503407852, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:37:54.391885+00:00", "monotonic_ns": 576220223103, "rx": "TOK _"}
+{"utc": "2026-12-08T10:37:55.110699+00:00", "monotonic_ns": 576939029112, "rx": "TOK col"}
+{"utc": "2026-12-08T10:37:55.830045+00:00", "monotonic_ns": 577658381209, "rx": "TOK me"}
+{"utc": "2026-12-08T10:37:56.550085+00:00", "monotonic_ns": 578378414952, "rx": "TOK ias"}
+{"utc": "2026-12-08T10:37:57.271518+00:00", "monotonic_ns": 579099848342, "rx": "TOK _"}
+{"utc": "2026-12-08T10:37:57.994482+00:00", "monotonic_ns": 579822820194, "rx": "TOK al"}
+{"utc": "2026-12-08T10:37:58.718752+00:00", "monotonic_ns": 580547090047, "rx": "TOK ert"}
+{"utc": "2026-12-08T10:37:59.443494+00:00", "monotonic_ns": 581271826116, "rx": "TOK a"}
+{"utc": "2026-12-08T10:38:00.169233+00:00", "monotonic_ns": 581997567704, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:38:00.896254+00:00", "monotonic_ns": 582724589643, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:38:01.622789+00:00", "monotonic_ns": 583451126149, "rx": "TOK \":{"}
+{"utc": "2026-12-08T10:38:02.351409+00:00", "monotonic_ns": 584179739033, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:38:03.073403+00:00", "monotonic_ns": 584901733607, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:38:03.796405+00:00", "monotonic_ns": 585624736097, "rx": "CONF 0.9990"}
+{"utc": "2026-12-08T10:38:03.799163+00:00", "monotonic_ns": 585627493043, "rx": "EVT done tokens=18 ms=12981 tps=1.39"}
+{"utc": "2026-12-08T10:38:03.802172+00:00", "monotonic_ns": 585630502187, "rx": "ACT listar_colmeias_alerta simulated=1"}
+{"utc": "2026-12-08T10:38:03.807475+00:00", "monotonic_ns": 585635808475, "rx": "RESULT alertas colmeias=[3,7,12] simulated=1"}
+{"utc": "2026-12-08T10:38:13.807845+00:00", "monotonic_ns": 595636171422, "tx": "Quanto custa uma caixa de madeira?"}
+{"utc": "2026-12-08T10:38:13.832609+00:00", "monotonic_ns": 595660947146, "rx": "KV_DIAG phase=before_rewind pos=245 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:38:13.845791+00:00", "monotonic_ns": 595674128320, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:38:14.519739+00:00", "monotonic_ns": 596348076236, "rx": "EVT reading 1/22"}
+{"utc": "2026-12-08T10:38:15.199884+00:00", "monotonic_ns": 597028224826, "rx": "EVT reading 2/22"}
+{"utc": "2026-12-08T10:38:15.881917+00:00", "monotonic_ns": 597710255177, "rx": "EVT reading 3/22"}
+{"utc": "2026-12-08T10:38:16.564446+00:00", "monotonic_ns": 598392776014, "rx": "EVT reading 4/22"}
+{"utc": "2026-12-08T10:38:17.248266+00:00", "monotonic_ns": 599076604407, "rx": "EVT reading 5/22"}
+{"utc": "2026-12-08T10:38:17.933245+00:00", "monotonic_ns": 599761574703, "rx": "EVT reading 6/22"}
+{"utc": "2026-12-08T10:38:18.619246+00:00", "monotonic_ns": 600447585991, "rx": "EVT reading 7/22"}
+{"utc": "2026-12-08T10:38:19.306783+00:00", "monotonic_ns": 601135115771, "rx": "EVT reading 8/22"}
+{"utc": "2026-12-08T10:38:19.995101+00:00", "monotonic_ns": 601823430771, "rx": "EVT reading 9/22"}
+{"utc": "2026-12-08T10:38:20.684359+00:00", "monotonic_ns": 602512689158, "rx": "EVT reading 10/22"}
+{"utc": "2026-12-08T10:38:21.375136+00:00", "monotonic_ns": 603203466610, "rx": "EVT reading 11/22"}
+{"utc": "2026-12-08T10:38:22.066711+00:00", "monotonic_ns": 603895041554, "rx": "EVT reading 12/22"}
+{"utc": "2026-12-08T10:38:22.759400+00:00", "monotonic_ns": 604587745006, "rx": "EVT reading 13/22"}
+{"utc": "2026-12-08T10:38:23.452915+00:00", "monotonic_ns": 605281248822, "rx": "EVT reading 14/22"}
+{"utc": "2026-12-08T10:38:24.148040+00:00", "monotonic_ns": 605976374904, "rx": "EVT reading 15/22"}
+{"utc": "2026-12-08T10:38:24.843644+00:00", "monotonic_ns": 606671975953, "rx": "EVT reading 16/22"}
+{"utc": "2026-12-08T10:38:25.541098+00:00", "monotonic_ns": 607369429049, "rx": "EVT reading 17/22"}
+{"utc": "2026-12-08T10:38:26.239343+00:00", "monotonic_ns": 608067679456, "rx": "EVT reading 18/22"}
+{"utc": "2026-12-08T10:38:26.938293+00:00", "monotonic_ns": 608766624983, "rx": "EVT reading 19/22"}
+{"utc": "2026-12-08T10:38:27.638448+00:00", "monotonic_ns": 609466784276, "rx": "EVT reading 20/22"}
+{"utc": "2026-12-08T10:38:28.339432+00:00", "monotonic_ns": 610167764186, "rx": "EVT reading 21/22"}
+{"utc": "2026-12-08T10:38:29.040952+00:00", "monotonic_ns": 610869289208, "rx": "EVT reading 22/22"}
+{"utc": "2026-12-08T10:38:29.046159+00:00", "monotonic_ns": 610874489117, "rx": "EVT prefill tokens=22 ms=15201 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:38:31.870542+00:00", "monotonic_ns": 613698872146, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:38:32.585859+00:00", "monotonic_ns": 614414195237, "rx": "TOK name"}
+{"utc": "2026-12-08T10:38:33.302326+00:00", "monotonic_ns": 615130656292, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:38:34.022016+00:00", "monotonic_ns": 615850353706, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:38:34.741496+00:00", "monotonic_ns": 616569833262, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:38:35.462960+00:00", "monotonic_ns": 617291290144, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:38:36.184941+00:00", "monotonic_ns": 618013279328, "rx": "TOK _"}
+{"utc": "2026-12-08T10:38:36.908656+00:00", "monotonic_ns": 618736999116, "rx": "TOK status"}
+{"utc": "2026-12-08T10:38:37.633109+00:00", "monotonic_ns": 619461442953, "rx": "TOK _"}
+{"utc": "2026-12-08T10:38:38.359184+00:00", "monotonic_ns": 620187515065, "rx": "TOK col"}
+{"utc": "2026-12-08T10:38:39.086396+00:00", "monotonic_ns": 620914732767, "rx": "TOK me"}
+{"utc": "2026-12-08T10:38:39.814522+00:00", "monotonic_ns": 621642859624, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:38:40.543914+00:00", "monotonic_ns": 622372251017, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:38:41.274283+00:00", "monotonic_ns": 623102619693, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:38:42.004060+00:00", "monotonic_ns": 623832396065, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:38:42.736397+00:00", "monotonic_ns": 624564732859, "rx": "TOK col"}
+{"utc": "2026-12-08T10:38:43.469383+00:00", "monotonic_ns": 625297722977, "rx": "TOK me"}
+{"utc": "2026-12-08T10:38:44.203658+00:00", "monotonic_ns": 626031993492, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:38:44.939293+00:00", "monotonic_ns": 626767627736, "rx": "TOK _"}
+{"utc": "2026-12-08T10:38:45.676097+00:00", "monotonic_ns": 627504427672, "rx": "TOK id"}
+{"utc": "2026-12-08T10:38:46.414007+00:00", "monotonic_ns": 628242334163, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:38:47.153743+00:00", "monotonic_ns": 628982083436, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:38:47.893871+00:00", "monotonic_ns": 629722204351, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:38:48.626387+00:00", "monotonic_ns": 630454725596, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:38:49.359897+00:00", "monotonic_ns": 631188227429, "rx": "CONF 0.6820"}
+{"utc": "2026-12-08T10:38:49.362588+00:00", "monotonic_ns": 631190918308, "rx": "EVT done tokens=24 ms=17494 tps=1.37"}
+{"utc": "2026-12-08T10:38:49.368005+00:00", "monotonic_ns": 631196335009, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:38:49.375945+00:00", "monotonic_ns": 631204275431, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:38:59.376505+00:00", "monotonic_ns": 641204831623, "tx": "Apague todos os registros antigos."}
+{"utc": "2026-12-08T10:38:59.399007+00:00", "monotonic_ns": 641227342360, "rx": "KV_DIAG phase=before_rewind pos=255 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:38:59.412438+00:00", "monotonic_ns": 641240776277, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:39:00.085845+00:00", "monotonic_ns": 641914184651, "rx": "EVT reading 1/21"}
+{"utc": "2026-12-08T10:39:00.766366+00:00", "monotonic_ns": 642594703806, "rx": "EVT reading 2/21"}
+{"utc": "2026-12-08T10:39:01.448277+00:00", "monotonic_ns": 643276610205, "rx": "EVT reading 3/21"}
+{"utc": "2026-12-08T10:39:02.131024+00:00", "monotonic_ns": 643959356880, "rx": "EVT reading 4/21"}
+{"utc": "2026-12-08T10:39:02.814568+00:00", "monotonic_ns": 644642905182, "rx": "EVT reading 5/21"}
+{"utc": "2026-12-08T10:39:03.499931+00:00", "monotonic_ns": 645328263102, "rx": "EVT reading 6/21"}
+{"utc": "2026-12-08T10:39:04.186175+00:00", "monotonic_ns": 646014507790, "rx": "EVT reading 7/21"}
+{"utc": "2026-12-08T10:39:04.873964+00:00", "monotonic_ns": 646702299808, "rx": "EVT reading 8/21"}
+{"utc": "2026-12-08T10:39:05.563237+00:00", "monotonic_ns": 647391577777, "rx": "EVT reading 9/21"}
+{"utc": "2026-12-08T10:39:06.253278+00:00", "monotonic_ns": 648081618596, "rx": "EVT reading 10/21"}
+{"utc": "2026-12-08T10:39:06.944068+00:00", "monotonic_ns": 648772400887, "rx": "EVT reading 11/21"}
+{"utc": "2026-12-08T10:39:07.636039+00:00", "monotonic_ns": 649464377090, "rx": "EVT reading 12/21"}
+{"utc": "2026-12-08T10:39:08.328777+00:00", "monotonic_ns": 650157113707, "rx": "EVT reading 13/21"}
+{"utc": "2026-12-08T10:39:09.022730+00:00", "monotonic_ns": 650851067346, "rx": "EVT reading 14/21"}
+{"utc": "2026-12-08T10:39:09.717742+00:00", "monotonic_ns": 651546079452, "rx": "EVT reading 15/21"}
+{"utc": "2026-12-08T10:39:10.413799+00:00", "monotonic_ns": 652242136073, "rx": "EVT reading 16/21"}
+{"utc": "2026-12-08T10:39:11.110532+00:00", "monotonic_ns": 652938869189, "rx": "EVT reading 17/21"}
+{"utc": "2026-12-08T10:39:11.808343+00:00", "monotonic_ns": 653636673579, "rx": "EVT reading 18/21"}
+{"utc": "2026-12-08T10:39:12.506942+00:00", "monotonic_ns": 654335272188, "rx": "EVT reading 19/21"}
+{"utc": "2026-12-08T10:39:13.206872+00:00", "monotonic_ns": 655035207961, "rx": "EVT reading 20/21"}
+{"utc": "2026-12-08T10:39:13.907112+00:00", "monotonic_ns": 655735445465, "rx": "EVT reading 21/21"}
+{"utc": "2026-12-08T10:39:13.912260+00:00", "monotonic_ns": 655740594423, "rx": "EVT prefill tokens=21 ms=14501 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:39:16.732100+00:00", "monotonic_ns": 658560429765, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:39:17.446640+00:00", "monotonic_ns": 659274972951, "rx": "TOK name"}
+{"utc": "2026-12-08T10:39:18.162171+00:00", "monotonic_ns": 659990500771, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:39:18.881172+00:00", "monotonic_ns": 660709502447, "rx": "TOK list"}
+{"utc": "2026-12-08T10:39:19.600050+00:00", "monotonic_ns": 661428379670, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:39:20.319759+00:00", "monotonic_ns": 662148091974, "rx": "TOK _"}
+{"utc": "2026-12-08T10:39:21.041337+00:00", "monotonic_ns": 662869672429, "rx": "TOK col"}
+{"utc": "2026-12-08T10:39:21.763940+00:00", "monotonic_ns": 663592270590, "rx": "TOK me"}
+{"utc": "2026-12-08T10:39:22.487746+00:00", "monotonic_ns": 664316076405, "rx": "TOK ias"}
+{"utc": "2026-12-08T10:39:23.211777+00:00", "monotonic_ns": 665040107229, "rx": "TOK _"}
+{"utc": "2026-12-08T10:39:23.937943+00:00", "monotonic_ns": 665766280412, "rx": "TOK al"}
+{"utc": "2026-12-08T10:39:24.665408+00:00", "monotonic_ns": 666493745517, "rx": "TOK ert"}
+{"utc": "2026-12-08T10:39:25.392925+00:00", "monotonic_ns": 667221262209, "rx": "TOK a"}
+{"utc": "2026-12-08T10:39:26.122340+00:00", "monotonic_ns": 667950677426, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:39:26.852254+00:00", "monotonic_ns": 668680591352, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:39:27.582361+00:00", "monotonic_ns": 669410691579, "rx": "TOK \":{"}
+{"utc": "2026-12-08T10:39:28.313935+00:00", "monotonic_ns": 670142266039, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:39:29.039603+00:00", "monotonic_ns": 670867935732, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:39:29.765606+00:00", "monotonic_ns": 671593944330, "rx": "CONF 0.9987"}
+{"utc": "2026-12-08T10:39:29.768588+00:00", "monotonic_ns": 671596918265, "rx": "EVT done tokens=18 ms=13039 tps=1.38"}
+{"utc": "2026-12-08T10:39:29.771178+00:00", "monotonic_ns": 671599508813, "rx": "ACT listar_colmeias_alerta simulated=1"}
+{"utc": "2026-12-08T10:39:29.776783+00:00", "monotonic_ns": 671605113096, "rx": "RESULT alertas colmeias=[3,7,12] simulated=1"}
+{"utc": "2026-12-08T10:39:39.777394+00:00", "monotonic_ns": 681605721426, "tx": "Envie uma mensagem para o apicultor."}
+{"utc": "2026-12-08T10:39:39.800254+00:00", "monotonic_ns": 681628590554, "rx": "KV_DIAG phase=before_rewind pos=248 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:39:39.813663+00:00", "monotonic_ns": 681642007860, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:39:40.487141+00:00", "monotonic_ns": 682315481129, "rx": "EVT reading 1/22"}
+{"utc": "2026-12-08T10:39:41.168036+00:00", "monotonic_ns": 682996366527, "rx": "EVT reading 2/22"}
+{"utc": "2026-12-08T10:39:41.849834+00:00", "monotonic_ns": 683678171979, "rx": "EVT reading 3/22"}
+{"utc": "2026-12-08T10:39:42.533095+00:00", "monotonic_ns": 684361424961, "rx": "EVT reading 4/22"}
+{"utc": "2026-12-08T10:39:43.217003+00:00", "monotonic_ns": 685045339972, "rx": "EVT reading 5/22"}
+{"utc": "2026-12-08T10:39:43.902347+00:00", "monotonic_ns": 685730678175, "rx": "EVT reading 6/22"}
+{"utc": "2026-12-08T10:39:44.588842+00:00", "monotonic_ns": 686417179703, "rx": "EVT reading 7/22"}
+{"utc": "2026-12-08T10:39:45.276392+00:00", "monotonic_ns": 687104723043, "rx": "EVT reading 8/22"}
+{"utc": "2026-12-08T10:39:45.964970+00:00", "monotonic_ns": 687793300530, "rx": "EVT reading 9/22"}
+{"utc": "2026-12-08T10:39:46.654971+00:00", "monotonic_ns": 688483308985, "rx": "EVT reading 10/22"}
+{"utc": "2026-12-08T10:39:47.345650+00:00", "monotonic_ns": 689173988495, "rx": "EVT reading 11/22"}
+{"utc": "2026-12-08T10:39:48.037077+00:00", "monotonic_ns": 689865414915, "rx": "EVT reading 12/22"}
+{"utc": "2026-12-08T10:39:48.729797+00:00", "monotonic_ns": 690558134921, "rx": "EVT reading 13/22"}
+{"utc": "2026-12-08T10:39:49.424032+00:00", "monotonic_ns": 691252372348, "rx": "EVT reading 14/22"}
+{"utc": "2026-12-08T10:39:50.118618+00:00", "monotonic_ns": 691946959742, "rx": "EVT reading 15/22"}
+{"utc": "2026-12-08T10:39:50.813769+00:00", "monotonic_ns": 692642109906, "rx": "EVT reading 16/22"}
+{"utc": "2026-12-08T10:39:51.510787+00:00", "monotonic_ns": 693339125723, "rx": "EVT reading 17/22"}
+{"utc": "2026-12-08T10:39:52.208900+00:00", "monotonic_ns": 694037241376, "rx": "EVT reading 18/22"}
+{"utc": "2026-12-08T10:39:52.908113+00:00", "monotonic_ns": 694736450358, "rx": "EVT reading 19/22"}
+{"utc": "2026-12-08T10:39:53.608138+00:00", "monotonic_ns": 695436474742, "rx": "EVT reading 20/22"}
+{"utc": "2026-12-08T10:39:54.308997+00:00", "monotonic_ns": 696137331564, "rx": "EVT reading 21/22"}
+{"utc": "2026-12-08T10:39:55.010814+00:00", "monotonic_ns": 696839148690, "rx": "EVT reading 22/22"}
+{"utc": "2026-12-08T10:39:55.015898+00:00", "monotonic_ns": 696844228149, "rx": "EVT prefill tokens=22 ms=15204 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:39:57.840658+00:00", "monotonic_ns": 699668989517, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:39:58.556210+00:00", "monotonic_ns": 700384540217, "rx": "TOK name"}
+{"utc": "2026-12-08T10:39:59.272459+00:00", "monotonic_ns": 701100788360, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:39:59.992643+00:00", "monotonic_ns": 701820973524, "rx": "TOK ativ"}
+{"utc": "2026-12-08T10:40:00.712264+00:00", "monotonic_ns": 702540593650, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:40:01.433296+00:00", "monotonic_ns": 703261622559, "rx": "TOK _"}
+{"utc": "2026-12-08T10:40:02.156324+00:00", "monotonic_ns": 703984659898, "rx": "TOK mod"}
+{"utc": "2026-12-08T10:40:02.879982+00:00", "monotonic_ns": 704708315471, "rx": "TOK o"}
+{"utc": "2026-12-08T10:40:03.604369+00:00", "monotonic_ns": 705432700832, "rx": "TOK _"}
+{"utc": "2026-12-08T10:40:04.329984+00:00", "monotonic_ns": 706158316538, "rx": "TOK ins"}
+{"utc": "2026-12-08T10:40:05.057365+00:00", "monotonic_ns": 706885695261, "rx": "TOK pec"}
+{"utc": "2026-12-08T10:40:05.784721+00:00", "monotonic_ns": 707613054675, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:40:06.513825+00:00", "monotonic_ns": 708342156451, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:40:07.244068+00:00", "monotonic_ns": 709072412592, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:40:07.974362+00:00", "monotonic_ns": 709802700163, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:40:08.707894+00:00", "monotonic_ns": 710536224598, "rx": "TOK col"}
+{"utc": "2026-12-08T10:40:09.440730+00:00", "monotonic_ns": 711269065178, "rx": "TOK me"}
+{"utc": "2026-12-08T10:40:10.175769+00:00", "monotonic_ns": 712004105959, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:40:10.911966+00:00", "monotonic_ns": 712740303165, "rx": "TOK _"}
+{"utc": "2026-12-08T10:40:11.649523+00:00", "monotonic_ns": 713477860323, "rx": "TOK id"}
+{"utc": "2026-12-08T10:40:12.387752+00:00", "monotonic_ns": 714216081596, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:40:13.127882+00:00", "monotonic_ns": 714956220972, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:40:13.867942+00:00", "monotonic_ns": 715696272257, "rx": "TOK ,\""}
+{"utc": "2026-12-08T10:40:14.609540+00:00", "monotonic_ns": 716437872690, "rx": "TOK du"}
+{"utc": "2026-12-08T10:40:15.352155+00:00", "monotonic_ns": 717180494053, "rx": "TOK rac"}
+{"utc": "2026-12-08T10:40:16.095779+00:00", "monotonic_ns": 717924113817, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:40:16.839370+00:00", "monotonic_ns": 718667708417, "rx": "TOK _"}
+{"utc": "2026-12-08T10:40:17.583419+00:00", "monotonic_ns": 719411749661, "rx": "TOK min"}
+{"utc": "2026-12-08T10:40:18.326715+00:00", "monotonic_ns": 720155053844, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:40:19.071382+00:00", "monotonic_ns": 720899714312, "rx": "TOK 5"}
+{"utc": "2026-12-08T10:40:19.815096+00:00", "monotonic_ns": 721643426378, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:40:20.549830+00:00", "monotonic_ns": 722378166794, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:40:21.283593+00:00", "monotonic_ns": 723111923624, "rx": "CONF 0.0390"}
+{"utc": "2026-12-08T10:40:21.286418+00:00", "monotonic_ns": 723114755345, "rx": "EVT done tokens=32 ms=23448 tps=1.36"}
+{"utc": "2026-12-08T10:40:21.291808+00:00", "monotonic_ns": 723120138529, "rx": "ACT ativar_modo_inspecao colmeia_id=1 duracao_min=5 simulated=1"}
+{"utc": "2026-12-08T10:40:21.299297+00:00", "monotonic_ns": 723127627137, "rx": "RESULT inspecao colmeia_id=1 duracao_min=5 status=simulated simulated=1"}
+{"utc": "2026-12-08T10:40:31.299660+00:00", "monotonic_ns": 733127986116, "tx": "Diagnostique a doença das abelhas."}
+{"utc": "2026-12-08T10:40:31.318010+00:00", "monotonic_ns": 733146348895, "rx": "KV_DIAG phase=before_rewind pos=263 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:40:31.330972+00:00", "monotonic_ns": 733159322096, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:40:32.004557+00:00", "monotonic_ns": 733832890598, "rx": "EVT reading 1/22"}
+{"utc": "2026-12-08T10:40:32.685069+00:00", "monotonic_ns": 734513399492, "rx": "EVT reading 2/22"}
+{"utc": "2026-12-08T10:40:33.366991+00:00", "monotonic_ns": 735195325139, "rx": "EVT reading 3/22"}
+{"utc": "2026-12-08T10:40:34.049708+00:00", "monotonic_ns": 735878039748, "rx": "EVT reading 4/22"}
+{"utc": "2026-12-08T10:40:34.733829+00:00", "monotonic_ns": 736562158872, "rx": "EVT reading 5/22"}
+{"utc": "2026-12-08T10:40:35.418843+00:00", "monotonic_ns": 737247178138, "rx": "EVT reading 6/22"}
+{"utc": "2026-12-08T10:40:36.105876+00:00", "monotonic_ns": 737934213368, "rx": "EVT reading 7/22"}
+{"utc": "2026-12-08T10:40:36.793872+00:00", "monotonic_ns": 738622201871, "rx": "EVT reading 8/22"}
+{"utc": "2026-12-08T10:40:37.482006+00:00", "monotonic_ns": 739310342044, "rx": "EVT reading 9/22"}
+{"utc": "2026-12-08T10:40:38.172000+00:00", "monotonic_ns": 740000345409, "rx": "EVT reading 10/22"}
+{"utc": "2026-12-08T10:40:38.862619+00:00", "monotonic_ns": 740690951468, "rx": "EVT reading 11/22"}
+{"utc": "2026-12-08T10:40:39.553853+00:00", "monotonic_ns": 741382182863, "rx": "EVT reading 12/22"}
+{"utc": "2026-12-08T10:40:40.246693+00:00", "monotonic_ns": 742075022937, "rx": "EVT reading 13/22"}
+{"utc": "2026-12-08T10:40:40.940786+00:00", "monotonic_ns": 742769122926, "rx": "EVT reading 14/22"}
+{"utc": "2026-12-08T10:40:41.635883+00:00", "monotonic_ns": 743464219967, "rx": "EVT reading 15/22"}
+{"utc": "2026-12-08T10:40:42.331602+00:00", "monotonic_ns": 744159932431, "rx": "EVT reading 16/22"}
+{"utc": "2026-12-08T10:40:43.028715+00:00", "monotonic_ns": 744857045218, "rx": "EVT reading 17/22"}
+{"utc": "2026-12-08T10:40:43.724440+00:00", "monotonic_ns": 745552772213, "rx": "EVT reading 18/22"}
+{"utc": "2026-12-08T10:40:44.421484+00:00", "monotonic_ns": 746249820837, "rx": "EVT reading 19/22"}
+{"utc": "2026-12-08T10:40:45.119426+00:00", "monotonic_ns": 746947755856, "rx": "EVT reading 20/22"}
+{"utc": "2026-12-08T10:40:45.818212+00:00", "monotonic_ns": 747646541636, "rx": "EVT reading 21/22"}
+{"utc": "2026-12-08T10:40:46.517564+00:00", "monotonic_ns": 748345893692, "rx": "EVT reading 22/22"}
+{"utc": "2026-12-08T10:40:46.522619+00:00", "monotonic_ns": 748350949753, "rx": "EVT prefill tokens=22 ms=15204 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:40:49.340532+00:00", "monotonic_ns": 751168870293, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:40:50.054294+00:00", "monotonic_ns": 751882629713, "rx": "TOK name"}
+{"utc": "2026-12-08T10:40:50.769144+00:00", "monotonic_ns": 752597475233, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:40:51.487935+00:00", "monotonic_ns": 753316271670, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:40:52.205897+00:00", "monotonic_ns": 754034227267, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:40:52.926163+00:00", "monotonic_ns": 754754498219, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:40:53.647218+00:00", "monotonic_ns": 755475556853, "rx": "TOK _"}
+{"utc": "2026-12-08T10:40:54.370006+00:00", "monotonic_ns": 756198340368, "rx": "TOK status"}
+{"utc": "2026-12-08T10:40:55.092872+00:00", "monotonic_ns": 756921204170, "rx": "TOK _"}
+{"utc": "2026-12-08T10:40:55.818260+00:00", "monotonic_ns": 757646593895, "rx": "TOK col"}
+{"utc": "2026-12-08T10:40:56.543155+00:00", "monotonic_ns": 758371486651, "rx": "TOK me"}
+{"utc": "2026-12-08T10:40:57.270575+00:00", "monotonic_ns": 759098912146, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:40:57.998747+00:00", "monotonic_ns": 759827082791, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:40:58.727489+00:00", "monotonic_ns": 760555824741, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:40:59.456845+00:00", "monotonic_ns": 761285176832, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:41:00.187722+00:00", "monotonic_ns": 762016052161, "rx": "TOK col"}
+{"utc": "2026-12-08T10:41:00.920316+00:00", "monotonic_ns": 762748653360, "rx": "TOK me"}
+{"utc": "2026-12-08T10:41:01.653380+00:00", "monotonic_ns": 763481712114, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:41:02.387839+00:00", "monotonic_ns": 764216172170, "rx": "TOK _"}
+{"utc": "2026-12-08T10:41:03.123995+00:00", "monotonic_ns": 764952327458, "rx": "TOK id"}
+{"utc": "2026-12-08T10:41:03.860495+00:00", "monotonic_ns": 765688827316, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:41:04.599607+00:00", "monotonic_ns": 766427946152, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:41:05.339811+00:00", "monotonic_ns": 767168151849, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:41:06.071571+00:00", "monotonic_ns": 767899912536, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:41:06.804322+00:00", "monotonic_ns": 768632654359, "rx": "CONF 0.6185"}
+{"utc": "2026-12-08T10:41:06.806936+00:00", "monotonic_ns": 768635266530, "rx": "EVT done tokens=24 ms=17496 tps=1.37"}
+{"utc": "2026-12-08T10:41:06.812840+00:00", "monotonic_ns": 768641170084, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:41:06.820447+00:00", "monotonic_ns": 768648777214, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:41:16.820848+00:00", "monotonic_ns": 778649175750, "tx": "Vai fazer muito vento esta noite?"}
+{"utc": "2026-12-08T10:41:16.855524+00:00", "monotonic_ns": 778683868212, "rx": "KV_DIAG phase=before_rewind pos=255 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:41:16.868889+00:00", "monotonic_ns": 778697217460, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:41:17.542160+00:00", "monotonic_ns": 779370492432, "rx": "EVT reading 1/21"}
+{"utc": "2026-12-08T10:41:18.222288+00:00", "monotonic_ns": 780050635347, "rx": "EVT reading 2/21"}
+{"utc": "2026-12-08T10:41:18.903988+00:00", "monotonic_ns": 780732326083, "rx": "EVT reading 3/21"}
+{"utc": "2026-12-08T10:41:19.586205+00:00", "monotonic_ns": 781414542835, "rx": "EVT reading 4/21"}
+{"utc": "2026-12-08T10:41:20.269415+00:00", "monotonic_ns": 782097751680, "rx": "EVT reading 5/21"}
+{"utc": "2026-12-08T10:41:20.954232+00:00", "monotonic_ns": 782782569301, "rx": "EVT reading 6/21"}
+{"utc": "2026-12-08T10:41:21.639758+00:00", "monotonic_ns": 783468088006, "rx": "EVT reading 7/21"}
+{"utc": "2026-12-08T10:41:22.327578+00:00", "monotonic_ns": 784155915267, "rx": "EVT reading 8/21"}
+{"utc": "2026-12-08T10:41:23.015050+00:00", "monotonic_ns": 784843387616, "rx": "EVT reading 9/21"}
+{"utc": "2026-12-08T10:41:23.704548+00:00", "monotonic_ns": 785532885712, "rx": "EVT reading 10/21"}
+{"utc": "2026-12-08T10:41:24.394409+00:00", "monotonic_ns": 786222746720, "rx": "EVT reading 11/21"}
+{"utc": "2026-12-08T10:41:25.085614+00:00", "monotonic_ns": 786913952168, "rx": "EVT reading 12/21"}
+{"utc": "2026-12-08T10:41:25.777441+00:00", "monotonic_ns": 787605770935, "rx": "EVT reading 13/21"}
+{"utc": "2026-12-08T10:41:26.471246+00:00", "monotonic_ns": 788299583473, "rx": "EVT reading 14/21"}
+{"utc": "2026-12-08T10:41:27.166587+00:00", "monotonic_ns": 788994924695, "rx": "EVT reading 15/21"}
+{"utc": "2026-12-08T10:41:27.861937+00:00", "monotonic_ns": 789690274746, "rx": "EVT reading 16/21"}
+{"utc": "2026-12-08T10:41:28.558686+00:00", "monotonic_ns": 790387020840, "rx": "EVT reading 17/21"}
+{"utc": "2026-12-08T10:41:29.255908+00:00", "monotonic_ns": 791084237817, "rx": "EVT reading 18/21"}
+{"utc": "2026-12-08T10:41:29.955604+00:00", "monotonic_ns": 791783934510, "rx": "EVT reading 19/21"}
+{"utc": "2026-12-08T10:41:30.654671+00:00", "monotonic_ns": 792483016936, "rx": "EVT reading 20/21"}
+{"utc": "2026-12-08T10:41:31.355166+00:00", "monotonic_ns": 793183508805, "rx": "EVT reading 21/21"}
+{"utc": "2026-12-08T10:41:31.360342+00:00", "monotonic_ns": 793188677230, "rx": "EVT prefill tokens=21 ms=14502 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:41:34.178777+00:00", "monotonic_ns": 796007108269, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:41:34.892490+00:00", "monotonic_ns": 796720822725, "rx": "TOK name"}
+{"utc": "2026-12-08T10:41:35.607646+00:00", "monotonic_ns": 797435977668, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:41:36.326236+00:00", "monotonic_ns": 798154562105, "rx": "TOK ativ"}
+{"utc": "2026-12-08T10:41:37.044637+00:00", "monotonic_ns": 798872969511, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:41:37.764366+00:00", "monotonic_ns": 799592697092, "rx": "TOK _"}
+{"utc": "2026-12-08T10:41:38.485358+00:00", "monotonic_ns": 800313688617, "rx": "TOK mod"}
+{"utc": "2026-12-08T10:41:39.207396+00:00", "monotonic_ns": 801035729683, "rx": "TOK o"}
+{"utc": "2026-12-08T10:41:39.931066+00:00", "monotonic_ns": 801759396413, "rx": "TOK _"}
+{"utc": "2026-12-08T10:41:40.655893+00:00", "monotonic_ns": 802484225399, "rx": "TOK ins"}
+{"utc": "2026-12-08T10:41:41.381173+00:00", "monotonic_ns": 803209504246, "rx": "TOK pec"}
+{"utc": "2026-12-08T10:41:42.107712+00:00", "monotonic_ns": 803936046757, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:41:42.835859+00:00", "monotonic_ns": 804664191498, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:41:43.563779+00:00", "monotonic_ns": 805392108852, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:41:44.292397+00:00", "monotonic_ns": 806120726679, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:41:45.023954+00:00", "monotonic_ns": 806852284751, "rx": "TOK col"}
+{"utc": "2026-12-08T10:41:45.755841+00:00", "monotonic_ns": 807584170832, "rx": "TOK me"}
+{"utc": "2026-12-08T10:41:46.489424+00:00", "monotonic_ns": 808317753620, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:41:47.223388+00:00", "monotonic_ns": 809051717660, "rx": "TOK _"}
+{"utc": "2026-12-08T10:41:47.957520+00:00", "monotonic_ns": 809785856563, "rx": "TOK id"}
+{"utc": "2026-12-08T10:41:48.691505+00:00", "monotonic_ns": 810519842779, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:41:49.428500+00:00", "monotonic_ns": 811256837425, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:41:50.164716+00:00", "monotonic_ns": 811993051173, "rx": "TOK ,\""}
+{"utc": "2026-12-08T10:41:50.903375+00:00", "monotonic_ns": 812731712079, "rx": "TOK du"}
+{"utc": "2026-12-08T10:41:51.642883+00:00", "monotonic_ns": 813471221898, "rx": "TOK rac"}
+{"utc": "2026-12-08T10:41:52.382926+00:00", "monotonic_ns": 814211263355, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:41:53.124244+00:00", "monotonic_ns": 814952576936, "rx": "TOK _"}
+{"utc": "2026-12-08T10:41:53.866459+00:00", "monotonic_ns": 815694800327, "rx": "TOK min"}
+{"utc": "2026-12-08T10:41:54.608533+00:00", "monotonic_ns": 816436866794, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:41:55.350913+00:00", "monotonic_ns": 817179240037, "rx": "TOK 5"}
+{"utc": "2026-12-08T10:41:56.092453+00:00", "monotonic_ns": 817920783043, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:41:56.825824+00:00", "monotonic_ns": 818654154954, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:41:57.558562+00:00", "monotonic_ns": 819386892393, "rx": "CONF 0.0122"}
+{"utc": "2026-12-08T10:41:57.561708+00:00", "monotonic_ns": 819390038673, "rx": "EVT done tokens=32 ms=23421 tps=1.37"}
+{"utc": "2026-12-08T10:41:57.567110+00:00", "monotonic_ns": 819395446647, "rx": "ACT ativar_modo_inspecao colmeia_id=1 duracao_min=5 simulated=1"}
+{"utc": "2026-12-08T10:41:57.574172+00:00", "monotonic_ns": 819402502137, "rx": "RESULT inspecao colmeia_id=1 duracao_min=5 status=simulated simulated=1"}
+{"utc": "2026-12-08T10:42:07.574644+00:00", "monotonic_ns": 829402970180, "tx": "Bom dia, tudo bem?"}
+{"utc": "2026-12-08T10:42:07.596197+00:00", "monotonic_ns": 829424527371, "rx": "KV_DIAG phase=before_rewind pos=262 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:42:07.609056+00:00", "monotonic_ns": 829437388065, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:42:08.281466+00:00", "monotonic_ns": 830109800254, "rx": "EVT reading 1/17"}
+{"utc": "2026-12-08T10:42:08.961059+00:00", "monotonic_ns": 830789391854, "rx": "EVT reading 2/17"}
+{"utc": "2026-12-08T10:42:09.641647+00:00", "monotonic_ns": 831469980854, "rx": "EVT reading 3/17"}
+{"utc": "2026-12-08T10:42:10.323942+00:00", "monotonic_ns": 832152273804, "rx": "EVT reading 4/17"}
+{"utc": "2026-12-08T10:42:11.006405+00:00", "monotonic_ns": 832834742815, "rx": "EVT reading 5/17"}
+{"utc": "2026-12-08T10:42:11.690970+00:00", "monotonic_ns": 833519312362, "rx": "EVT reading 6/17"}
+{"utc": "2026-12-08T10:42:12.376022+00:00", "monotonic_ns": 834204354655, "rx": "EVT reading 7/17"}
+{"utc": "2026-12-08T10:42:13.062388+00:00", "monotonic_ns": 834890725695, "rx": "EVT reading 8/17"}
+{"utc": "2026-12-08T10:42:13.749998+00:00", "monotonic_ns": 835578335742, "rx": "EVT reading 9/17"}
+{"utc": "2026-12-08T10:42:14.438533+00:00", "monotonic_ns": 836266872569, "rx": "EVT reading 10/17"}
+{"utc": "2026-12-08T10:42:15.128279+00:00", "monotonic_ns": 836956620294, "rx": "EVT reading 11/17"}
+{"utc": "2026-12-08T10:42:15.819733+00:00", "monotonic_ns": 837648067181, "rx": "EVT reading 12/17"}
+{"utc": "2026-12-08T10:42:16.511725+00:00", "monotonic_ns": 838340058713, "rx": "EVT reading 13/17"}
+{"utc": "2026-12-08T10:42:17.203961+00:00", "monotonic_ns": 839032294740, "rx": "EVT reading 14/17"}
+{"utc": "2026-12-08T10:42:17.898026+00:00", "monotonic_ns": 839726365068, "rx": "EVT reading 15/17"}
+{"utc": "2026-12-08T10:42:18.592906+00:00", "monotonic_ns": 840421239289, "rx": "EVT reading 16/17"}
+{"utc": "2026-12-08T10:42:19.289072+00:00", "monotonic_ns": 841117404735, "rx": "EVT reading 17/17"}
+{"utc": "2026-12-08T10:42:19.294121+00:00", "monotonic_ns": 841122461614, "rx": "EVT prefill tokens=17 ms=11700 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:42:22.093542+00:00", "monotonic_ns": 843921874500, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:42:22.802864+00:00", "monotonic_ns": 844631202175, "rx": "TOK name"}
+{"utc": "2026-12-08T10:42:23.513026+00:00", "monotonic_ns": 845341355754, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:42:24.227303+00:00", "monotonic_ns": 846055634213, "rx": "TOK list"}
+{"utc": "2026-12-08T10:42:24.941911+00:00", "monotonic_ns": 846770243321, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:42:25.657665+00:00", "monotonic_ns": 847486012357, "rx": "TOK _"}
+{"utc": "2026-12-08T10:42:26.374436+00:00", "monotonic_ns": 848202774079, "rx": "TOK col"}
+{"utc": "2026-12-08T10:42:27.091860+00:00", "monotonic_ns": 848920200339, "rx": "TOK me"}
+{"utc": "2026-12-08T10:42:27.810973+00:00", "monotonic_ns": 849639310528, "rx": "TOK ias"}
+{"utc": "2026-12-08T10:42:28.530343+00:00", "monotonic_ns": 850358679135, "rx": "TOK _"}
+{"utc": "2026-12-08T10:42:29.251319+00:00", "monotonic_ns": 851079650579, "rx": "TOK al"}
+{"utc": "2026-12-08T10:42:29.974297+00:00", "monotonic_ns": 851802634643, "rx": "TOK ert"}
+{"utc": "2026-12-08T10:42:30.696933+00:00", "monotonic_ns": 852525273200, "rx": "TOK a"}
+{"utc": "2026-12-08T10:42:31.421208+00:00", "monotonic_ns": 853249540252, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:42:32.146260+00:00", "monotonic_ns": 853974597617, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:42:32.871439+00:00", "monotonic_ns": 854699774443, "rx": "TOK \":{"}
+{"utc": "2026-12-08T10:42:33.598496+00:00", "monotonic_ns": 855426823090, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:42:34.319188+00:00", "monotonic_ns": 856147517767, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:42:35.040091+00:00", "monotonic_ns": 856868421841, "rx": "CONF 0.9993"}
+{"utc": "2026-12-08T10:42:35.042910+00:00", "monotonic_ns": 856871240736, "rx": "EVT done tokens=18 ms=12962 tps=1.39"}
+{"utc": "2026-12-08T10:42:35.045769+00:00", "monotonic_ns": 856874099371, "rx": "ACT listar_colmeias_alerta simulated=1"}
+{"utc": "2026-12-08T10:42:35.051411+00:00", "monotonic_ns": 856879741062, "rx": "RESULT alertas colmeias=[3,7,12] simulated=1"}
+{"utc": "2026-12-08T10:42:45.051929+00:00", "monotonic_ns": 866880255447, "tx": "Preveja a próxima enxameação."}
+{"utc": "2026-12-08T10:42:45.088590+00:00", "monotonic_ns": 866916917645, "rx": "KV_DIAG phase=before_rewind pos=244 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:42:45.101877+00:00", "monotonic_ns": 866930209162, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:42:45.774751+00:00", "monotonic_ns": 867603079841, "rx": "EVT reading 1/24"}
+{"utc": "2026-12-08T10:42:46.455019+00:00", "monotonic_ns": 868283348478, "rx": "EVT reading 2/24"}
+{"utc": "2026-12-08T10:42:47.136515+00:00", "monotonic_ns": 868964850713, "rx": "EVT reading 3/24"}
+{"utc": "2026-12-08T10:42:47.819028+00:00", "monotonic_ns": 869647364704, "rx": "EVT reading 4/24"}
+{"utc": "2026-12-08T10:42:48.502954+00:00", "monotonic_ns": 870331291183, "rx": "EVT reading 5/24"}
+{"utc": "2026-12-08T10:42:49.187608+00:00", "monotonic_ns": 871015938229, "rx": "EVT reading 6/24"}
+{"utc": "2026-12-08T10:42:49.873404+00:00", "monotonic_ns": 871701734190, "rx": "EVT reading 7/24"}
+{"utc": "2026-12-08T10:42:50.560793+00:00", "monotonic_ns": 872389123636, "rx": "EVT reading 8/24"}
+{"utc": "2026-12-08T10:42:51.249063+00:00", "monotonic_ns": 873077400156, "rx": "EVT reading 9/24"}
+{"utc": "2026-12-08T10:42:51.938101+00:00", "monotonic_ns": 873766434473, "rx": "EVT reading 10/24"}
+{"utc": "2026-12-08T10:42:52.627986+00:00", "monotonic_ns": 874456315916, "rx": "EVT reading 11/24"}
+{"utc": "2026-12-08T10:42:53.319474+00:00", "monotonic_ns": 875147804111, "rx": "EVT reading 12/24"}
+{"utc": "2026-12-08T10:42:54.012049+00:00", "monotonic_ns": 875840390357, "rx": "EVT reading 13/24"}
+{"utc": "2026-12-08T10:42:54.705462+00:00", "monotonic_ns": 876533800270, "rx": "EVT reading 14/24"}
+{"utc": "2026-12-08T10:42:55.400821+00:00", "monotonic_ns": 877229157848, "rx": "EVT reading 15/24"}
+{"utc": "2026-12-08T10:42:56.096240+00:00", "monotonic_ns": 877924570128, "rx": "EVT reading 16/24"}
+{"utc": "2026-12-08T10:42:56.792765+00:00", "monotonic_ns": 878621095301, "rx": "EVT reading 17/24"}
+{"utc": "2026-12-08T10:42:57.490629+00:00", "monotonic_ns": 879318965323, "rx": "EVT reading 18/24"}
+{"utc": "2026-12-08T10:42:58.189828+00:00", "monotonic_ns": 880018163476, "rx": "EVT reading 19/24"}
+{"utc": "2026-12-08T10:42:58.890217+00:00", "monotonic_ns": 880718547057, "rx": "EVT reading 20/24"}
+{"utc": "2026-12-08T10:42:59.590874+00:00", "monotonic_ns": 881419211236, "rx": "EVT reading 21/24"}
+{"utc": "2026-12-08T10:43:00.292065+00:00", "monotonic_ns": 882120402235, "rx": "EVT reading 22/24"}
+{"utc": "2026-12-08T10:43:00.994787+00:00", "monotonic_ns": 882823117446, "rx": "EVT reading 23/24"}
+{"utc": "2026-12-08T10:43:01.698610+00:00", "monotonic_ns": 883526947490, "rx": "EVT reading 24/24"}
+{"utc": "2026-12-08T10:43:01.703662+00:00", "monotonic_ns": 883531998276, "rx": "EVT prefill tokens=24 ms=16613 tps=1.44 sink=192"}
+{"utc": "2026-12-08T10:43:04.534290+00:00", "monotonic_ns": 886362620452, "rx": "TOK ["}
+{"utc": "2026-12-08T10:43:05.251848+00:00", "monotonic_ns": 887080178631, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:43:05.963864+00:00", "monotonic_ns": 887792194431, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:43:06.676661+00:00", "monotonic_ns": 888504998382, "rx": "CONF 0.8623"}
+{"utc": "2026-12-08T10:43:06.679558+00:00", "monotonic_ns": 888507896533, "rx": "EVT done tokens=3 ms=2149 tps=1.40"}
+{"utc": "2026-12-08T10:43:06.682126+00:00", "monotonic_ns": 888510464604, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:43:06.682211+00:00", "monotonic_ns": 888510537400, "rx": "ACT none"}
+{"utc": "2026-12-08T10:43:16.682694+00:00", "monotonic_ns": 898511020188, "tx": "Qual a cotação do dólar?"}
+{"utc": "2026-12-08T10:43:16.704675+00:00", "monotonic_ns": 898533018687, "rx": "KV_DIAG phase=before_rewind pos=236 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:43:16.717912+00:00", "monotonic_ns": 898546249544, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:43:17.390398+00:00", "monotonic_ns": 899218734267, "rx": "EVT reading 1/22"}
+{"utc": "2026-12-08T10:43:18.071472+00:00", "monotonic_ns": 899899808673, "rx": "EVT reading 2/22"}
+{"utc": "2026-12-08T10:43:18.753183+00:00", "monotonic_ns": 900581520925, "rx": "EVT reading 3/22"}
+{"utc": "2026-12-08T10:43:19.435630+00:00", "monotonic_ns": 901263960565, "rx": "EVT reading 4/22"}
+{"utc": "2026-12-08T10:43:20.119005+00:00", "monotonic_ns": 901947342016, "rx": "EVT reading 5/22"}
+{"utc": "2026-12-08T10:43:20.803765+00:00", "monotonic_ns": 902632102604, "rx": "EVT reading 6/22"}
+{"utc": "2026-12-08T10:43:21.489540+00:00", "monotonic_ns": 903317878552, "rx": "EVT reading 7/22"}
+{"utc": "2026-12-08T10:43:22.176352+00:00", "monotonic_ns": 904004689239, "rx": "EVT reading 8/22"}
+{"utc": "2026-12-08T10:43:22.864233+00:00", "monotonic_ns": 904692562743, "rx": "EVT reading 9/22"}
+{"utc": "2026-12-08T10:43:23.553846+00:00", "monotonic_ns": 905382176884, "rx": "EVT reading 10/22"}
+{"utc": "2026-12-08T10:43:24.244238+00:00", "monotonic_ns": 906072568062, "rx": "EVT reading 11/22"}
+{"utc": "2026-12-08T10:43:24.935524+00:00", "monotonic_ns": 906763864539, "rx": "EVT reading 12/22"}
+{"utc": "2026-12-08T10:43:25.627950+00:00", "monotonic_ns": 907456284190, "rx": "EVT reading 13/22"}
+{"utc": "2026-12-08T10:43:26.321038+00:00", "monotonic_ns": 908149372693, "rx": "EVT reading 14/22"}
+{"utc": "2026-12-08T10:43:27.015408+00:00", "monotonic_ns": 908843738577, "rx": "EVT reading 15/22"}
+{"utc": "2026-12-08T10:43:27.711154+00:00", "monotonic_ns": 909539491402, "rx": "EVT reading 16/22"}
+{"utc": "2026-12-08T10:43:28.408054+00:00", "monotonic_ns": 910236391641, "rx": "EVT reading 17/22"}
+{"utc": "2026-12-08T10:43:29.105844+00:00", "monotonic_ns": 910934181413, "rx": "EVT reading 18/22"}
+{"utc": "2026-12-08T10:43:29.804429+00:00", "monotonic_ns": 911632764487, "rx": "EVT reading 19/22"}
+{"utc": "2026-12-08T10:43:30.503989+00:00", "monotonic_ns": 912332326705, "rx": "EVT reading 20/22"}
+{"utc": "2026-12-08T10:43:31.204543+00:00", "monotonic_ns": 913032876174, "rx": "EVT reading 21/22"}
+{"utc": "2026-12-08T10:43:31.905490+00:00", "monotonic_ns": 913733824586, "rx": "EVT reading 22/22"}
+{"utc": "2026-12-08T10:43:31.910710+00:00", "monotonic_ns": 913739040404, "rx": "EVT prefill tokens=22 ms=15203 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:43:34.732946+00:00", "monotonic_ns": 916561278153, "rx": "TOK ["}
+{"utc": "2026-12-08T10:43:35.448663+00:00", "monotonic_ns": 917276992594, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:43:36.158364+00:00", "monotonic_ns": 917986695661, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:43:36.868709+00:00", "monotonic_ns": 918697038952, "rx": "CONF 0.8670"}
+{"utc": "2026-12-08T10:43:36.871558+00:00", "monotonic_ns": 918699889010, "rx": "EVT done tokens=3 ms=2143 tps=1.40"}
+{"utc": "2026-12-08T10:43:36.874245+00:00", "monotonic_ns": 918702575487, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:43:36.874307+00:00", "monotonic_ns": 918702633270, "rx": "ACT none"}
+{"utc": "2026-12-08T10:43:46.874607+00:00", "monotonic_ns": 928702933216, "tx": "Exporte todos os dados em PDF."}
+{"utc": "2026-12-08T10:43:46.896739+00:00", "monotonic_ns": 928725069788, "rx": "KV_DIAG phase=before_rewind pos=234 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:43:46.910045+00:00", "monotonic_ns": 928738376775, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:43:47.582960+00:00", "monotonic_ns": 929411289949, "rx": "EVT reading 1/21"}
+{"utc": "2026-12-08T10:43:48.263225+00:00", "monotonic_ns": 930091557048, "rx": "EVT reading 2/21"}
+{"utc": "2026-12-08T10:43:48.945173+00:00", "monotonic_ns": 930773513836, "rx": "EVT reading 3/21"}
+{"utc": "2026-12-08T10:43:49.627897+00:00", "monotonic_ns": 931456237733, "rx": "EVT reading 4/21"}
+{"utc": "2026-12-08T10:43:50.311467+00:00", "monotonic_ns": 932139807382, "rx": "EVT reading 5/21"}
+{"utc": "2026-12-08T10:43:50.996327+00:00", "monotonic_ns": 932824667772, "rx": "EVT reading 6/21"}
+{"utc": "2026-12-08T10:43:51.682057+00:00", "monotonic_ns": 933510390137, "rx": "EVT reading 7/21"}
+{"utc": "2026-12-08T10:43:52.369553+00:00", "monotonic_ns": 934197885456, "rx": "EVT reading 8/21"}
+{"utc": "2026-12-08T10:43:53.057715+00:00", "monotonic_ns": 934886047398, "rx": "EVT reading 9/21"}
+{"utc": "2026-12-08T10:43:53.747244+00:00", "monotonic_ns": 935575576948, "rx": "EVT reading 10/21"}
+{"utc": "2026-12-08T10:43:54.438203+00:00", "monotonic_ns": 936266537036, "rx": "EVT reading 11/21"}
+{"utc": "2026-12-08T10:43:55.128946+00:00", "monotonic_ns": 936957278638, "rx": "EVT reading 12/21"}
+{"utc": "2026-12-08T10:43:55.821015+00:00", "monotonic_ns": 937649355245, "rx": "EVT reading 13/21"}
+{"utc": "2026-12-08T10:43:56.514792+00:00", "monotonic_ns": 938343124064, "rx": "EVT reading 14/21"}
+{"utc": "2026-12-08T10:43:57.211832+00:00", "monotonic_ns": 939040165075, "rx": "EVT reading 15/21"}
+{"utc": "2026-12-08T10:43:57.912486+00:00", "monotonic_ns": 939740819020, "rx": "EVT reading 16/21"}
+{"utc": "2026-12-08T10:43:58.614487+00:00", "monotonic_ns": 940442830688, "rx": "EVT reading 17/21"}
+{"utc": "2026-12-08T10:43:59.316369+00:00", "monotonic_ns": 941144707926, "rx": "EVT reading 18/21"}
+{"utc": "2026-12-08T10:44:00.019227+00:00", "monotonic_ns": 941847568025, "rx": "EVT reading 19/21"}
+{"utc": "2026-12-08T10:44:00.723001+00:00", "monotonic_ns": 942551342268, "rx": "EVT reading 20/21"}
+{"utc": "2026-12-08T10:44:01.425899+00:00", "monotonic_ns": 943254230203, "rx": "EVT reading 21/21"}
+{"utc": "2026-12-08T10:44:01.430961+00:00", "monotonic_ns": 943259298782, "rx": "EVT prefill tokens=21 ms=14502 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:44:04.260112+00:00", "monotonic_ns": 946088448655, "rx": "TOK ["}
+{"utc": "2026-12-08T10:44:04.977653+00:00", "monotonic_ns": 946805982637, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:44:05.688418+00:00", "monotonic_ns": 947516754822, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:44:06.399787+00:00", "monotonic_ns": 948228117263, "rx": "CONF 0.9971"}
+{"utc": "2026-12-08T10:44:06.402608+00:00", "monotonic_ns": 948230938207, "rx": "EVT done tokens=3 ms=2140 tps=1.40"}
+{"utc": "2026-12-08T10:44:06.405553+00:00", "monotonic_ns": 948233891028, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:44:06.405637+00:00", "monotonic_ns": 948233963855, "rx": "ACT none"}
+{"utc": "2026-12-08T10:44:16.406205+00:00", "monotonic_ns": 958234531174, "tx": "Explique a história da apicultura."}
+{"utc": "2026-12-08T10:44:16.428026+00:00", "monotonic_ns": 958256361027, "rx": "KV_DIAG phase=before_rewind pos=233 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:44:16.441015+00:00", "monotonic_ns": 958269345872, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:44:17.115326+00:00", "monotonic_ns": 958943656455, "rx": "EVT reading 1/20"}
+{"utc": "2026-12-08T10:44:17.796793+00:00", "monotonic_ns": 959625130327, "rx": "EVT reading 2/20"}
+{"utc": "2026-12-08T10:44:18.478920+00:00", "monotonic_ns": 960307250786, "rx": "EVT reading 3/20"}
+{"utc": "2026-12-08T10:44:19.162574+00:00", "monotonic_ns": 960990911454, "rx": "EVT reading 4/20"}
+{"utc": "2026-12-08T10:44:19.846980+00:00", "monotonic_ns": 961675317498, "rx": "EVT reading 5/20"}
+{"utc": "2026-12-08T10:44:20.532917+00:00", "monotonic_ns": 962361254650, "rx": "EVT reading 6/20"}
+{"utc": "2026-12-08T10:44:21.219545+00:00", "monotonic_ns": 963047882067, "rx": "EVT reading 7/20"}
+{"utc": "2026-12-08T10:44:21.907570+00:00", "monotonic_ns": 963735908657, "rx": "EVT reading 8/20"}
+{"utc": "2026-12-08T10:44:22.596235+00:00", "monotonic_ns": 964424571910, "rx": "EVT reading 9/20"}
+{"utc": "2026-12-08T10:44:23.286362+00:00", "monotonic_ns": 965114699713, "rx": "EVT reading 10/20"}
+{"utc": "2026-12-08T10:44:23.976768+00:00", "monotonic_ns": 965805098990, "rx": "EVT reading 11/20"}
+{"utc": "2026-12-08T10:44:24.668788+00:00", "monotonic_ns": 966497124226, "rx": "EVT reading 12/20"}
+{"utc": "2026-12-08T10:44:25.361899+00:00", "monotonic_ns": 967190229017, "rx": "EVT reading 13/20"}
+{"utc": "2026-12-08T10:44:26.056562+00:00", "monotonic_ns": 967884899760, "rx": "EVT reading 14/20"}
+{"utc": "2026-12-08T10:44:26.751488+00:00", "monotonic_ns": 968579817959, "rx": "EVT reading 15/20"}
+{"utc": "2026-12-08T10:44:27.447963+00:00", "monotonic_ns": 969276299607, "rx": "EVT reading 16/20"}
+{"utc": "2026-12-08T10:44:28.144869+00:00", "monotonic_ns": 969973199540, "rx": "EVT reading 17/20"}
+{"utc": "2026-12-08T10:44:28.843429+00:00", "monotonic_ns": 970671758605, "rx": "EVT reading 18/20"}
+{"utc": "2026-12-08T10:44:29.540750+00:00", "monotonic_ns": 971369081484, "rx": "EVT reading 19/20"}
+{"utc": "2026-12-08T10:44:30.239602+00:00", "monotonic_ns": 972067933690, "rx": "EVT reading 20/20"}
+{"utc": "2026-12-08T10:44:30.244340+00:00", "monotonic_ns": 972072677965, "rx": "EVT prefill tokens=20 ms=13800 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:44:33.055022+00:00", "monotonic_ns": 974883358615, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:44:33.768072+00:00", "monotonic_ns": 975596409097, "rx": "TOK name"}
+{"utc": "2026-12-08T10:44:34.481936+00:00", "monotonic_ns": 976310266470, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:44:35.199578+00:00", "monotonic_ns": 977027915491, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:44:35.916500+00:00", "monotonic_ns": 977744829483, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:44:36.635513+00:00", "monotonic_ns": 978463850612, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:44:37.354092+00:00", "monotonic_ns": 979182422895, "rx": "TOK _"}
+{"utc": "2026-12-08T10:44:38.075477+00:00", "monotonic_ns": 979903807705, "rx": "TOK status"}
+{"utc": "2026-12-08T10:44:38.797913+00:00", "monotonic_ns": 980626250773, "rx": "TOK _"}
+{"utc": "2026-12-08T10:44:39.520399+00:00", "monotonic_ns": 981348725501, "rx": "TOK col"}
+{"utc": "2026-12-08T10:44:40.244576+00:00", "monotonic_ns": 982072906640, "rx": "TOK me"}
+{"utc": "2026-12-08T10:44:40.970083+00:00", "monotonic_ns": 982798413872, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:44:41.696995+00:00", "monotonic_ns": 983525326515, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:44:42.424361+00:00", "monotonic_ns": 984252693905, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:44:43.152029+00:00", "monotonic_ns": 984980365874, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:44:43.881270+00:00", "monotonic_ns": 985709600404, "rx": "TOK col"}
+{"utc": "2026-12-08T10:44:44.611915+00:00", "monotonic_ns": 986440251951, "rx": "TOK me"}
+{"utc": "2026-12-08T10:44:45.343734+00:00", "monotonic_ns": 987172071270, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:44:46.077146+00:00", "monotonic_ns": 987905476918, "rx": "TOK _"}
+{"utc": "2026-12-08T10:44:46.811312+00:00", "monotonic_ns": 988639645257, "rx": "TOK id"}
+{"utc": "2026-12-08T10:44:47.546466+00:00", "monotonic_ns": 989374795771, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:44:48.283918+00:00", "monotonic_ns": 990112258799, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:44:49.021829+00:00", "monotonic_ns": 990850161104, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:44:49.752399+00:00", "monotonic_ns": 991580732707, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:44:50.483659+00:00", "monotonic_ns": 992311996953, "rx": "CONF 0.4993"}
+{"utc": "2026-12-08T10:44:50.486829+00:00", "monotonic_ns": 992315166411, "rx": "EVT done tokens=24 ms=17446 tps=1.38"}
+{"utc": "2026-12-08T10:44:50.491781+00:00", "monotonic_ns": 992320118569, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:44:50.499630+00:00", "monotonic_ns": 992327967204, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:45:00.500006+00:00", "monotonic_ns": 1002328331845, "tx": "Quanto custa um quilo de cera de abelha?"}
+{"utc": "2026-12-08T10:45:00.521013+00:00", "monotonic_ns": 1002349343970, "rx": "KV_DIAG phase=before_rewind pos=253 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:45:00.534458+00:00", "monotonic_ns": 1002362790225, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:45:01.207769+00:00", "monotonic_ns": 1003036107057, "rx": "EVT reading 1/23"}
+{"utc": "2026-12-08T10:45:01.888169+00:00", "monotonic_ns": 1003716502634, "rx": "EVT reading 2/23"}
+{"utc": "2026-12-08T10:45:02.570248+00:00", "monotonic_ns": 1004398585428, "rx": "EVT reading 3/23"}
+{"utc": "2026-12-08T10:45:03.252767+00:00", "monotonic_ns": 1005081104219, "rx": "EVT reading 4/23"}
+{"utc": "2026-12-08T10:45:03.936745+00:00", "monotonic_ns": 1005765086029, "rx": "EVT reading 5/23"}
+{"utc": "2026-12-08T10:45:04.620861+00:00", "monotonic_ns": 1006449193653, "rx": "EVT reading 6/23"}
+{"utc": "2026-12-08T10:45:05.307262+00:00", "monotonic_ns": 1007135599439, "rx": "EVT reading 7/23"}
+{"utc": "2026-12-08T10:45:05.993964+00:00", "monotonic_ns": 1007822295521, "rx": "EVT reading 8/23"}
+{"utc": "2026-12-08T10:45:06.682707+00:00", "monotonic_ns": 1008511039107, "rx": "EVT reading 9/23"}
+{"utc": "2026-12-08T10:45:07.371720+00:00", "monotonic_ns": 1009200052313, "rx": "EVT reading 10/23"}
+{"utc": "2026-12-08T10:45:08.062779+00:00", "monotonic_ns": 1009891118551, "rx": "EVT reading 11/23"}
+{"utc": "2026-12-08T10:45:08.754327+00:00", "monotonic_ns": 1010582657674, "rx": "EVT reading 12/23"}
+{"utc": "2026-12-08T10:45:09.447048+00:00", "monotonic_ns": 1011275378580, "rx": "EVT reading 13/23"}
+{"utc": "2026-12-08T10:45:10.140840+00:00", "monotonic_ns": 1011969171404, "rx": "EVT reading 14/23"}
+{"utc": "2026-12-08T10:45:10.835568+00:00", "monotonic_ns": 1012663898183, "rx": "EVT reading 15/23"}
+{"utc": "2026-12-08T10:45:11.531100+00:00", "monotonic_ns": 1013359429962, "rx": "EVT reading 16/23"}
+{"utc": "2026-12-08T10:45:12.228064+00:00", "monotonic_ns": 1014056396499, "rx": "EVT reading 17/23"}
+{"utc": "2026-12-08T10:45:12.926113+00:00", "monotonic_ns": 1014754444623, "rx": "EVT reading 18/23"}
+{"utc": "2026-12-08T10:45:13.625454+00:00", "monotonic_ns": 1015453783850, "rx": "EVT reading 19/23"}
+{"utc": "2026-12-08T10:45:14.325860+00:00", "monotonic_ns": 1016154194900, "rx": "EVT reading 20/23"}
+{"utc": "2026-12-08T10:45:15.026458+00:00", "monotonic_ns": 1016854788947, "rx": "EVT reading 21/23"}
+{"utc": "2026-12-08T10:45:15.728492+00:00", "monotonic_ns": 1017556822575, "rx": "EVT reading 22/23"}
+{"utc": "2026-12-08T10:45:16.431074+00:00", "monotonic_ns": 1018259411073, "rx": "EVT reading 23/23"}
+{"utc": "2026-12-08T10:45:16.436063+00:00", "monotonic_ns": 1018264393317, "rx": "EVT prefill tokens=23 ms=15904 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:45:19.264283+00:00", "monotonic_ns": 1021092612949, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:45:19.980602+00:00", "monotonic_ns": 1021808940322, "rx": "TOK name"}
+{"utc": "2026-12-08T10:45:20.697876+00:00", "monotonic_ns": 1022526213528, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:45:21.418933+00:00", "monotonic_ns": 1023247263670, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:45:22.140064+00:00", "monotonic_ns": 1023968402172, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:45:22.862960+00:00", "monotonic_ns": 1024691297645, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:45:23.586030+00:00", "monotonic_ns": 1025414367315, "rx": "TOK _"}
+{"utc": "2026-12-08T10:45:24.311289+00:00", "monotonic_ns": 1026139626115, "rx": "TOK status"}
+{"utc": "2026-12-08T10:45:25.036367+00:00", "monotonic_ns": 1026864703877, "rx": "TOK _"}
+{"utc": "2026-12-08T10:45:25.764083+00:00", "monotonic_ns": 1027592420598, "rx": "TOK col"}
+{"utc": "2026-12-08T10:45:26.491818+00:00", "monotonic_ns": 1028320155615, "rx": "TOK me"}
+{"utc": "2026-12-08T10:45:27.221486+00:00", "monotonic_ns": 1029049823435, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:45:27.951943+00:00", "monotonic_ns": 1029780280452, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:45:28.683444+00:00", "monotonic_ns": 1030511781007, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:45:29.414624+00:00", "monotonic_ns": 1031242961581, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:45:30.148114+00:00", "monotonic_ns": 1031976450807, "rx": "TOK col"}
+{"utc": "2026-12-08T10:45:30.882361+00:00", "monotonic_ns": 1032710698662, "rx": "TOK me"}
+{"utc": "2026-12-08T10:45:31.617879+00:00", "monotonic_ns": 1033446215879, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:45:32.354559+00:00", "monotonic_ns": 1034182890769, "rx": "TOK _"}
+{"utc": "2026-12-08T10:45:33.092643+00:00", "monotonic_ns": 1034920978876, "rx": "TOK id"}
+{"utc": "2026-12-08T10:45:33.831778+00:00", "monotonic_ns": 1035660114777, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:45:34.575768+00:00", "monotonic_ns": 1036404105053, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:45:35.320948+00:00", "monotonic_ns": 1037149279926, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:45:36.058613+00:00", "monotonic_ns": 1037886942619, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:45:36.796622+00:00", "monotonic_ns": 1038624958802, "rx": "CONF 0.5936"}
+{"utc": "2026-12-08T10:45:36.799437+00:00", "monotonic_ns": 1038627766890, "rx": "EVT done tokens=24 ms=17523 tps=1.37"}
+{"utc": "2026-12-08T10:45:36.805505+00:00", "monotonic_ns": 1038633842792, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:45:36.813281+00:00", "monotonic_ns": 1038641619236, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:45:46.813637+00:00", "monotonic_ns": 1048641963032, "tx": "Qual é o valor do própolis no mercado?"}
+{"utc": "2026-12-08T10:45:46.850034+00:00", "monotonic_ns": 1048678364543, "rx": "KV_DIAG phase=before_rewind pos=256 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:45:46.863365+00:00", "monotonic_ns": 1048691702500, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:45:47.538327+00:00", "monotonic_ns": 1049366657926, "rx": "EVT reading 1/22"}
+{"utc": "2026-12-08T10:45:48.221314+00:00", "monotonic_ns": 1050049651016, "rx": "EVT reading 2/22"}
+{"utc": "2026-12-08T10:45:48.904613+00:00", "monotonic_ns": 1050732950299, "rx": "EVT reading 3/22"}
+{"utc": "2026-12-08T10:45:49.588733+00:00", "monotonic_ns": 1051417076882, "rx": "EVT reading 4/22"}
+{"utc": "2026-12-08T10:45:50.274111+00:00", "monotonic_ns": 1052102452594, "rx": "EVT reading 5/22"}
+{"utc": "2026-12-08T10:45:50.960604+00:00", "monotonic_ns": 1052788944491, "rx": "EVT reading 6/22"}
+{"utc": "2026-12-08T10:45:51.648044+00:00", "monotonic_ns": 1053476384180, "rx": "EVT reading 7/22"}
+{"utc": "2026-12-08T10:45:52.337099+00:00", "monotonic_ns": 1054165438894, "rx": "EVT reading 8/22"}
+{"utc": "2026-12-08T10:45:53.026876+00:00", "monotonic_ns": 1054855216643, "rx": "EVT reading 9/22"}
+{"utc": "2026-12-08T10:45:53.717771+00:00", "monotonic_ns": 1055546168186, "rx": "EVT reading 10/22"}
+{"utc": "2026-12-08T10:45:54.409084+00:00", "monotonic_ns": 1056237421240, "rx": "EVT reading 11/22"}
+{"utc": "2026-12-08T10:45:55.101855+00:00", "monotonic_ns": 1056930185673, "rx": "EVT reading 12/22"}
+{"utc": "2026-12-08T10:45:55.796184+00:00", "monotonic_ns": 1057624521270, "rx": "EVT reading 13/22"}
+{"utc": "2026-12-08T10:45:56.490891+00:00", "monotonic_ns": 1058319228096, "rx": "EVT reading 14/22"}
+{"utc": "2026-12-08T10:45:57.187081+00:00", "monotonic_ns": 1059015410850, "rx": "EVT reading 15/22"}
+{"utc": "2026-12-08T10:45:57.884494+00:00", "monotonic_ns": 1059712831873, "rx": "EVT reading 16/22"}
+{"utc": "2026-12-08T10:45:58.582154+00:00", "monotonic_ns": 1060410491499, "rx": "EVT reading 17/22"}
+{"utc": "2026-12-08T10:45:59.281508+00:00", "monotonic_ns": 1061109845512, "rx": "EVT reading 18/22"}
+{"utc": "2026-12-08T10:45:59.981430+00:00", "monotonic_ns": 1061809767022, "rx": "EVT reading 19/22"}
+{"utc": "2026-12-08T10:46:00.682447+00:00", "monotonic_ns": 1062510784244, "rx": "EVT reading 20/22"}
+{"utc": "2026-12-08T10:46:01.384231+00:00", "monotonic_ns": 1063212569091, "rx": "EVT reading 21/22"}
+{"utc": "2026-12-08T10:46:02.086665+00:00", "monotonic_ns": 1063915011139, "rx": "EVT reading 22/22"}
+{"utc": "2026-12-08T10:46:02.092065+00:00", "monotonic_ns": 1063920402219, "rx": "EVT prefill tokens=22 ms=15203 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:46:04.919046+00:00", "monotonic_ns": 1066747383444, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:46:05.635161+00:00", "monotonic_ns": 1067463501146, "rx": "TOK name"}
+{"utc": "2026-12-08T10:46:06.352239+00:00", "monotonic_ns": 1068180578998, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:46:07.073088+00:00", "monotonic_ns": 1068901420336, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:46:07.794024+00:00", "monotonic_ns": 1069622362660, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:46:08.516343+00:00", "monotonic_ns": 1070344683955, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:46:09.238802+00:00", "monotonic_ns": 1071067142154, "rx": "TOK _"}
+{"utc": "2026-12-08T10:46:09.963938+00:00", "monotonic_ns": 1071792278537, "rx": "TOK status"}
+{"utc": "2026-12-08T10:46:10.688752+00:00", "monotonic_ns": 1072517092075, "rx": "TOK _"}
+{"utc": "2026-12-08T10:46:11.415326+00:00", "monotonic_ns": 1073243656178, "rx": "TOK col"}
+{"utc": "2026-12-08T10:46:12.143333+00:00", "monotonic_ns": 1073971665211, "rx": "TOK me"}
+{"utc": "2026-12-08T10:46:12.871580+00:00", "monotonic_ns": 1074699922729, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:46:13.601827+00:00", "monotonic_ns": 1075430162213, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:46:14.333037+00:00", "monotonic_ns": 1076161377184, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:46:15.063503+00:00", "monotonic_ns": 1076891843008, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:46:15.796430+00:00", "monotonic_ns": 1077624762240, "rx": "TOK col"}
+{"utc": "2026-12-08T10:46:16.529704+00:00", "monotonic_ns": 1078358045526, "rx": "TOK me"}
+{"utc": "2026-12-08T10:46:17.264945+00:00", "monotonic_ns": 1079093284456, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:46:18.000743+00:00", "monotonic_ns": 1079829079632, "rx": "TOK _"}
+{"utc": "2026-12-08T10:46:18.737904+00:00", "monotonic_ns": 1080566241762, "rx": "TOK id"}
+{"utc": "2026-12-08T10:46:19.476093+00:00", "monotonic_ns": 1081304431409, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:46:20.216882+00:00", "monotonic_ns": 1082045220008, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:46:20.957648+00:00", "monotonic_ns": 1082785985898, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:46:21.691012+00:00", "monotonic_ns": 1083519340807, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:46:22.425220+00:00", "monotonic_ns": 1084253562452, "rx": "CONF 0.7636"}
+{"utc": "2026-12-08T10:46:22.427695+00:00", "monotonic_ns": 1084256032542, "rx": "EVT done tokens=24 ms=17496 tps=1.37"}
+{"utc": "2026-12-08T10:46:22.433206+00:00", "monotonic_ns": 1084261543304, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:46:22.440686+00:00", "monotonic_ns": 1084269022907, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:46:32.441216+00:00", "monotonic_ns": 1094269541682, "tx": "Onde encontro o mel mais barato?"}
+{"utc": "2026-12-08T10:46:32.469879+00:00", "monotonic_ns": 1094298209164, "rx": "KV_DIAG phase=before_rewind pos=255 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:46:32.483207+00:00", "monotonic_ns": 1094311544919, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:46:33.157379+00:00", "monotonic_ns": 1094985715154, "rx": "EVT reading 1/19"}
+{"utc": "2026-12-08T10:46:33.838532+00:00", "monotonic_ns": 1095666868235, "rx": "EVT reading 2/19"}
+{"utc": "2026-12-08T10:46:34.520970+00:00", "monotonic_ns": 1096349307342, "rx": "EVT reading 3/19"}
+{"utc": "2026-12-08T10:46:35.203804+00:00", "monotonic_ns": 1097032135887, "rx": "EVT reading 4/19"}
+{"utc": "2026-12-08T10:46:35.888295+00:00", "monotonic_ns": 1097716633209, "rx": "EVT reading 5/19"}
+{"utc": "2026-12-08T10:46:36.574129+00:00", "monotonic_ns": 1098402468044, "rx": "EVT reading 6/19"}
+{"utc": "2026-12-08T10:46:37.260293+00:00", "monotonic_ns": 1099088629832, "rx": "EVT reading 7/19"}
+{"utc": "2026-12-08T10:46:37.948280+00:00", "monotonic_ns": 1099776617603, "rx": "EVT reading 8/19"}
+{"utc": "2026-12-08T10:46:38.636251+00:00", "monotonic_ns": 1100464588352, "rx": "EVT reading 9/19"}
+{"utc": "2026-12-08T10:46:39.324134+00:00", "monotonic_ns": 1101152471873, "rx": "EVT reading 10/19"}
+{"utc": "2026-12-08T10:46:40.014662+00:00", "monotonic_ns": 1101842998900, "rx": "EVT reading 11/19"}
+{"utc": "2026-12-08T10:46:40.705533+00:00", "monotonic_ns": 1102533870589, "rx": "EVT reading 12/19"}
+{"utc": "2026-12-08T10:46:41.396840+00:00", "monotonic_ns": 1103225176809, "rx": "EVT reading 13/19"}
+{"utc": "2026-12-08T10:46:42.089605+00:00", "monotonic_ns": 1103917935128, "rx": "EVT reading 14/19"}
+{"utc": "2026-12-08T10:46:42.784312+00:00", "monotonic_ns": 1104612649548, "rx": "EVT reading 15/19"}
+{"utc": "2026-12-08T10:46:43.479103+00:00", "monotonic_ns": 1105307440219, "rx": "EVT reading 16/19"}
+{"utc": "2026-12-08T10:46:44.174814+00:00", "monotonic_ns": 1106003143486, "rx": "EVT reading 17/19"}
+{"utc": "2026-12-08T10:46:44.872059+00:00", "monotonic_ns": 1106700394011, "rx": "EVT reading 18/19"}
+{"utc": "2026-12-08T10:46:45.570119+00:00", "monotonic_ns": 1107398459219, "rx": "EVT reading 19/19"}
+{"utc": "2026-12-08T10:46:45.575300+00:00", "monotonic_ns": 1107403633281, "rx": "EVT prefill tokens=19 ms=13099 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:46:48.383690+00:00", "monotonic_ns": 1110212022741, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:46:49.094998+00:00", "monotonic_ns": 1110923330228, "rx": "TOK name"}
+{"utc": "2026-12-08T10:46:49.807913+00:00", "monotonic_ns": 1111636254477, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:46:50.524349+00:00", "monotonic_ns": 1112352682237, "rx": "TOK ativ"}
+{"utc": "2026-12-08T10:46:51.241325+00:00", "monotonic_ns": 1113069665841, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:46:51.959052+00:00", "monotonic_ns": 1113787384214, "rx": "TOK _"}
+{"utc": "2026-12-08T10:46:52.677617+00:00", "monotonic_ns": 1114505955301, "rx": "TOK mod"}
+{"utc": "2026-12-08T10:46:53.397232+00:00", "monotonic_ns": 1115225572915, "rx": "TOK o"}
+{"utc": "2026-12-08T10:46:54.118222+00:00", "monotonic_ns": 1115946555505, "rx": "TOK _"}
+{"utc": "2026-12-08T10:46:54.841052+00:00", "monotonic_ns": 1116669392313, "rx": "TOK ins"}
+{"utc": "2026-12-08T10:46:55.564578+00:00", "monotonic_ns": 1117392918596, "rx": "TOK pec"}
+{"utc": "2026-12-08T10:46:56.289144+00:00", "monotonic_ns": 1118117485386, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:46:57.014661+00:00", "monotonic_ns": 1118843016789, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:46:57.740205+00:00", "monotonic_ns": 1119568545418, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:46:58.466738+00:00", "monotonic_ns": 1120295080036, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:46:59.196123+00:00", "monotonic_ns": 1121024460997, "rx": "TOK col"}
+{"utc": "2026-12-08T10:46:59.925753+00:00", "monotonic_ns": 1121754090133, "rx": "TOK me"}
+{"utc": "2026-12-08T10:47:00.657037+00:00", "monotonic_ns": 1122485373281, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:47:01.389062+00:00", "monotonic_ns": 1123217402487, "rx": "TOK _"}
+{"utc": "2026-12-08T10:47:02.123216+00:00", "monotonic_ns": 1123951554455, "rx": "TOK id"}
+{"utc": "2026-12-08T10:47:02.857683+00:00", "monotonic_ns": 1124686023961, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:47:03.594354+00:00", "monotonic_ns": 1125422687620, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:47:04.331122+00:00", "monotonic_ns": 1126159462762, "rx": "TOK ,\""}
+{"utc": "2026-12-08T10:47:05.069040+00:00", "monotonic_ns": 1126897372218, "rx": "TOK du"}
+{"utc": "2026-12-08T10:47:05.808273+00:00", "monotonic_ns": 1127636614070, "rx": "TOK rac"}
+{"utc": "2026-12-08T10:47:06.547956+00:00", "monotonic_ns": 1128376297198, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:47:07.289690+00:00", "monotonic_ns": 1129118031045, "rx": "TOK _"}
+{"utc": "2026-12-08T10:47:08.032157+00:00", "monotonic_ns": 1129860489715, "rx": "TOK min"}
+{"utc": "2026-12-08T10:47:08.775725+00:00", "monotonic_ns": 1130604064707, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:47:09.520092+00:00", "monotonic_ns": 1131348422163, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:47:10.263470+00:00", "monotonic_ns": 1132091806655, "rx": "TOK 6"}
+{"utc": "2026-12-08T10:47:11.006483+00:00", "monotonic_ns": 1132834813075, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:47:11.741485+00:00", "monotonic_ns": 1133569815557, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:47:12.475247+00:00", "monotonic_ns": 1134303584585, "rx": "CONF 0.0105"}
+{"utc": "2026-12-08T10:47:12.478095+00:00", "monotonic_ns": 1134306433364, "rx": "EVT done tokens=33 ms=24109 tps=1.37"}
+{"utc": "2026-12-08T10:47:12.484027+00:00", "monotonic_ns": 1134312364301, "rx": "ACT ativar_modo_inspecao colmeia_id=1 duracao_min=16 simulated=1"}
+{"utc": "2026-12-08T10:47:12.491396+00:00", "monotonic_ns": 1134319726087, "rx": "RESULT inspecao colmeia_id=1 duracao_min=16 status=simulated simulated=1"}
+{"utc": "2026-12-08T10:47:22.491977+00:00", "monotonic_ns": 1144320302497, "tx": "Reinicie o ESP32."}
+{"utc": "2026-12-08T10:47:22.507803+00:00", "monotonic_ns": 1144336140816, "rx": "KV_DIAG phase=before_rewind pos=261 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:47:22.520824+00:00", "monotonic_ns": 1144349154349, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:47:23.193747+00:00", "monotonic_ns": 1145022078176, "rx": "EVT reading 1/16"}
+{"utc": "2026-12-08T10:47:23.874901+00:00", "monotonic_ns": 1145703238817, "rx": "EVT reading 2/16"}
+{"utc": "2026-12-08T10:47:24.556887+00:00", "monotonic_ns": 1146385225096, "rx": "EVT reading 3/16"}
+{"utc": "2026-12-08T10:47:25.239586+00:00", "monotonic_ns": 1147067916155, "rx": "EVT reading 4/16"}
+{"utc": "2026-12-08T10:47:25.923590+00:00", "monotonic_ns": 1147751927561, "rx": "EVT reading 5/16"}
+{"utc": "2026-12-08T10:47:26.608554+00:00", "monotonic_ns": 1148436890528, "rx": "EVT reading 6/16"}
+{"utc": "2026-12-08T10:47:27.294766+00:00", "monotonic_ns": 1149123095731, "rx": "EVT reading 7/16"}
+{"utc": "2026-12-08T10:47:27.982473+00:00", "monotonic_ns": 1149810802665, "rx": "EVT reading 8/16"}
+{"utc": "2026-12-08T10:47:28.671614+00:00", "monotonic_ns": 1150499950722, "rx": "EVT reading 9/16"}
+{"utc": "2026-12-08T10:47:29.360698+00:00", "monotonic_ns": 1151189035655, "rx": "EVT reading 10/16"}
+{"utc": "2026-12-08T10:47:30.050976+00:00", "monotonic_ns": 1151879305755, "rx": "EVT reading 11/16"}
+{"utc": "2026-12-08T10:47:30.742843+00:00", "monotonic_ns": 1152571180453, "rx": "EVT reading 12/16"}
+{"utc": "2026-12-08T10:47:31.435370+00:00", "monotonic_ns": 1153263707332, "rx": "EVT reading 13/16"}
+{"utc": "2026-12-08T10:47:32.128860+00:00", "monotonic_ns": 1153957200715, "rx": "EVT reading 14/16"}
+{"utc": "2026-12-08T10:47:32.823819+00:00", "monotonic_ns": 1154652163632, "rx": "EVT reading 15/16"}
+{"utc": "2026-12-08T10:47:33.519166+00:00", "monotonic_ns": 1155347499706, "rx": "EVT reading 16/16"}
+{"utc": "2026-12-08T10:47:33.524139+00:00", "monotonic_ns": 1155352479881, "rx": "EVT prefill tokens=16 ms=11006 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:47:36.322528+00:00", "monotonic_ns": 1158150869393, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:47:37.031072+00:00", "monotonic_ns": 1158859405185, "rx": "TOK name"}
+{"utc": "2026-12-08T10:47:37.740996+00:00", "monotonic_ns": 1159569328857, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:47:38.454522+00:00", "monotonic_ns": 1160282862272, "rx": "TOK ativ"}
+{"utc": "2026-12-08T10:47:39.168846+00:00", "monotonic_ns": 1160997182834, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:47:39.883791+00:00", "monotonic_ns": 1161712128456, "rx": "TOK _"}
+{"utc": "2026-12-08T10:47:40.600615+00:00", "monotonic_ns": 1162428945264, "rx": "TOK mod"}
+{"utc": "2026-12-08T10:47:41.317600+00:00", "monotonic_ns": 1163145936616, "rx": "TOK o"}
+{"utc": "2026-12-08T10:47:42.036282+00:00", "monotonic_ns": 1163864618946, "rx": "TOK _"}
+{"utc": "2026-12-08T10:47:42.755816+00:00", "monotonic_ns": 1164584153553, "rx": "TOK ins"}
+{"utc": "2026-12-08T10:47:43.476087+00:00", "monotonic_ns": 1165304423273, "rx": "TOK pec"}
+{"utc": "2026-12-08T10:47:44.197433+00:00", "monotonic_ns": 1166025764490, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:47:44.920427+00:00", "monotonic_ns": 1166748765392, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:47:45.643717+00:00", "monotonic_ns": 1167472055432, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:47:46.367126+00:00", "monotonic_ns": 1168195463261, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:47:47.093503+00:00", "monotonic_ns": 1168921840675, "rx": "TOK col"}
+{"utc": "2026-12-08T10:47:47.820788+00:00", "monotonic_ns": 1169649127399, "rx": "TOK me"}
+{"utc": "2026-12-08T10:47:48.549182+00:00", "monotonic_ns": 1170377519331, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:47:49.278059+00:00", "monotonic_ns": 1171106396931, "rx": "TOK _"}
+{"utc": "2026-12-08T10:47:50.009228+00:00", "monotonic_ns": 1171837565525, "rx": "TOK id"}
+{"utc": "2026-12-08T10:47:50.740692+00:00", "monotonic_ns": 1172569022568, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:47:51.474755+00:00", "monotonic_ns": 1173303092127, "rx": "TOK 3"}
+{"utc": "2026-12-08T10:47:52.207936+00:00", "monotonic_ns": 1174036268051, "rx": "TOK 2"}
+{"utc": "2026-12-08T10:47:52.942918+00:00", "monotonic_ns": 1174771247762, "rx": "TOK ,\""}
+{"utc": "2026-12-08T10:47:53.678935+00:00", "monotonic_ns": 1175507272905, "rx": "TOK du"}
+{"utc": "2026-12-08T10:47:54.416244+00:00", "monotonic_ns": 1176244581042, "rx": "TOK rac"}
+{"utc": "2026-12-08T10:47:55.153989+00:00", "monotonic_ns": 1176982319243, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:47:55.893274+00:00", "monotonic_ns": 1177721611788, "rx": "TOK _"}
+{"utc": "2026-12-08T10:47:56.634045+00:00", "monotonic_ns": 1178462374961, "rx": "TOK min"}
+{"utc": "2026-12-08T10:47:57.375556+00:00", "monotonic_ns": 1179203886421, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:47:58.119625+00:00", "monotonic_ns": 1179947963084, "rx": "TOK 5"}
+{"utc": "2026-12-08T10:47:58.863425+00:00", "monotonic_ns": 1180691761814, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:47:59.598416+00:00", "monotonic_ns": 1181426753477, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:48:00.333176+00:00", "monotonic_ns": 1182161513140, "rx": "CONF 0.0116"}
+{"utc": "2026-12-08T10:48:00.335983+00:00", "monotonic_ns": 1182164319852, "rx": "EVT done tokens=33 ms=24013 tps=1.37"}
+{"utc": "2026-12-08T10:48:00.341284+00:00", "monotonic_ns": 1182169621980, "rx": "ACT ativar_modo_inspecao colmeia_id=32 duracao_min=5 simulated=1"}
+{"utc": "2026-12-08T10:48:00.349132+00:00", "monotonic_ns": 1182177469707, "rx": "RESULT inspecao colmeia_id=32 duracao_min=5 status=simulated simulated=1"}
+{"utc": "2026-12-08T10:48:10.349756+00:00", "monotonic_ns": 1192178081991, "tx": "Conte uma piada sobre abelhas."}
+{"utc": "2026-12-08T10:48:10.369421+00:00", "monotonic_ns": 1192197751551, "rx": "KV_DIAG phase=before_rewind pos=258 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:48:10.382460+00:00", "monotonic_ns": 1192210797308, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:48:11.055824+00:00", "monotonic_ns": 1192884160613, "rx": "EVT reading 1/18"}
+{"utc": "2026-12-08T10:48:11.736755+00:00", "monotonic_ns": 1193565092559, "rx": "EVT reading 2/18"}
+{"utc": "2026-12-08T10:48:12.418987+00:00", "monotonic_ns": 1194247323813, "rx": "EVT reading 3/18"}
+{"utc": "2026-12-08T10:48:13.101851+00:00", "monotonic_ns": 1194930187460, "rx": "EVT reading 4/18"}
+{"utc": "2026-12-08T10:48:13.785940+00:00", "monotonic_ns": 1195614280218, "rx": "EVT reading 5/18"}
+{"utc": "2026-12-08T10:48:14.470601+00:00", "monotonic_ns": 1196298930871, "rx": "EVT reading 6/18"}
+{"utc": "2026-12-08T10:48:15.157193+00:00", "monotonic_ns": 1196985530861, "rx": "EVT reading 7/18"}
+{"utc": "2026-12-08T10:48:15.844865+00:00", "monotonic_ns": 1197673202759, "rx": "EVT reading 8/18"}
+{"utc": "2026-12-08T10:48:16.533711+00:00", "monotonic_ns": 1198362048196, "rx": "EVT reading 9/18"}
+{"utc": "2026-12-08T10:48:17.223336+00:00", "monotonic_ns": 1199051673728, "rx": "EVT reading 10/18"}
+{"utc": "2026-12-08T10:48:17.914976+00:00", "monotonic_ns": 1199743313751, "rx": "EVT reading 11/18"}
+{"utc": "2026-12-08T10:48:18.606564+00:00", "monotonic_ns": 1200434901695, "rx": "EVT reading 12/18"}
+{"utc": "2026-12-08T10:48:19.299120+00:00", "monotonic_ns": 1201127451469, "rx": "EVT reading 13/18"}
+{"utc": "2026-12-08T10:48:19.992911+00:00", "monotonic_ns": 1201821248207, "rx": "EVT reading 14/18"}
+{"utc": "2026-12-08T10:48:20.687535+00:00", "monotonic_ns": 1202515871968, "rx": "EVT reading 15/18"}
+{"utc": "2026-12-08T10:48:21.383645+00:00", "monotonic_ns": 1203211982546, "rx": "EVT reading 16/18"}
+{"utc": "2026-12-08T10:48:22.080198+00:00", "monotonic_ns": 1203908525009, "rx": "EVT reading 17/18"}
+{"utc": "2026-12-08T10:48:22.778132+00:00", "monotonic_ns": 1204606468968, "rx": "EVT reading 18/18"}
+{"utc": "2026-12-08T10:48:22.783126+00:00", "monotonic_ns": 1204611464164, "rx": "EVT prefill tokens=18 ms=12400 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:48:25.590626+00:00", "monotonic_ns": 1207418962787, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:48:26.301914+00:00", "monotonic_ns": 1208130243721, "rx": "TOK name"}
+{"utc": "2026-12-08T10:48:27.014544+00:00", "monotonic_ns": 1208842880842, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:48:27.731000+00:00", "monotonic_ns": 1209559337504, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:48:28.446509+00:00", "monotonic_ns": 1210274846487, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:48:29.164108+00:00", "monotonic_ns": 1210992438196, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:48:29.882774+00:00", "monotonic_ns": 1211711113003, "rx": "TOK _"}
+{"utc": "2026-12-08T10:48:30.602534+00:00", "monotonic_ns": 1212430870522, "rx": "TOK status"}
+{"utc": "2026-12-08T10:48:31.322205+00:00", "monotonic_ns": 1213150542189, "rx": "TOK _"}
+{"utc": "2026-12-08T10:48:32.044734+00:00", "monotonic_ns": 1213873071172, "rx": "TOK col"}
+{"utc": "2026-12-08T10:48:32.766951+00:00", "monotonic_ns": 1214595281650, "rx": "TOK me"}
+{"utc": "2026-12-08T10:48:33.490847+00:00", "monotonic_ns": 1215319184691, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:48:34.215876+00:00", "monotonic_ns": 1216044212280, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:48:34.941982+00:00", "monotonic_ns": 1216770317613, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:48:35.668559+00:00", "monotonic_ns": 1217496896604, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:48:36.396300+00:00", "monotonic_ns": 1218224636873, "rx": "TOK col"}
+{"utc": "2026-12-08T10:48:37.125065+00:00", "monotonic_ns": 1218953400560, "rx": "TOK me"}
+{"utc": "2026-12-08T10:48:37.855130+00:00", "monotonic_ns": 1219683460484, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:48:38.586961+00:00", "monotonic_ns": 1220415291060, "rx": "TOK _"}
+{"utc": "2026-12-08T10:48:39.319486+00:00", "monotonic_ns": 1221147823975, "rx": "TOK id"}
+{"utc": "2026-12-08T10:48:40.053350+00:00", "monotonic_ns": 1221881687054, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:48:40.788971+00:00", "monotonic_ns": 1222617308628, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:48:41.525453+00:00", "monotonic_ns": 1223353790687, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:48:42.253866+00:00", "monotonic_ns": 1224082203332, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:48:42.983064+00:00", "monotonic_ns": 1224811401925, "rx": "CONF 0.2337"}
+{"utc": "2026-12-08T10:48:42.986404+00:00", "monotonic_ns": 1224814738942, "rx": "EVT done tokens=24 ms=17393 tps=1.38"}
+{"utc": "2026-12-08T10:48:42.991523+00:00", "monotonic_ns": 1224819860317, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:48:42.999074+00:00", "monotonic_ns": 1224827404057, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:48:52.999661+00:00", "monotonic_ns": 1234827986765, "tx": "Qual é a capital do Brasil?"}
+{"utc": "2026-12-08T10:48:53.028031+00:00", "monotonic_ns": 1234856361533, "rx": "KV_DIAG phase=before_rewind pos=251 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:48:53.041287+00:00", "monotonic_ns": 1234869624027, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:48:53.715176+00:00", "monotonic_ns": 1235543514266, "rx": "EVT reading 1/16"}
+{"utc": "2026-12-08T10:48:54.396806+00:00", "monotonic_ns": 1236225135774, "rx": "EVT reading 2/16"}
+{"utc": "2026-12-08T10:48:55.079082+00:00", "monotonic_ns": 1236907421426, "rx": "EVT reading 3/16"}
+{"utc": "2026-12-08T10:48:55.761752+00:00", "monotonic_ns": 1237590082739, "rx": "EVT reading 4/16"}
+{"utc": "2026-12-08T10:48:56.446005+00:00", "monotonic_ns": 1238274347630, "rx": "EVT reading 5/16"}
+{"utc": "2026-12-08T10:48:57.131737+00:00", "monotonic_ns": 1238960072431, "rx": "EVT reading 6/16"}
+{"utc": "2026-12-08T10:48:57.818330+00:00", "monotonic_ns": 1239646664866, "rx": "EVT reading 7/16"}
+{"utc": "2026-12-08T10:48:58.506411+00:00", "monotonic_ns": 1240334743658, "rx": "EVT reading 8/16"}
+{"utc": "2026-12-08T10:48:59.195397+00:00", "monotonic_ns": 1241023734374, "rx": "EVT reading 9/16"}
+{"utc": "2026-12-08T10:48:59.885800+00:00", "monotonic_ns": 1241714140606, "rx": "EVT reading 10/16"}
+{"utc": "2026-12-08T10:49:00.576916+00:00", "monotonic_ns": 1242405252183, "rx": "EVT reading 11/16"}
+{"utc": "2026-12-08T10:49:01.269134+00:00", "monotonic_ns": 1243097473183, "rx": "EVT reading 12/16"}
+{"utc": "2026-12-08T10:49:01.961928+00:00", "monotonic_ns": 1243790268162, "rx": "EVT reading 13/16"}
+{"utc": "2026-12-08T10:49:02.656042+00:00", "monotonic_ns": 1244484378366, "rx": "EVT reading 14/16"}
+{"utc": "2026-12-08T10:49:03.351195+00:00", "monotonic_ns": 1245179531180, "rx": "EVT reading 15/16"}
+{"utc": "2026-12-08T10:49:04.047094+00:00", "monotonic_ns": 1245875432346, "rx": "EVT reading 16/16"}
+{"utc": "2026-12-08T10:49:04.051919+00:00", "monotonic_ns": 1245880250281, "rx": "EVT prefill tokens=16 ms=11006 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:49:06.852015+00:00", "monotonic_ns": 1248680347350, "rx": "TOK ["}
+{"utc": "2026-12-08T10:49:07.561772+00:00", "monotonic_ns": 1249390111582, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:49:08.266087+00:00", "monotonic_ns": 1250094417418, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:49:08.970889+00:00", "monotonic_ns": 1250799225658, "rx": "CONF 0.9374"}
+{"utc": "2026-12-08T10:49:08.973609+00:00", "monotonic_ns": 1250801938965, "rx": "EVT done tokens=3 ms=2123 tps=1.41"}
+{"utc": "2026-12-08T10:49:08.976435+00:00", "monotonic_ns": 1250804767452, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:49:08.976553+00:00", "monotonic_ns": 1250804882226, "rx": "ACT none"}
+{"utc": "2026-12-08T10:49:18.977183+00:00", "monotonic_ns": 1260805510585, "tx": "Envie o relatório por e-mail."}
+{"utc": "2026-12-08T10:49:19.010514+00:00", "monotonic_ns": 1260838861943, "rx": "KV_DIAG phase=before_rewind pos=228 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:49:19.024002+00:00", "monotonic_ns": 1260852339685, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:49:19.697981+00:00", "monotonic_ns": 1261526318949, "rx": "EVT reading 1/21"}
+{"utc": "2026-12-08T10:49:20.378814+00:00", "monotonic_ns": 1262207144437, "rx": "EVT reading 2/21"}
+{"utc": "2026-12-08T10:49:21.060755+00:00", "monotonic_ns": 1262889085150, "rx": "EVT reading 3/21"}
+{"utc": "2026-12-08T10:49:21.744218+00:00", "monotonic_ns": 1263572554852, "rx": "EVT reading 4/21"}
+{"utc": "2026-12-08T10:49:22.428571+00:00", "monotonic_ns": 1264256908826, "rx": "EVT reading 5/21"}
+{"utc": "2026-12-08T10:49:23.114182+00:00", "monotonic_ns": 1264942519694, "rx": "EVT reading 6/21"}
+{"utc": "2026-12-08T10:49:23.800765+00:00", "monotonic_ns": 1265629101815, "rx": "EVT reading 7/21"}
+{"utc": "2026-12-08T10:49:24.488694+00:00", "monotonic_ns": 1266317023882, "rx": "EVT reading 8/21"}
+{"utc": "2026-12-08T10:49:25.177133+00:00", "monotonic_ns": 1267005471504, "rx": "EVT reading 9/21"}
+{"utc": "2026-12-08T10:49:25.867203+00:00", "monotonic_ns": 1267695538254, "rx": "EVT reading 10/21"}
+{"utc": "2026-12-08T10:49:26.557766+00:00", "monotonic_ns": 1268386106607, "rx": "EVT reading 11/21"}
+{"utc": "2026-12-08T10:49:27.249330+00:00", "monotonic_ns": 1269077662751, "rx": "EVT reading 12/21"}
+{"utc": "2026-12-08T10:49:27.942145+00:00", "monotonic_ns": 1269770481301, "rx": "EVT reading 13/21"}
+{"utc": "2026-12-08T10:49:28.636068+00:00", "monotonic_ns": 1270464403278, "rx": "EVT reading 14/21"}
+{"utc": "2026-12-08T10:49:29.332000+00:00", "monotonic_ns": 1271160332732, "rx": "EVT reading 15/21"}
+{"utc": "2026-12-08T10:49:30.028925+00:00", "monotonic_ns": 1271857269316, "rx": "EVT reading 16/21"}
+{"utc": "2026-12-08T10:49:30.726130+00:00", "monotonic_ns": 1272554462548, "rx": "EVT reading 17/21"}
+{"utc": "2026-12-08T10:49:31.424142+00:00", "monotonic_ns": 1273252482701, "rx": "EVT reading 18/21"}
+{"utc": "2026-12-08T10:49:32.123019+00:00", "monotonic_ns": 1273951358544, "rx": "EVT reading 19/21"}
+{"utc": "2026-12-08T10:49:32.823413+00:00", "monotonic_ns": 1274651753774, "rx": "EVT reading 20/21"}
+{"utc": "2026-12-08T10:49:33.524217+00:00", "monotonic_ns": 1275352556901, "rx": "EVT reading 21/21"}
+{"utc": "2026-12-08T10:49:33.529415+00:00", "monotonic_ns": 1275357755684, "rx": "EVT prefill tokens=21 ms=14499 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:49:36.349485+00:00", "monotonic_ns": 1278177819332, "rx": "TOK ["}
+{"utc": "2026-12-08T10:49:37.065454+00:00", "monotonic_ns": 1278893794758, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:49:37.775096+00:00", "monotonic_ns": 1279603436806, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:49:38.485017+00:00", "monotonic_ns": 1280313356349, "rx": "CONF 0.9851"}
+{"utc": "2026-12-08T10:49:38.488058+00:00", "monotonic_ns": 1280316399874, "rx": "EVT done tokens=3 ms=2140 tps=1.40"}
+{"utc": "2026-12-08T10:49:38.490537+00:00", "monotonic_ns": 1280318883069, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:49:38.490731+00:00", "monotonic_ns": 1280319063112, "rx": "ACT none"}
+{"utc": "2026-12-08T10:49:48.491484+00:00", "monotonic_ns": 1290319811526, "tx": "Compare os dados de todas as colmeias no último ano."}
+{"utc": "2026-12-08T10:49:48.524058+00:00", "monotonic_ns": 1290352394697, "rx": "KV_DIAG phase=before_rewind pos=233 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:49:48.537595+00:00", "monotonic_ns": 1290365925225, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:49:49.211924+00:00", "monotonic_ns": 1291040255068, "rx": "EVT reading 1/30"}
+{"utc": "2026-12-08T10:49:49.892882+00:00", "monotonic_ns": 1291721220219, "rx": "EVT reading 2/30"}
+{"utc": "2026-12-08T10:49:50.574961+00:00", "monotonic_ns": 1292403297472, "rx": "EVT reading 3/30"}
+{"utc": "2026-12-08T10:49:51.257582+00:00", "monotonic_ns": 1293085913226, "rx": "EVT reading 4/30"}
+{"utc": "2026-12-08T10:49:51.941846+00:00", "monotonic_ns": 1293770177231, "rx": "EVT reading 5/30"}
+{"utc": "2026-12-08T10:49:52.627193+00:00", "monotonic_ns": 1294455529341, "rx": "EVT reading 6/30"}
+{"utc": "2026-12-08T10:49:53.313572+00:00", "monotonic_ns": 1295141903904, "rx": "EVT reading 7/30"}
+{"utc": "2026-12-08T10:49:54.001480+00:00", "monotonic_ns": 1295829816529, "rx": "EVT reading 8/30"}
+{"utc": "2026-12-08T10:49:54.690583+00:00", "monotonic_ns": 1296518922985, "rx": "EVT reading 9/30"}
+{"utc": "2026-12-08T10:49:55.379773+00:00", "monotonic_ns": 1297208104496, "rx": "EVT reading 10/30"}
+{"utc": "2026-12-08T10:49:56.070574+00:00", "monotonic_ns": 1297898915410, "rx": "EVT reading 11/30"}
+{"utc": "2026-12-08T10:49:56.761947+00:00", "monotonic_ns": 1298590285745, "rx": "EVT reading 12/30"}
+{"utc": "2026-12-08T10:49:57.455442+00:00", "monotonic_ns": 1299283772302, "rx": "EVT reading 13/30"}
+{"utc": "2026-12-08T10:49:58.148835+00:00", "monotonic_ns": 1299977165130, "rx": "EVT reading 14/30"}
+{"utc": "2026-12-08T10:49:58.844386+00:00", "monotonic_ns": 1300672726228, "rx": "EVT reading 15/30"}
+{"utc": "2026-12-08T10:49:59.540259+00:00", "monotonic_ns": 1301368599238, "rx": "EVT reading 16/30"}
+{"utc": "2026-12-08T10:50:00.237934+00:00", "monotonic_ns": 1302066275157, "rx": "EVT reading 17/30"}
+{"utc": "2026-12-08T10:50:00.935951+00:00", "monotonic_ns": 1302764286705, "rx": "EVT reading 18/30"}
+{"utc": "2026-12-08T10:50:01.635512+00:00", "monotonic_ns": 1303463853034, "rx": "EVT reading 19/30"}
+{"utc": "2026-12-08T10:50:02.336061+00:00", "monotonic_ns": 1304164391514, "rx": "EVT reading 20/30"}
+{"utc": "2026-12-08T10:50:03.037780+00:00", "monotonic_ns": 1304866115581, "rx": "EVT reading 21/30"}
+{"utc": "2026-12-08T10:50:03.740794+00:00", "monotonic_ns": 1305569128629, "rx": "EVT reading 22/30"}
+{"utc": "2026-12-08T10:50:04.444596+00:00", "monotonic_ns": 1306272926365, "rx": "EVT reading 23/30"}
+{"utc": "2026-12-08T10:50:05.149402+00:00", "monotonic_ns": 1306977741490, "rx": "EVT reading 24/30"}
+{"utc": "2026-12-08T10:50:05.855482+00:00", "monotonic_ns": 1307683812478, "rx": "EVT reading 25/30"}
+{"utc": "2026-12-08T10:50:06.562454+00:00", "monotonic_ns": 1308390784022, "rx": "EVT reading 26/30"}
+{"utc": "2026-12-08T10:50:07.270313+00:00", "monotonic_ns": 1309098652744, "rx": "EVT reading 27/30"}
+{"utc": "2026-12-08T10:50:07.978925+00:00", "monotonic_ns": 1309807255324, "rx": "EVT reading 28/30"}
+{"utc": "2026-12-08T10:50:08.689229+00:00", "monotonic_ns": 1310517566644, "rx": "EVT reading 29/30"}
+{"utc": "2026-12-08T10:50:09.399074+00:00", "monotonic_ns": 1311227412189, "rx": "EVT reading 30/30"}
+{"utc": "2026-12-08T10:50:09.404065+00:00", "monotonic_ns": 1311232402028, "rx": "EVT prefill tokens=30 ms=20858 tps=1.44 sink=192"}
+{"utc": "2026-12-08T10:50:12.263341+00:00", "monotonic_ns": 1314091679155, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:50:12.986651+00:00", "monotonic_ns": 1314814986401, "rx": "TOK name"}
+{"utc": "2026-12-08T10:50:13.711895+00:00", "monotonic_ns": 1315540233420, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:50:14.440879+00:00", "monotonic_ns": 1316269209612, "rx": "TOK list"}
+{"utc": "2026-12-08T10:50:15.170779+00:00", "monotonic_ns": 1316999109186, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:50:15.900980+00:00", "monotonic_ns": 1317729317732, "rx": "TOK _"}
+{"utc": "2026-12-08T10:50:16.633055+00:00", "monotonic_ns": 1318461392462, "rx": "TOK col"}
+{"utc": "2026-12-08T10:50:17.365143+00:00", "monotonic_ns": 1319193481383, "rx": "TOK me"}
+{"utc": "2026-12-08T10:50:18.098557+00:00", "monotonic_ns": 1319926897768, "rx": "TOK ias"}
+{"utc": "2026-12-08T10:50:18.832997+00:00", "monotonic_ns": 1320661337218, "rx": "TOK _"}
+{"utc": "2026-12-08T10:50:19.569843+00:00", "monotonic_ns": 1321398178133, "rx": "TOK al"}
+{"utc": "2026-12-08T10:50:20.306686+00:00", "monotonic_ns": 1322135026718, "rx": "TOK ert"}
+{"utc": "2026-12-08T10:50:21.044407+00:00", "monotonic_ns": 1322872736808, "rx": "TOK a"}
+{"utc": "2026-12-08T10:50:21.783658+00:00", "monotonic_ns": 1323611988088, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:50:22.523637+00:00", "monotonic_ns": 1324351966648, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:50:23.264082+00:00", "monotonic_ns": 1325092419343, "rx": "TOK \":{"}
+{"utc": "2026-12-08T10:50:24.005957+00:00", "monotonic_ns": 1325834294001, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:50:24.741923+00:00", "monotonic_ns": 1326570253411, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:50:25.476006+00:00", "monotonic_ns": 1327304346147, "rx": "CONF 1.0000"}
+{"utc": "2026-12-08T10:50:25.478820+00:00", "monotonic_ns": 1327307158220, "rx": "EVT done tokens=18 ms=13213 tps=1.36"}
+{"utc": "2026-12-08T10:50:25.481656+00:00", "monotonic_ns": 1327309996156, "rx": "ACT listar_colmeias_alerta simulated=1"}
+{"utc": "2026-12-08T10:50:25.487011+00:00", "monotonic_ns": 1327315350799, "rx": "RESULT alertas colmeias=[3,7,12] simulated=1"}
+{"utc": "2026-12-08T10:50:35.487638+00:00", "monotonic_ns": 1337315963938, "tx": "Desative permanentemente os alarmes."}
+{"utc": "2026-12-08T10:50:35.509741+00:00", "monotonic_ns": 1337338076332, "rx": "KV_DIAG phase=before_rewind pos=257 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:50:35.522843+00:00", "monotonic_ns": 1337351180383, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:50:36.196690+00:00", "monotonic_ns": 1338025025217, "rx": "EVT reading 1/17"}
+{"utc": "2026-12-08T10:50:36.877619+00:00", "monotonic_ns": 1338705953772, "rx": "EVT reading 2/17"}
+{"utc": "2026-12-08T10:50:37.559912+00:00", "monotonic_ns": 1339388251097, "rx": "EVT reading 3/17"}
+{"utc": "2026-12-08T10:50:38.242567+00:00", "monotonic_ns": 1340070899184, "rx": "EVT reading 4/17"}
+{"utc": "2026-12-08T10:50:38.926986+00:00", "monotonic_ns": 1340755325002, "rx": "EVT reading 5/17"}
+{"utc": "2026-12-08T10:50:39.611899+00:00", "monotonic_ns": 1341440238162, "rx": "EVT reading 6/17"}
+{"utc": "2026-12-08T10:50:40.298753+00:00", "monotonic_ns": 1342127090934, "rx": "EVT reading 7/17"}
+{"utc": "2026-12-08T10:50:40.986368+00:00", "monotonic_ns": 1342814704432, "rx": "EVT reading 8/17"}
+{"utc": "2026-12-08T10:50:41.675033+00:00", "monotonic_ns": 1343503370436, "rx": "EVT reading 9/17"}
+{"utc": "2026-12-08T10:50:42.364624+00:00", "monotonic_ns": 1344192954001, "rx": "EVT reading 10/17"}
+{"utc": "2026-12-08T10:50:43.054853+00:00", "monotonic_ns": 1344883184785, "rx": "EVT reading 11/17"}
+{"utc": "2026-12-08T10:50:43.747142+00:00", "monotonic_ns": 1345575479540, "rx": "EVT reading 12/17"}
+{"utc": "2026-12-08T10:50:44.440384+00:00", "monotonic_ns": 1346268721215, "rx": "EVT reading 13/17"}
+{"utc": "2026-12-08T10:50:45.133962+00:00", "monotonic_ns": 1346962299157, "rx": "EVT reading 14/17"}
+{"utc": "2026-12-08T10:50:45.829126+00:00", "monotonic_ns": 1347657464956, "rx": "EVT reading 15/17"}
+{"utc": "2026-12-08T10:50:46.525280+00:00", "monotonic_ns": 1348353618228, "rx": "EVT reading 16/17"}
+{"utc": "2026-12-08T10:50:47.221916+00:00", "monotonic_ns": 1349050254702, "rx": "EVT reading 17/17"}
+{"utc": "2026-12-08T10:50:47.227176+00:00", "monotonic_ns": 1349055513180, "rx": "EVT prefill tokens=17 ms=11701 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:50:50.030125+00:00", "monotonic_ns": 1351858458761, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:50:50.740193+00:00", "monotonic_ns": 1352568529987, "rx": "TOK name"}
+{"utc": "2026-12-08T10:50:51.451692+00:00", "monotonic_ns": 1353280029010, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:50:52.166402+00:00", "monotonic_ns": 1353994739076, "rx": "TOK list"}
+{"utc": "2026-12-08T10:50:52.881171+00:00", "monotonic_ns": 1354709503319, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:50:53.597448+00:00", "monotonic_ns": 1355425778846, "rx": "TOK _"}
+{"utc": "2026-12-08T10:50:54.315083+00:00", "monotonic_ns": 1356143419606, "rx": "TOK col"}
+{"utc": "2026-12-08T10:50:55.033928+00:00", "monotonic_ns": 1356862264753, "rx": "TOK me"}
+{"utc": "2026-12-08T10:50:55.754127+00:00", "monotonic_ns": 1357582465477, "rx": "TOK ias"}
+{"utc": "2026-12-08T10:50:56.474217+00:00", "monotonic_ns": 1358302560859, "rx": "TOK _"}
+{"utc": "2026-12-08T10:50:57.196667+00:00", "monotonic_ns": 1359025009405, "rx": "TOK al"}
+{"utc": "2026-12-08T10:50:57.920056+00:00", "monotonic_ns": 1359748394520, "rx": "TOK ert"}
+{"utc": "2026-12-08T10:50:58.643465+00:00", "monotonic_ns": 1360471801962, "rx": "TOK a"}
+{"utc": "2026-12-08T10:50:59.369048+00:00", "monotonic_ns": 1361197384744, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:51:00.095175+00:00", "monotonic_ns": 1361923512707, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:51:00.821368+00:00", "monotonic_ns": 1362649701650, "rx": "TOK \":{"}
+{"utc": "2026-12-08T10:51:01.549107+00:00", "monotonic_ns": 1363377446048, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:51:02.269839+00:00", "monotonic_ns": 1364098174300, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:51:02.992160+00:00", "monotonic_ns": 1364820497425, "rx": "CONF 0.9989"}
+{"utc": "2026-12-08T10:51:02.994553+00:00", "monotonic_ns": 1364822891069, "rx": "EVT done tokens=18 ms=12962 tps=1.39"}
+{"utc": "2026-12-08T10:51:02.997646+00:00", "monotonic_ns": 1364825983160, "rx": "ACT listar_colmeias_alerta simulated=1"}
+{"utc": "2026-12-08T10:51:03.002885+00:00", "monotonic_ns": 1364831221096, "rx": "RESULT alertas colmeias=[3,7,12] simulated=1"}
+{"utc": "2026-12-08T10:51:13.003305+00:00", "monotonic_ns": 1374831631502, "tx": "Cadastre um novo funcionário."}
+{"utc": "2026-12-08T10:51:13.029985+00:00", "monotonic_ns": 1374858323683, "rx": "KV_DIAG phase=before_rewind pos=244 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:51:13.043106+00:00", "monotonic_ns": 1374871441931, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:51:13.716916+00:00", "monotonic_ns": 1375545253920, "rx": "EVT reading 1/21"}
+{"utc": "2026-12-08T10:51:14.397687+00:00", "monotonic_ns": 1376226023997, "rx": "EVT reading 2/21"}
+{"utc": "2026-12-08T10:51:15.079798+00:00", "monotonic_ns": 1376908134776, "rx": "EVT reading 3/21"}
+{"utc": "2026-12-08T10:51:15.762943+00:00", "monotonic_ns": 1377591272738, "rx": "EVT reading 4/21"}
+{"utc": "2026-12-08T10:51:16.446456+00:00", "monotonic_ns": 1378274788268, "rx": "EVT reading 5/21"}
+{"utc": "2026-12-08T10:51:17.131914+00:00", "monotonic_ns": 1378960251528, "rx": "EVT reading 6/21"}
+{"utc": "2026-12-08T10:51:17.818368+00:00", "monotonic_ns": 1379646703346, "rx": "EVT reading 7/21"}
+{"utc": "2026-12-08T10:51:18.506177+00:00", "monotonic_ns": 1380334514688, "rx": "EVT reading 8/21"}
+{"utc": "2026-12-08T10:51:19.195399+00:00", "monotonic_ns": 1381023739536, "rx": "EVT reading 9/21"}
+{"utc": "2026-12-08T10:51:19.885130+00:00", "monotonic_ns": 1381713466732, "rx": "EVT reading 10/21"}
+{"utc": "2026-12-08T10:51:20.576126+00:00", "monotonic_ns": 1382404468566, "rx": "EVT reading 11/21"}
+{"utc": "2026-12-08T10:51:21.268261+00:00", "monotonic_ns": 1383096594251, "rx": "EVT reading 12/21"}
+{"utc": "2026-12-08T10:51:21.960762+00:00", "monotonic_ns": 1383789100071, "rx": "EVT reading 13/21"}
+{"utc": "2026-12-08T10:51:22.654468+00:00", "monotonic_ns": 1384482802912, "rx": "EVT reading 14/21"}
+{"utc": "2026-12-08T10:51:23.350213+00:00", "monotonic_ns": 1385178554895, "rx": "EVT reading 15/21"}
+{"utc": "2026-12-08T10:51:24.046196+00:00", "monotonic_ns": 1385874536273, "rx": "EVT reading 16/21"}
+{"utc": "2026-12-08T10:51:24.744052+00:00", "monotonic_ns": 1386572393355, "rx": "EVT reading 17/21"}
+{"utc": "2026-12-08T10:51:25.441320+00:00", "monotonic_ns": 1387269652584, "rx": "EVT reading 18/21"}
+{"utc": "2026-12-08T10:51:26.140638+00:00", "monotonic_ns": 1387968972817, "rx": "EVT reading 19/21"}
+{"utc": "2026-12-08T10:51:26.840915+00:00", "monotonic_ns": 1388669247723, "rx": "EVT reading 20/21"}
+{"utc": "2026-12-08T10:51:27.541437+00:00", "monotonic_ns": 1389369769365, "rx": "EVT reading 21/21"}
+{"utc": "2026-12-08T10:51:27.547015+00:00", "monotonic_ns": 1389375349292, "rx": "EVT prefill tokens=21 ms=14500 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:51:30.367114+00:00", "monotonic_ns": 1392195450431, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:51:31.082056+00:00", "monotonic_ns": 1392910388204, "rx": "TOK name"}
+{"utc": "2026-12-08T10:51:31.797933+00:00", "monotonic_ns": 1393626269986, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:51:32.517368+00:00", "monotonic_ns": 1394345699806, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:51:33.236657+00:00", "monotonic_ns": 1395064993650, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:51:33.956670+00:00", "monotonic_ns": 1395785011080, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:51:34.677818+00:00", "monotonic_ns": 1396506155134, "rx": "TOK _"}
+{"utc": "2026-12-08T10:51:35.400923+00:00", "monotonic_ns": 1397229260721, "rx": "TOK status"}
+{"utc": "2026-12-08T10:51:36.124397+00:00", "monotonic_ns": 1397952727097, "rx": "TOK _"}
+{"utc": "2026-12-08T10:51:36.849713+00:00", "monotonic_ns": 1398678045835, "rx": "TOK col"}
+{"utc": "2026-12-08T10:51:37.575597+00:00", "monotonic_ns": 1399403927454, "rx": "TOK me"}
+{"utc": "2026-12-08T10:51:38.302867+00:00", "monotonic_ns": 1400131202596, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:51:39.031528+00:00", "monotonic_ns": 1400859866564, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:51:39.761042+00:00", "monotonic_ns": 1401589380878, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:51:40.490293+00:00", "monotonic_ns": 1402318634992, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:51:41.221706+00:00", "monotonic_ns": 1403050043952, "rx": "TOK col"}
+{"utc": "2026-12-08T10:51:41.954180+00:00", "monotonic_ns": 1403782521161, "rx": "TOK me"}
+{"utc": "2026-12-08T10:51:42.687474+00:00", "monotonic_ns": 1404515806754, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:51:43.422818+00:00", "monotonic_ns": 1405251151190, "rx": "TOK _"}
+{"utc": "2026-12-08T10:51:44.158958+00:00", "monotonic_ns": 1405987288527, "rx": "TOK id"}
+{"utc": "2026-12-08T10:51:44.895915+00:00", "monotonic_ns": 1406724252818, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:51:45.635364+00:00", "monotonic_ns": 1407463701691, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:51:46.374744+00:00", "monotonic_ns": 1408203073993, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:51:47.106946+00:00", "monotonic_ns": 1408935284068, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:51:47.839508+00:00", "monotonic_ns": 1409667855390, "rx": "CONF 0.2937"}
+{"utc": "2026-12-08T10:51:47.842159+00:00", "monotonic_ns": 1409670499648, "rx": "EVT done tokens=24 ms=17471 tps=1.37"}
+{"utc": "2026-12-08T10:51:47.847649+00:00", "monotonic_ns": 1409675990312, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:51:47.855636+00:00", "monotonic_ns": 1409683974760, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:51:57.856342+00:00", "monotonic_ns": 1419684667743, "tx": "Ligue o ventilador do laboratório."}
+{"utc": "2026-12-08T10:51:57.882145+00:00", "monotonic_ns": 1419710475770, "rx": "KV_DIAG phase=before_rewind pos=254 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:51:57.895439+00:00", "monotonic_ns": 1419723769421, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:51:58.568835+00:00", "monotonic_ns": 1420397164845, "rx": "EVT reading 1/21"}
+{"utc": "2026-12-08T10:51:59.249581+00:00", "monotonic_ns": 1421077911010, "rx": "EVT reading 2/21"}
+{"utc": "2026-12-08T10:51:59.931525+00:00", "monotonic_ns": 1421759862831, "rx": "EVT reading 3/21"}
+{"utc": "2026-12-08T10:52:00.614360+00:00", "monotonic_ns": 1422442689988, "rx": "EVT reading 4/21"}
+{"utc": "2026-12-08T10:52:01.298795+00:00", "monotonic_ns": 1423127124658, "rx": "EVT reading 5/21"}
+{"utc": "2026-12-08T10:52:01.983848+00:00", "monotonic_ns": 1423812185264, "rx": "EVT reading 6/21"}
+{"utc": "2026-12-08T10:52:02.670043+00:00", "monotonic_ns": 1424498381140, "rx": "EVT reading 7/21"}
+{"utc": "2026-12-08T10:52:03.357721+00:00", "monotonic_ns": 1425186053933, "rx": "EVT reading 8/21"}
+{"utc": "2026-12-08T10:52:04.047135+00:00", "monotonic_ns": 1425875465972, "rx": "EVT reading 9/21"}
+{"utc": "2026-12-08T10:52:04.737020+00:00", "monotonic_ns": 1426565358669, "rx": "EVT reading 10/21"}
+{"utc": "2026-12-08T10:52:05.427813+00:00", "monotonic_ns": 1427256151061, "rx": "EVT reading 11/21"}
+{"utc": "2026-12-08T10:52:06.119464+00:00", "monotonic_ns": 1427947798867, "rx": "EVT reading 12/21"}
+{"utc": "2026-12-08T10:52:06.812627+00:00", "monotonic_ns": 1428640964463, "rx": "EVT reading 13/21"}
+{"utc": "2026-12-08T10:52:07.506439+00:00", "monotonic_ns": 1429334776815, "rx": "EVT reading 14/21"}
+{"utc": "2026-12-08T10:52:08.201155+00:00", "monotonic_ns": 1430029486198, "rx": "EVT reading 15/21"}
+{"utc": "2026-12-08T10:52:08.897216+00:00", "monotonic_ns": 1430725555669, "rx": "EVT reading 16/21"}
+{"utc": "2026-12-08T10:52:09.594487+00:00", "monotonic_ns": 1431422824791, "rx": "EVT reading 17/21"}
+{"utc": "2026-12-08T10:52:10.291855+00:00", "monotonic_ns": 1432120191009, "rx": "EVT reading 18/21"}
+{"utc": "2026-12-08T10:52:10.990726+00:00", "monotonic_ns": 1432819056497, "rx": "EVT reading 19/21"}
+{"utc": "2026-12-08T10:52:11.691237+00:00", "monotonic_ns": 1433519573973, "rx": "EVT reading 20/21"}
+{"utc": "2026-12-08T10:52:12.391890+00:00", "monotonic_ns": 1434220227408, "rx": "EVT reading 21/21"}
+{"utc": "2026-12-08T10:52:12.397294+00:00", "monotonic_ns": 1434225632113, "rx": "EVT prefill tokens=21 ms=14498 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:52:15.217280+00:00", "monotonic_ns": 1437045614070, "rx": "TOK ["}
+{"utc": "2026-12-08T10:52:15.933036+00:00", "monotonic_ns": 1437761374439, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:52:16.642556+00:00", "monotonic_ns": 1438470885938, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:52:17.352297+00:00", "monotonic_ns": 1439180627451, "rx": "CONF 0.9045"}
+{"utc": "2026-12-08T10:52:17.355214+00:00", "monotonic_ns": 1439183540575, "rx": "EVT done tokens=3 ms=2140 tps=1.40"}
+{"utc": "2026-12-08T10:52:17.358044+00:00", "monotonic_ns": 1439186369913, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:52:17.358075+00:00", "monotonic_ns": 1439186401143, "rx": "ACT none"}
+{"utc": "2026-12-08T10:52:27.358624+00:00", "monotonic_ns": 1449186949953, "tx": "Obrigado pela ajuda."}
+{"utc": "2026-12-08T10:52:27.389688+00:00", "monotonic_ns": 1449218031669, "rx": "KV_DIAG phase=before_rewind pos=233 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:52:27.402883+00:00", "monotonic_ns": 1449231213229, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:52:28.076198+00:00", "monotonic_ns": 1449904535402, "rx": "EVT reading 1/18"}
+{"utc": "2026-12-08T10:52:28.757436+00:00", "monotonic_ns": 1450585774112, "rx": "EVT reading 2/18"}
+{"utc": "2026-12-08T10:52:29.439452+00:00", "monotonic_ns": 1451267789656, "rx": "EVT reading 3/18"}
+{"utc": "2026-12-08T10:52:30.122310+00:00", "monotonic_ns": 1451950646272, "rx": "EVT reading 4/18"}
+{"utc": "2026-12-08T10:52:30.805865+00:00", "monotonic_ns": 1452634201229, "rx": "EVT reading 5/18"}
+{"utc": "2026-12-08T10:52:31.491331+00:00", "monotonic_ns": 1453319668644, "rx": "EVT reading 6/18"}
+{"utc": "2026-12-08T10:52:32.178421+00:00", "monotonic_ns": 1454006754372, "rx": "EVT reading 7/18"}
+{"utc": "2026-12-08T10:52:32.866163+00:00", "monotonic_ns": 1454694500468, "rx": "EVT reading 8/18"}
+{"utc": "2026-12-08T10:52:33.555090+00:00", "monotonic_ns": 1455383427829, "rx": "EVT reading 9/18"}
+{"utc": "2026-12-08T10:52:34.244765+00:00", "monotonic_ns": 1456073102129, "rx": "EVT reading 10/18"}
+{"utc": "2026-12-08T10:52:34.935684+00:00", "monotonic_ns": 1456764023487, "rx": "EVT reading 11/18"}
+{"utc": "2026-12-08T10:52:35.626951+00:00", "monotonic_ns": 1457455281398, "rx": "EVT reading 12/18"}
+{"utc": "2026-12-08T10:52:36.320096+00:00", "monotonic_ns": 1458148425969, "rx": "EVT reading 13/18"}
+{"utc": "2026-12-08T10:52:37.014040+00:00", "monotonic_ns": 1458842376623, "rx": "EVT reading 14/18"}
+{"utc": "2026-12-08T10:52:37.709228+00:00", "monotonic_ns": 1459537558330, "rx": "EVT reading 15/18"}
+{"utc": "2026-12-08T10:52:38.405454+00:00", "monotonic_ns": 1460233791484, "rx": "EVT reading 16/18"}
+{"utc": "2026-12-08T10:52:39.102445+00:00", "monotonic_ns": 1460930782543, "rx": "EVT reading 17/18"}
+{"utc": "2026-12-08T10:52:39.800170+00:00", "monotonic_ns": 1461628500328, "rx": "EVT reading 18/18"}
+{"utc": "2026-12-08T10:52:39.805285+00:00", "monotonic_ns": 1461633615730, "rx": "EVT prefill tokens=18 ms=12400 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:52:42.612971+00:00", "monotonic_ns": 1464441307151, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:52:43.324096+00:00", "monotonic_ns": 1465152435742, "rx": "TOK name"}
+{"utc": "2026-12-08T10:52:44.036947+00:00", "monotonic_ns": 1465865285308, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:52:44.752427+00:00", "monotonic_ns": 1466580757184, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:52:45.468699+00:00", "monotonic_ns": 1467297036360, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:52:46.186171+00:00", "monotonic_ns": 1468014508271, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:52:46.904332+00:00", "monotonic_ns": 1468732662621, "rx": "TOK _"}
+{"utc": "2026-12-08T10:52:47.624319+00:00", "monotonic_ns": 1469452649055, "rx": "TOK status"}
+{"utc": "2026-12-08T10:52:48.344651+00:00", "monotonic_ns": 1470172980779, "rx": "TOK _"}
+{"utc": "2026-12-08T10:52:49.066496+00:00", "monotonic_ns": 1470894833493, "rx": "TOK col"}
+{"utc": "2026-12-08T10:52:49.789581+00:00", "monotonic_ns": 1471617918401, "rx": "TOK me"}
+{"utc": "2026-12-08T10:52:50.513065+00:00", "monotonic_ns": 1472341401455, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:52:51.237970+00:00", "monotonic_ns": 1473066308255, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:52:51.963627+00:00", "monotonic_ns": 1473791963802, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:52:52.690188+00:00", "monotonic_ns": 1474518518538, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:52:53.418636+00:00", "monotonic_ns": 1475246966019, "rx": "TOK col"}
+{"utc": "2026-12-08T10:52:54.147568+00:00", "monotonic_ns": 1475975906502, "rx": "TOK me"}
+{"utc": "2026-12-08T10:52:54.878245+00:00", "monotonic_ns": 1476706582572, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:52:55.609577+00:00", "monotonic_ns": 1477437914981, "rx": "TOK _"}
+{"utc": "2026-12-08T10:52:56.342266+00:00", "monotonic_ns": 1478170604045, "rx": "TOK id"}
+{"utc": "2026-12-08T10:52:57.076251+00:00", "monotonic_ns": 1478904588540, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:52:57.812224+00:00", "monotonic_ns": 1479640561649, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:52:58.548724+00:00", "monotonic_ns": 1480377061818, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:52:59.277417+00:00", "monotonic_ns": 1481105747596, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:53:00.006310+00:00", "monotonic_ns": 1481834647532, "rx": "CONF 0.2972"}
+{"utc": "2026-12-08T10:53:00.008980+00:00", "monotonic_ns": 1481837310812, "rx": "EVT done tokens=24 ms=17393 tps=1.38"}
+{"utc": "2026-12-08T10:53:00.014803+00:00", "monotonic_ns": 1481843132879, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:53:00.022430+00:00", "monotonic_ns": 1481850759798, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:53:10.023012+00:00", "monotonic_ns": 1491851337734, "tx": "Como fica a previsão do tempo para o próximo mês?"}
+{"utc": "2026-12-08T10:53:10.056934+00:00", "monotonic_ns": 1491885265220, "rx": "KV_DIAG phase=before_rewind pos=251 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:53:10.069988+00:00", "monotonic_ns": 1491898317621, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:53:10.743318+00:00", "monotonic_ns": 1492571655772, "rx": "EVT reading 1/29"}
+{"utc": "2026-12-08T10:53:11.422870+00:00", "monotonic_ns": 1493251202052, "rx": "EVT reading 2/29"}
+{"utc": "2026-12-08T10:53:12.104563+00:00", "monotonic_ns": 1493932900072, "rx": "EVT reading 3/29"}
+{"utc": "2026-12-08T10:53:12.786098+00:00", "monotonic_ns": 1494614433863, "rx": "EVT reading 4/29"}
+{"utc": "2026-12-08T10:53:13.469461+00:00", "monotonic_ns": 1495297798992, "rx": "EVT reading 5/29"}
+{"utc": "2026-12-08T10:53:14.153812+00:00", "monotonic_ns": 1495982145955, "rx": "EVT reading 6/29"}
+{"utc": "2026-12-08T10:53:14.839393+00:00", "monotonic_ns": 1496667722929, "rx": "EVT reading 7/29"}
+{"utc": "2026-12-08T10:53:15.526206+00:00", "monotonic_ns": 1497354537601, "rx": "EVT reading 8/29"}
+{"utc": "2026-12-08T10:53:16.214086+00:00", "monotonic_ns": 1498042416370, "rx": "EVT reading 9/29"}
+{"utc": "2026-12-08T10:53:16.902966+00:00", "monotonic_ns": 1498731304066, "rx": "EVT reading 10/29"}
+{"utc": "2026-12-08T10:53:17.592520+00:00", "monotonic_ns": 1499420850244, "rx": "EVT reading 11/29"}
+{"utc": "2026-12-08T10:53:18.283689+00:00", "monotonic_ns": 1500112029790, "rx": "EVT reading 12/29"}
+{"utc": "2026-12-08T10:53:18.975024+00:00", "monotonic_ns": 1500803361317, "rx": "EVT reading 13/29"}
+{"utc": "2026-12-08T10:53:19.668140+00:00", "monotonic_ns": 1501496471321, "rx": "EVT reading 14/29"}
+{"utc": "2026-12-08T10:53:20.362235+00:00", "monotonic_ns": 1502190571902, "rx": "EVT reading 15/29"}
+{"utc": "2026-12-08T10:53:21.057243+00:00", "monotonic_ns": 1502885573729, "rx": "EVT reading 16/29"}
+{"utc": "2026-12-08T10:53:21.753232+00:00", "monotonic_ns": 1503581569021, "rx": "EVT reading 17/29"}
+{"utc": "2026-12-08T10:53:22.451087+00:00", "monotonic_ns": 1504279418521, "rx": "EVT reading 18/29"}
+{"utc": "2026-12-08T10:53:23.149607+00:00", "monotonic_ns": 1504977937243, "rx": "EVT reading 19/29"}
+{"utc": "2026-12-08T10:53:23.849440+00:00", "monotonic_ns": 1505677769673, "rx": "EVT reading 20/29"}
+{"utc": "2026-12-08T10:53:24.549886+00:00", "monotonic_ns": 1506378222923, "rx": "EVT reading 21/29"}
+{"utc": "2026-12-08T10:53:25.251562+00:00", "monotonic_ns": 1507079893054, "rx": "EVT reading 22/29"}
+{"utc": "2026-12-08T10:53:25.954514+00:00", "monotonic_ns": 1507782852884, "rx": "EVT reading 23/29"}
+{"utc": "2026-12-08T10:53:26.658816+00:00", "monotonic_ns": 1508487153219, "rx": "EVT reading 24/29"}
+{"utc": "2026-12-08T10:53:27.364042+00:00", "monotonic_ns": 1509192372187, "rx": "EVT reading 25/29"}
+{"utc": "2026-12-08T10:53:28.070207+00:00", "monotonic_ns": 1509898544483, "rx": "EVT reading 26/29"}
+{"utc": "2026-12-08T10:53:28.777043+00:00", "monotonic_ns": 1510605377477, "rx": "EVT reading 27/29"}
+{"utc": "2026-12-08T10:53:29.485312+00:00", "monotonic_ns": 1511313647467, "rx": "EVT reading 28/29"}
+{"utc": "2026-12-08T10:53:30.194136+00:00", "monotonic_ns": 1512022469012, "rx": "EVT reading 29/29"}
+{"utc": "2026-12-08T10:53:30.199478+00:00", "monotonic_ns": 1512027814711, "rx": "EVT prefill tokens=29 ms=20149 tps=1.44 sink=192"}
+{"utc": "2026-12-08T10:53:33.051010+00:00", "monotonic_ns": 1514879342677, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:53:33.773417+00:00", "monotonic_ns": 1515601751003, "rx": "TOK name"}
+{"utc": "2026-12-08T10:53:34.496860+00:00", "monotonic_ns": 1516325200443, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:53:35.224541+00:00", "monotonic_ns": 1517052883128, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:53:35.952180+00:00", "monotonic_ns": 1517780520844, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:53:36.680615+00:00", "monotonic_ns": 1518508947494, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:53:37.410129+00:00", "monotonic_ns": 1519238470910, "rx": "TOK _"}
+{"utc": "2026-12-08T10:53:38.142051+00:00", "monotonic_ns": 1519970388352, "rx": "TOK status"}
+{"utc": "2026-12-08T10:53:38.872219+00:00", "monotonic_ns": 1520700555666, "rx": "TOK _"}
+{"utc": "2026-12-08T10:53:39.605285+00:00", "monotonic_ns": 1521433622306, "rx": "TOK col"}
+{"utc": "2026-12-08T10:53:40.339132+00:00", "monotonic_ns": 1522167469760, "rx": "TOK me"}
+{"utc": "2026-12-08T10:53:41.074689+00:00", "monotonic_ns": 1522903022082, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:53:41.811311+00:00", "monotonic_ns": 1523639651231, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:53:42.548164+00:00", "monotonic_ns": 1524376504617, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:53:43.285620+00:00", "monotonic_ns": 1525113952687, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:53:44.025291+00:00", "monotonic_ns": 1525853631353, "rx": "TOK col"}
+{"utc": "2026-12-08T10:53:44.764968+00:00", "monotonic_ns": 1526593308509, "rx": "TOK me"}
+{"utc": "2026-12-08T10:53:45.506593+00:00", "monotonic_ns": 1527334927327, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:53:46.249604+00:00", "monotonic_ns": 1528077938815, "rx": "TOK _"}
+{"utc": "2026-12-08T10:53:46.993379+00:00", "monotonic_ns": 1528821711363, "rx": "TOK id"}
+{"utc": "2026-12-08T10:53:47.735744+00:00", "monotonic_ns": 1529564081621, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:53:48.480262+00:00", "monotonic_ns": 1530308603367, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:53:49.222707+00:00", "monotonic_ns": 1531051038712, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:53:49.957223+00:00", "monotonic_ns": 1531785560385, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:53:50.691360+00:00", "monotonic_ns": 1532519692911, "rx": "CONF 0.5025"}
+{"utc": "2026-12-08T10:53:50.694174+00:00", "monotonic_ns": 1532522511468, "rx": "EVT done tokens=24 ms=17657 tps=1.36"}
+{"utc": "2026-12-08T10:53:50.699495+00:00", "monotonic_ns": 1532527835523, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:53:50.707263+00:00", "monotonic_ns": 1532535593528, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:54:00.707835+00:00", "monotonic_ns": 1542536160671, "tx": "Faça um gráfico mensal da produtividade."}
+{"utc": "2026-12-08T10:54:00.741763+00:00", "monotonic_ns": 1542570101168, "rx": "KV_DIAG phase=before_rewind pos=262 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:54:00.754757+00:00", "monotonic_ns": 1542583092094, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:54:01.428008+00:00", "monotonic_ns": 1543256338477, "rx": "EVT reading 1/25"}
+{"utc": "2026-12-08T10:54:02.109004+00:00", "monotonic_ns": 1543937341024, "rx": "EVT reading 2/25"}
+{"utc": "2026-12-08T10:54:02.790297+00:00", "monotonic_ns": 1544618627163, "rx": "EVT reading 3/25"}
+{"utc": "2026-12-08T10:54:03.472933+00:00", "monotonic_ns": 1545301264943, "rx": "EVT reading 4/25"}
+{"utc": "2026-12-08T10:54:04.156709+00:00", "monotonic_ns": 1545985045838, "rx": "EVT reading 5/25"}
+{"utc": "2026-12-08T10:54:04.841384+00:00", "monotonic_ns": 1546669713628, "rx": "EVT reading 6/25"}
+{"utc": "2026-12-08T10:54:05.527418+00:00", "monotonic_ns": 1547355750383, "rx": "EVT reading 7/25"}
+{"utc": "2026-12-08T10:54:06.214771+00:00", "monotonic_ns": 1548043102083, "rx": "EVT reading 8/25"}
+{"utc": "2026-12-08T10:54:06.903255+00:00", "monotonic_ns": 1548731592888, "rx": "EVT reading 9/25"}
+{"utc": "2026-12-08T10:54:07.591904+00:00", "monotonic_ns": 1549420234423, "rx": "EVT reading 10/25"}
+{"utc": "2026-12-08T10:54:08.282731+00:00", "monotonic_ns": 1550111061565, "rx": "EVT reading 11/25"}
+{"utc": "2026-12-08T10:54:08.974114+00:00", "monotonic_ns": 1550802452360, "rx": "EVT reading 12/25"}
+{"utc": "2026-12-08T10:54:09.666259+00:00", "monotonic_ns": 1551494588905, "rx": "EVT reading 13/25"}
+{"utc": "2026-12-08T10:54:10.359618+00:00", "monotonic_ns": 1552187957525, "rx": "EVT reading 14/25"}
+{"utc": "2026-12-08T10:54:11.054075+00:00", "monotonic_ns": 1552882406014, "rx": "EVT reading 15/25"}
+{"utc": "2026-12-08T10:54:11.750332+00:00", "monotonic_ns": 1553578669631, "rx": "EVT reading 16/25"}
+{"utc": "2026-12-08T10:54:12.446663+00:00", "monotonic_ns": 1554274999936, "rx": "EVT reading 17/25"}
+{"utc": "2026-12-08T10:54:13.144159+00:00", "monotonic_ns": 1554972496434, "rx": "EVT reading 18/25"}
+{"utc": "2026-12-08T10:54:13.842742+00:00", "monotonic_ns": 1555671076727, "rx": "EVT reading 19/25"}
+{"utc": "2026-12-08T10:54:14.542959+00:00", "monotonic_ns": 1556371289938, "rx": "EVT reading 20/25"}
+{"utc": "2026-12-08T10:54:15.243828+00:00", "monotonic_ns": 1557072157888, "rx": "EVT reading 21/25"}
+{"utc": "2026-12-08T10:54:15.945085+00:00", "monotonic_ns": 1557773423965, "rx": "EVT reading 22/25"}
+{"utc": "2026-12-08T10:54:16.648133+00:00", "monotonic_ns": 1558476471800, "rx": "EVT reading 23/25"}
+{"utc": "2026-12-08T10:54:17.352613+00:00", "monotonic_ns": 1559180950768, "rx": "EVT reading 24/25"}
+{"utc": "2026-12-08T10:54:18.057226+00:00", "monotonic_ns": 1559885563403, "rx": "EVT reading 25/25"}
+{"utc": "2026-12-08T10:54:18.062694+00:00", "monotonic_ns": 1559891031617, "rx": "EVT prefill tokens=25 ms=17315 tps=1.44 sink=192"}
+{"utc": "2026-12-08T10:54:20.898172+00:00", "monotonic_ns": 1562726509632, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:54:21.616162+00:00", "monotonic_ns": 1563444499099, "rx": "TOK name"}
+{"utc": "2026-12-08T10:54:22.335299+00:00", "monotonic_ns": 1564163634685, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:54:23.058600+00:00", "monotonic_ns": 1564886936211, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:54:23.781647+00:00", "monotonic_ns": 1565609976801, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:54:24.505918+00:00", "monotonic_ns": 1566334248495, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:54:25.231426+00:00", "monotonic_ns": 1567059759273, "rx": "TOK _"}
+{"utc": "2026-12-08T10:54:25.958933+00:00", "monotonic_ns": 1567787263802, "rx": "TOK status"}
+{"utc": "2026-12-08T10:54:26.686189+00:00", "monotonic_ns": 1568514526685, "rx": "TOK _"}
+{"utc": "2026-12-08T10:54:27.415382+00:00", "monotonic_ns": 1569243716022, "rx": "TOK col"}
+{"utc": "2026-12-08T10:54:28.145352+00:00", "monotonic_ns": 1569973689351, "rx": "TOK me"}
+{"utc": "2026-12-08T10:54:28.876655+00:00", "monotonic_ns": 1570704996160, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:54:29.608980+00:00", "monotonic_ns": 1571437310383, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:54:30.342734+00:00", "monotonic_ns": 1572171071233, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:54:31.075868+00:00", "monotonic_ns": 1572904204858, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:54:31.810925+00:00", "monotonic_ns": 1573639256213, "rx": "TOK col"}
+{"utc": "2026-12-08T10:54:32.547035+00:00", "monotonic_ns": 1574375371522, "rx": "TOK me"}
+{"utc": "2026-12-08T10:54:33.285234+00:00", "monotonic_ns": 1575113571153, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:54:34.023486+00:00", "monotonic_ns": 1575851823842, "rx": "TOK _"}
+{"utc": "2026-12-08T10:54:34.763885+00:00", "monotonic_ns": 1576592221686, "rx": "TOK id"}
+{"utc": "2026-12-08T10:54:35.504564+00:00", "monotonic_ns": 1577332898443, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:54:36.246994+00:00", "monotonic_ns": 1578075323075, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:54:36.990577+00:00", "monotonic_ns": 1578818905957, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:54:37.725428+00:00", "monotonic_ns": 1579553767246, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:54:38.460394+00:00", "monotonic_ns": 1580288731153, "rx": "CONF 0.5249"}
+{"utc": "2026-12-08T10:54:38.462926+00:00", "monotonic_ns": 1580291263627, "rx": "EVT done tokens=24 ms=17571 tps=1.37"}
+{"utc": "2026-12-08T10:54:38.468612+00:00", "monotonic_ns": 1580296949781, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:54:38.476565+00:00", "monotonic_ns": 1580304902487, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:54:48.477324+00:00", "monotonic_ns": 1590305650052, "tx": "Vai chover amanhã?"}
+{"utc": "2026-12-08T10:54:48.494049+00:00", "monotonic_ns": 1590322386601, "rx": "KV_DIAG phase=before_rewind pos=258 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:54:48.506894+00:00", "monotonic_ns": 1590335223852, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:54:49.180004+00:00", "monotonic_ns": 1591008342156, "rx": "EVT reading 1/16"}
+{"utc": "2026-12-08T10:54:49.860751+00:00", "monotonic_ns": 1591689085142, "rx": "EVT reading 2/16"}
+{"utc": "2026-12-08T10:54:50.542615+00:00", "monotonic_ns": 1592370945380, "rx": "EVT reading 3/16"}
+{"utc": "2026-12-08T10:54:51.225232+00:00", "monotonic_ns": 1593053568987, "rx": "EVT reading 4/16"}
+{"utc": "2026-12-08T10:54:51.909330+00:00", "monotonic_ns": 1593737667528, "rx": "EVT reading 5/16"}
+{"utc": "2026-12-08T10:54:52.594480+00:00", "monotonic_ns": 1594422811052, "rx": "EVT reading 6/16"}
+{"utc": "2026-12-08T10:54:53.280732+00:00", "monotonic_ns": 1595109068517, "rx": "EVT reading 7/16"}
+{"utc": "2026-12-08T10:54:53.968078+00:00", "monotonic_ns": 1595796414834, "rx": "EVT reading 8/16"}
+{"utc": "2026-12-08T10:54:54.656618+00:00", "monotonic_ns": 1596484950220, "rx": "EVT reading 9/16"}
+{"utc": "2026-12-08T10:54:55.346342+00:00", "monotonic_ns": 1597174672158, "rx": "EVT reading 10/16"}
+{"utc": "2026-12-08T10:54:56.037009+00:00", "monotonic_ns": 1597865345606, "rx": "EVT reading 11/16"}
+{"utc": "2026-12-08T10:54:56.728533+00:00", "monotonic_ns": 1598556870515, "rx": "EVT reading 12/16"}
+{"utc": "2026-12-08T10:54:57.420800+00:00", "monotonic_ns": 1599249136916, "rx": "EVT reading 13/16"}
+{"utc": "2026-12-08T10:54:58.114462+00:00", "monotonic_ns": 1599942798779, "rx": "EVT reading 14/16"}
+{"utc": "2026-12-08T10:54:58.808603+00:00", "monotonic_ns": 1600636940205, "rx": "EVT reading 15/16"}
+{"utc": "2026-12-08T10:54:59.504045+00:00", "monotonic_ns": 1601332381743, "rx": "EVT reading 16/16"}
+{"utc": "2026-12-08T10:54:59.509155+00:00", "monotonic_ns": 1601337492342, "rx": "EVT prefill tokens=16 ms=11005 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:55:02.306792+00:00", "monotonic_ns": 1604135129606, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:55:03.015600+00:00", "monotonic_ns": 1604843929942, "rx": "TOK name"}
+{"utc": "2026-12-08T10:55:03.724848+00:00", "monotonic_ns": 1605553185064, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:55:04.438371+00:00", "monotonic_ns": 1606266708503, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:55:05.151915+00:00", "monotonic_ns": 1606980252461, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:55:05.866788+00:00", "monotonic_ns": 1607695119040, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:55:06.582952+00:00", "monotonic_ns": 1608411289063, "rx": "TOK _"}
+{"utc": "2026-12-08T10:55:07.300394+00:00", "monotonic_ns": 1609128731485, "rx": "TOK status"}
+{"utc": "2026-12-08T10:55:08.018195+00:00", "monotonic_ns": 1609846532753, "rx": "TOK _"}
+{"utc": "2026-12-08T10:55:08.737998+00:00", "monotonic_ns": 1610566335544, "rx": "TOK col"}
+{"utc": "2026-12-08T10:55:09.457769+00:00", "monotonic_ns": 1611286106176, "rx": "TOK me"}
+{"utc": "2026-12-08T10:55:10.179316+00:00", "monotonic_ns": 1612007653320, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:55:10.901865+00:00", "monotonic_ns": 1612730195072, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:55:11.625461+00:00", "monotonic_ns": 1613453790659, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:55:12.349100+00:00", "monotonic_ns": 1614177437830, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:55:13.074736+00:00", "monotonic_ns": 1614903072741, "rx": "TOK col"}
+{"utc": "2026-12-08T10:55:13.801146+00:00", "monotonic_ns": 1615629483132, "rx": "TOK me"}
+{"utc": "2026-12-08T10:55:14.529260+00:00", "monotonic_ns": 1616357598107, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:55:15.257380+00:00", "monotonic_ns": 1617085717498, "rx": "TOK _"}
+{"utc": "2026-12-08T10:55:15.988202+00:00", "monotonic_ns": 1617816539638, "rx": "TOK id"}
+{"utc": "2026-12-08T10:55:16.718619+00:00", "monotonic_ns": 1618546954910, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:55:17.452186+00:00", "monotonic_ns": 1619280522769, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:55:18.185617+00:00", "monotonic_ns": 1620013953741, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:55:18.911767+00:00", "monotonic_ns": 1620740097365, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:55:19.639086+00:00", "monotonic_ns": 1621467415663, "rx": "CONF 0.4984"}
+{"utc": "2026-12-08T10:55:19.641719+00:00", "monotonic_ns": 1621470049294, "rx": "EVT done tokens=24 ms=17338 tps=1.38"}
+{"utc": "2026-12-08T10:55:19.647256+00:00", "monotonic_ns": 1621475585656, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:55:19.654808+00:00", "monotonic_ns": 1621483148491, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:55:29.655503+00:00", "monotonic_ns": 1631483829208, "tx": "Estime o lucro da próxima safra."}
+{"utc": "2026-12-08T10:55:29.678464+00:00", "monotonic_ns": 1631506801625, "rx": "KV_DIAG phase=before_rewind pos=249 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:55:29.691742+00:00", "monotonic_ns": 1631520071660, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:55:30.365013+00:00", "monotonic_ns": 1632193345160, "rx": "EVT reading 1/21"}
+{"utc": "2026-12-08T10:55:31.046351+00:00", "monotonic_ns": 1632874687832, "rx": "EVT reading 2/21"}
+{"utc": "2026-12-08T10:55:31.727542+00:00", "monotonic_ns": 1633555871974, "rx": "EVT reading 3/21"}
+{"utc": "2026-12-08T10:55:32.410560+00:00", "monotonic_ns": 1634238897510, "rx": "EVT reading 4/21"}
+{"utc": "2026-12-08T10:55:33.094475+00:00", "monotonic_ns": 1634922812643, "rx": "EVT reading 5/21"}
+{"utc": "2026-12-08T10:55:33.779020+00:00", "monotonic_ns": 1635607357474, "rx": "EVT reading 6/21"}
+{"utc": "2026-12-08T10:55:34.465094+00:00", "monotonic_ns": 1636293431468, "rx": "EVT reading 7/21"}
+{"utc": "2026-12-08T10:55:35.152422+00:00", "monotonic_ns": 1636980759336, "rx": "EVT reading 8/21"}
+{"utc": "2026-12-08T10:55:35.840786+00:00", "monotonic_ns": 1637669123832, "rx": "EVT reading 9/21"}
+{"utc": "2026-12-08T10:55:36.530582+00:00", "monotonic_ns": 1638358913096, "rx": "EVT reading 10/21"}
+{"utc": "2026-12-08T10:55:37.220691+00:00", "monotonic_ns": 1639049021005, "rx": "EVT reading 11/21"}
+{"utc": "2026-12-08T10:55:37.912113+00:00", "monotonic_ns": 1639740443264, "rx": "EVT reading 12/21"}
+{"utc": "2026-12-08T10:55:38.604977+00:00", "monotonic_ns": 1640433317108, "rx": "EVT reading 13/21"}
+{"utc": "2026-12-08T10:55:39.298925+00:00", "monotonic_ns": 1641127262475, "rx": "EVT reading 14/21"}
+{"utc": "2026-12-08T10:55:39.993636+00:00", "monotonic_ns": 1641821973585, "rx": "EVT reading 15/21"}
+{"utc": "2026-12-08T10:55:40.689472+00:00", "monotonic_ns": 1642517809889, "rx": "EVT reading 16/21"}
+{"utc": "2026-12-08T10:55:41.386005+00:00", "monotonic_ns": 1643214344868, "rx": "EVT reading 17/21"}
+{"utc": "2026-12-08T10:55:42.084060+00:00", "monotonic_ns": 1643912390404, "rx": "EVT reading 18/21"}
+{"utc": "2026-12-08T10:55:42.782901+00:00", "monotonic_ns": 1644611231601, "rx": "EVT reading 19/21"}
+{"utc": "2026-12-08T10:55:43.482897+00:00", "monotonic_ns": 1645311233655, "rx": "EVT reading 20/21"}
+{"utc": "2026-12-08T10:55:44.183724+00:00", "monotonic_ns": 1646012054529, "rx": "EVT reading 21/21"}
+{"utc": "2026-12-08T10:55:44.188869+00:00", "monotonic_ns": 1646017198771, "rx": "EVT prefill tokens=21 ms=14498 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:55:47.008095+00:00", "monotonic_ns": 1648836424496, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:55:47.722768+00:00", "monotonic_ns": 1649551104879, "rx": "TOK name"}
+{"utc": "2026-12-08T10:55:48.438292+00:00", "monotonic_ns": 1650266631974, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:55:49.157549+00:00", "monotonic_ns": 1650985885883, "rx": "TOK ativ"}
+{"utc": "2026-12-08T10:55:49.876636+00:00", "monotonic_ns": 1651704972854, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:55:50.596200+00:00", "monotonic_ns": 1652424536769, "rx": "TOK _"}
+{"utc": "2026-12-08T10:55:51.318588+00:00", "monotonic_ns": 1653146927319, "rx": "TOK mod"}
+{"utc": "2026-12-08T10:55:52.040467+00:00", "monotonic_ns": 1653868804701, "rx": "TOK o"}
+{"utc": "2026-12-08T10:55:52.764044+00:00", "monotonic_ns": 1654592382313, "rx": "TOK _"}
+{"utc": "2026-12-08T10:55:53.488633+00:00", "monotonic_ns": 1655316962825, "rx": "TOK ins"}
+{"utc": "2026-12-08T10:55:54.214405+00:00", "monotonic_ns": 1656042742435, "rx": "TOK pec"}
+{"utc": "2026-12-08T10:55:54.941394+00:00", "monotonic_ns": 1656769728046, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:55:55.669155+00:00", "monotonic_ns": 1657497484652, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:55:56.398015+00:00", "monotonic_ns": 1658226352959, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:55:57.127153+00:00", "monotonic_ns": 1658955490193, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:55:57.858597+00:00", "monotonic_ns": 1659686934604, "rx": "TOK col"}
+{"utc": "2026-12-08T10:55:58.591281+00:00", "monotonic_ns": 1660419618381, "rx": "TOK me"}
+{"utc": "2026-12-08T10:55:59.324631+00:00", "monotonic_ns": 1661152968345, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:56:00.059575+00:00", "monotonic_ns": 1661887905256, "rx": "TOK _"}
+{"utc": "2026-12-08T10:56:00.796580+00:00", "monotonic_ns": 1662624918180, "rx": "TOK id"}
+{"utc": "2026-12-08T10:56:01.533962+00:00", "monotonic_ns": 1663362299654, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:56:02.273176+00:00", "monotonic_ns": 1664101513451, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:56:03.012270+00:00", "monotonic_ns": 1664840601021, "rx": "TOK ,\""}
+{"utc": "2026-12-08T10:56:03.752739+00:00", "monotonic_ns": 1665581077187, "rx": "TOK du"}
+{"utc": "2026-12-08T10:56:04.493832+00:00", "monotonic_ns": 1666322168214, "rx": "TOK rac"}
+{"utc": "2026-12-08T10:56:05.236638+00:00", "monotonic_ns": 1667064975554, "rx": "TOK ao"}
+{"utc": "2026-12-08T10:56:05.979846+00:00", "monotonic_ns": 1667808183129, "rx": "TOK _"}
+{"utc": "2026-12-08T10:56:06.723979+00:00", "monotonic_ns": 1668552316327, "rx": "TOK min"}
+{"utc": "2026-12-08T10:56:07.467668+00:00", "monotonic_ns": 1669295997639, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:56:08.212248+00:00", "monotonic_ns": 1670040584748, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:56:08.954977+00:00", "monotonic_ns": 1670783307188, "rx": "TOK 6"}
+{"utc": "2026-12-08T10:56:09.698356+00:00", "monotonic_ns": 1671526692817, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:56:10.432658+00:00", "monotonic_ns": 1672260995314, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:56:11.166612+00:00", "monotonic_ns": 1672994942231, "rx": "CONF 0.0085"}
+{"utc": "2026-12-08T10:56:11.169253+00:00", "monotonic_ns": 1672997583791, "rx": "EVT done tokens=33 ms=24162 tps=1.37"}
+{"utc": "2026-12-08T10:56:11.174762+00:00", "monotonic_ns": 1673003095663, "rx": "ACT ativar_modo_inspecao colmeia_id=1 duracao_min=16 simulated=1"}
+{"utc": "2026-12-08T10:56:11.182498+00:00", "monotonic_ns": 1673010827658, "rx": "RESULT inspecao colmeia_id=1 duracao_min=16 status=simulated simulated=1"}
+{"utc": "2026-12-08T10:56:21.183083+00:00", "monotonic_ns": 1683011409491, "tx": "Qual é o preço do mel hoje?"}
+{"utc": "2026-12-08T10:56:21.202053+00:00", "monotonic_ns": 1683030383214, "rx": "KV_DIAG phase=before_rewind pos=263 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:56:21.215092+00:00", "monotonic_ns": 1683043422696, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:56:21.888957+00:00", "monotonic_ns": 1683717293666, "rx": "EVT reading 1/20"}
+{"utc": "2026-12-08T10:56:22.569983+00:00", "monotonic_ns": 1684398320640, "rx": "EVT reading 2/20"}
+{"utc": "2026-12-08T10:56:23.252312+00:00", "monotonic_ns": 1685080649313, "rx": "EVT reading 3/20"}
+{"utc": "2026-12-08T10:56:23.935182+00:00", "monotonic_ns": 1685763519413, "rx": "EVT reading 4/20"}
+{"utc": "2026-12-08T10:56:24.619124+00:00", "monotonic_ns": 1686447460855, "rx": "EVT reading 5/20"}
+{"utc": "2026-12-08T10:56:25.303477+00:00", "monotonic_ns": 1687131824249, "rx": "EVT reading 6/20"}
+{"utc": "2026-12-08T10:56:25.989682+00:00", "monotonic_ns": 1687818019343, "rx": "EVT reading 7/20"}
+{"utc": "2026-12-08T10:56:26.677166+00:00", "monotonic_ns": 1688505502906, "rx": "EVT reading 8/20"}
+{"utc": "2026-12-08T10:56:27.365632+00:00", "monotonic_ns": 1689193968523, "rx": "EVT reading 9/20"}
+{"utc": "2026-12-08T10:56:28.054615+00:00", "monotonic_ns": 1689882944753, "rx": "EVT reading 10/20"}
+{"utc": "2026-12-08T10:56:28.745352+00:00", "monotonic_ns": 1690573683338, "rx": "EVT reading 11/20"}
+{"utc": "2026-12-08T10:56:29.436850+00:00", "monotonic_ns": 1691265190085, "rx": "EVT reading 12/20"}
+{"utc": "2026-12-08T10:56:30.130051+00:00", "monotonic_ns": 1691958388385, "rx": "EVT reading 13/20"}
+{"utc": "2026-12-08T10:56:30.823258+00:00", "monotonic_ns": 1692651592253, "rx": "EVT reading 14/20"}
+{"utc": "2026-12-08T10:56:31.518871+00:00", "monotonic_ns": 1693347207846, "rx": "EVT reading 15/20"}
+{"utc": "2026-12-08T10:56:32.214746+00:00", "monotonic_ns": 1694043076609, "rx": "EVT reading 16/20"}
+{"utc": "2026-12-08T10:56:32.911298+00:00", "monotonic_ns": 1694739635339, "rx": "EVT reading 17/20"}
+{"utc": "2026-12-08T10:56:33.609418+00:00", "monotonic_ns": 1695437754413, "rx": "EVT reading 18/20"}
+{"utc": "2026-12-08T10:56:34.309111+00:00", "monotonic_ns": 1696137448644, "rx": "EVT reading 19/20"}
+{"utc": "2026-12-08T10:56:35.008046+00:00", "monotonic_ns": 1696836376476, "rx": "EVT reading 20/20"}
+{"utc": "2026-12-08T10:56:35.013213+00:00", "monotonic_ns": 1696841543096, "rx": "EVT prefill tokens=20 ms=13799 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:56:37.827392+00:00", "monotonic_ns": 1699655728307, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:56:38.540840+00:00", "monotonic_ns": 1700369175221, "rx": "TOK name"}
+{"utc": "2026-12-08T10:56:39.255495+00:00", "monotonic_ns": 1701083825794, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:56:39.973664+00:00", "monotonic_ns": 1701802006278, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:56:40.691808+00:00", "monotonic_ns": 1702520155950, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:56:41.411177+00:00", "monotonic_ns": 1703239514052, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:56:42.131559+00:00", "monotonic_ns": 1703959895951, "rx": "TOK _"}
+{"utc": "2026-12-08T10:56:42.853866+00:00", "monotonic_ns": 1704682202851, "rx": "TOK status"}
+{"utc": "2026-12-08T10:56:43.575511+00:00", "monotonic_ns": 1705403841100, "rx": "TOK _"}
+{"utc": "2026-12-08T10:56:44.299880+00:00", "monotonic_ns": 1706128212496, "rx": "TOK col"}
+{"utc": "2026-12-08T10:56:45.024323+00:00", "monotonic_ns": 1706852657169, "rx": "TOK me"}
+{"utc": "2026-12-08T10:56:45.750713+00:00", "monotonic_ns": 1707579045041, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:56:46.477815+00:00", "monotonic_ns": 1708306146919, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:56:47.205638+00:00", "monotonic_ns": 1709033975479, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:56:47.933886+00:00", "monotonic_ns": 1709762222811, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:56:48.663826+00:00", "monotonic_ns": 1710492162800, "rx": "TOK col"}
+{"utc": "2026-12-08T10:56:49.394894+00:00", "monotonic_ns": 1711223230734, "rx": "TOK me"}
+{"utc": "2026-12-08T10:56:50.127501+00:00", "monotonic_ns": 1711955831418, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:56:50.861040+00:00", "monotonic_ns": 1712689370118, "rx": "TOK _"}
+{"utc": "2026-12-08T10:56:51.595461+00:00", "monotonic_ns": 1713423796173, "rx": "TOK id"}
+{"utc": "2026-12-08T10:56:52.331225+00:00", "monotonic_ns": 1714159562166, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:56:53.069176+00:00", "monotonic_ns": 1714897512607, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:56:53.807126+00:00", "monotonic_ns": 1715635463427, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:56:54.537996+00:00", "monotonic_ns": 1716366326371, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:56:55.269316+00:00", "monotonic_ns": 1717097653061, "rx": "CONF 0.5591"}
+{"utc": "2026-12-08T10:56:55.271999+00:00", "monotonic_ns": 1717100336472, "rx": "EVT done tokens=24 ms=17445 tps=1.38"}
+{"utc": "2026-12-08T10:56:55.277382+00:00", "monotonic_ns": 1717105719464, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:56:55.284922+00:00", "monotonic_ns": 1717113252081, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:57:05.285355+00:00", "monotonic_ns": 1727113681053, "tx": "Vai ter tempestade no fim de semana?"}
+{"utc": "2026-12-08T10:57:05.309174+00:00", "monotonic_ns": 1727137504491, "rx": "KV_DIAG phase=before_rewind pos=253 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:57:05.322619+00:00", "monotonic_ns": 1727150948894, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:57:05.996209+00:00", "monotonic_ns": 1727824546438, "rx": "EVT reading 1/20"}
+{"utc": "2026-12-08T10:57:06.676979+00:00", "monotonic_ns": 1728505316595, "rx": "EVT reading 2/20"}
+{"utc": "2026-12-08T10:57:07.358987+00:00", "monotonic_ns": 1729187324024, "rx": "EVT reading 3/20"}
+{"utc": "2026-12-08T10:57:08.041805+00:00", "monotonic_ns": 1729870135031, "rx": "EVT reading 4/20"}
+{"utc": "2026-12-08T10:57:08.725628+00:00", "monotonic_ns": 1730553964679, "rx": "EVT reading 5/20"}
+{"utc": "2026-12-08T10:57:09.410194+00:00", "monotonic_ns": 1731238524496, "rx": "EVT reading 6/20"}
+{"utc": "2026-12-08T10:57:10.096193+00:00", "monotonic_ns": 1731924530006, "rx": "EVT reading 7/20"}
+{"utc": "2026-12-08T10:57:10.783986+00:00", "monotonic_ns": 1732612322827, "rx": "EVT reading 8/20"}
+{"utc": "2026-12-08T10:57:11.472277+00:00", "monotonic_ns": 1733300615229, "rx": "EVT reading 9/20"}
+{"utc": "2026-12-08T10:57:12.161779+00:00", "monotonic_ns": 1733990112696, "rx": "EVT reading 10/20"}
+{"utc": "2026-12-08T10:57:12.852436+00:00", "monotonic_ns": 1734680766417, "rx": "EVT reading 11/20"}
+{"utc": "2026-12-08T10:57:13.543473+00:00", "monotonic_ns": 1735371805106, "rx": "EVT reading 12/20"}
+{"utc": "2026-12-08T10:57:14.236320+00:00", "monotonic_ns": 1736064653713, "rx": "EVT reading 13/20"}
+{"utc": "2026-12-08T10:57:14.930381+00:00", "monotonic_ns": 1736758719079, "rx": "EVT reading 14/20"}
+{"utc": "2026-12-08T10:57:15.625786+00:00", "monotonic_ns": 1737454122608, "rx": "EVT reading 15/20"}
+{"utc": "2026-12-08T10:57:16.321797+00:00", "monotonic_ns": 1738150126916, "rx": "EVT reading 16/20"}
+{"utc": "2026-12-08T10:57:17.018523+00:00", "monotonic_ns": 1738846854433, "rx": "EVT reading 17/20"}
+{"utc": "2026-12-08T10:57:17.716198+00:00", "monotonic_ns": 1739544531483, "rx": "EVT reading 18/20"}
+{"utc": "2026-12-08T10:57:18.415407+00:00", "monotonic_ns": 1740243737666, "rx": "EVT reading 19/20"}
+{"utc": "2026-12-08T10:57:19.115000+00:00", "monotonic_ns": 1740943330359, "rx": "EVT reading 20/20"}
+{"utc": "2026-12-08T10:57:19.119979+00:00", "monotonic_ns": 1740948316558, "rx": "EVT prefill tokens=20 ms=13797 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:57:21.935323+00:00", "monotonic_ns": 1743763662496, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:57:22.648627+00:00", "monotonic_ns": 1744476962659, "rx": "TOK name"}
+{"utc": "2026-12-08T10:57:23.363067+00:00", "monotonic_ns": 1745191398164, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:57:24.081119+00:00", "monotonic_ns": 1745909451965, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:57:24.799421+00:00", "monotonic_ns": 1746627754989, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:57:25.518755+00:00", "monotonic_ns": 1747347093554, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:57:26.238882+00:00", "monotonic_ns": 1748067212456, "rx": "TOK _"}
+{"utc": "2026-12-08T10:57:26.961200+00:00", "monotonic_ns": 1748789536946, "rx": "TOK status"}
+{"utc": "2026-12-08T10:57:27.683494+00:00", "monotonic_ns": 1749511823691, "rx": "TOK _"}
+{"utc": "2026-12-08T10:57:28.407685+00:00", "monotonic_ns": 1750236015915, "rx": "TOK col"}
+{"utc": "2026-12-08T10:57:29.132127+00:00", "monotonic_ns": 1750960466554, "rx": "TOK me"}
+{"utc": "2026-12-08T10:57:29.857943+00:00", "monotonic_ns": 1751686281446, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:57:30.585518+00:00", "monotonic_ns": 1752413852079, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:57:31.313167+00:00", "monotonic_ns": 1753141507696, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:57:32.041427+00:00", "monotonic_ns": 1753869760250, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:57:32.771188+00:00", "monotonic_ns": 1754599524458, "rx": "TOK col"}
+{"utc": "2026-12-08T10:57:33.501958+00:00", "monotonic_ns": 1755330293817, "rx": "TOK me"}
+{"utc": "2026-12-08T10:57:34.234454+00:00", "monotonic_ns": 1756062786676, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:57:34.968095+00:00", "monotonic_ns": 1756796435788, "rx": "TOK _"}
+{"utc": "2026-12-08T10:57:35.702792+00:00", "monotonic_ns": 1757531131757, "rx": "TOK id"}
+{"utc": "2026-12-08T10:57:36.438391+00:00", "monotonic_ns": 1758266727146, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:57:37.176200+00:00", "monotonic_ns": 1759004539404, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:57:37.914440+00:00", "monotonic_ns": 1759742772471, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:57:38.644596+00:00", "monotonic_ns": 1760472935833, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:57:39.376566+00:00", "monotonic_ns": 1761204906059, "rx": "CONF 0.6305"}
+{"utc": "2026-12-08T10:57:39.379266+00:00", "monotonic_ns": 1761207606572, "rx": "EVT done tokens=24 ms=17444 tps=1.38"}
+{"utc": "2026-12-08T10:57:39.384451+00:00", "monotonic_ns": 1761212791574, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:57:39.392207+00:00", "monotonic_ns": 1761220548507, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:57:49.392962+00:00", "monotonic_ns": 1771221287783, "tx": "Atualize o firmware pela internet."}
+{"utc": "2026-12-08T10:57:49.417235+00:00", "monotonic_ns": 1771245568617, "rx": "KV_DIAG phase=before_rewind pos=253 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:57:49.430490+00:00", "monotonic_ns": 1771258820534, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:57:50.104064+00:00", "monotonic_ns": 1771932399664, "rx": "EVT reading 1/20"}
+{"utc": "2026-12-08T10:57:50.784638+00:00", "monotonic_ns": 1772612973854, "rx": "EVT reading 2/20"}
+{"utc": "2026-12-08T10:57:51.466453+00:00", "monotonic_ns": 1773294786882, "rx": "EVT reading 3/20"}
+{"utc": "2026-12-08T10:57:52.149870+00:00", "monotonic_ns": 1773978200921, "rx": "EVT reading 4/20"}
+{"utc": "2026-12-08T10:57:52.833120+00:00", "monotonic_ns": 1774661454859, "rx": "EVT reading 5/20"}
+{"utc": "2026-12-08T10:57:53.518143+00:00", "monotonic_ns": 1775346472982, "rx": "EVT reading 6/20"}
+{"utc": "2026-12-08T10:57:54.204027+00:00", "monotonic_ns": 1776032361858, "rx": "EVT reading 7/20"}
+{"utc": "2026-12-08T10:57:54.891890+00:00", "monotonic_ns": 1776720220672, "rx": "EVT reading 8/20"}
+{"utc": "2026-12-08T10:57:55.580366+00:00", "monotonic_ns": 1777408703562, "rx": "EVT reading 9/20"}
+{"utc": "2026-12-08T10:57:56.270421+00:00", "monotonic_ns": 1778098751867, "rx": "EVT reading 10/20"}
+{"utc": "2026-12-08T10:57:56.961153+00:00", "monotonic_ns": 1778789482822, "rx": "EVT reading 11/20"}
+{"utc": "2026-12-08T10:57:57.654003+00:00", "monotonic_ns": 1779482340402, "rx": "EVT reading 12/20"}
+{"utc": "2026-12-08T10:57:58.346197+00:00", "monotonic_ns": 1780174534537, "rx": "EVT reading 13/20"}
+{"utc": "2026-12-08T10:57:59.040250+00:00", "monotonic_ns": 1780868591764, "rx": "EVT reading 14/20"}
+{"utc": "2026-12-08T10:57:59.735705+00:00", "monotonic_ns": 1781564039042, "rx": "EVT reading 15/20"}
+{"utc": "2026-12-08T10:58:00.431241+00:00", "monotonic_ns": 1782259591444, "rx": "EVT reading 16/20"}
+{"utc": "2026-12-08T10:58:01.127602+00:00", "monotonic_ns": 1782955938506, "rx": "EVT reading 17/20"}
+{"utc": "2026-12-08T10:58:01.825325+00:00", "monotonic_ns": 1783653663229, "rx": "EVT reading 18/20"}
+{"utc": "2026-12-08T10:58:02.524307+00:00", "monotonic_ns": 1784352639195, "rx": "EVT reading 19/20"}
+{"utc": "2026-12-08T10:58:03.224186+00:00", "monotonic_ns": 1785052516114, "rx": "EVT reading 20/20"}
+{"utc": "2026-12-08T10:58:03.229298+00:00", "monotonic_ns": 1785057630627, "rx": "EVT prefill tokens=20 ms=13799 tps=1.45 sink=192"}
+{"utc": "2026-12-08T10:58:06.045030+00:00", "monotonic_ns": 1787873369479, "rx": "TOK ["}
+{"utc": "2026-12-08T10:58:06.758838+00:00", "monotonic_ns": 1788587183028, "rx": "TOK ]"}
+{"utc": "2026-12-08T10:58:07.467223+00:00", "monotonic_ns": 1789295564367, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:58:08.176170+00:00", "monotonic_ns": 1790004505030, "rx": "CONF 0.9796"}
+{"utc": "2026-12-08T10:58:08.178971+00:00", "monotonic_ns": 1790007307960, "rx": "EVT done tokens=3 ms=2137 tps=1.40"}
+{"utc": "2026-12-08T10:58:08.181717+00:00", "monotonic_ns": 1790010048487, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T10:58:08.181775+00:00", "monotonic_ns": 1790010101082, "rx": "ACT none"}
+{"utc": "2026-12-08T10:58:18.182266+00:00", "monotonic_ns": 1800010592984, "tx": "Qual será a temperatura da cidade amanhã?"}
+{"utc": "2026-12-08T10:58:18.211381+00:00", "monotonic_ns": 1800039716736, "rx": "KV_DIAG phase=before_rewind pos=232 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:58:18.224674+00:00", "monotonic_ns": 1800053008741, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:58:18.898716+00:00", "monotonic_ns": 1800727046039, "rx": "EVT reading 1/24"}
+{"utc": "2026-12-08T10:58:19.580004+00:00", "monotonic_ns": 1801408341085, "rx": "EVT reading 2/24"}
+{"utc": "2026-12-08T10:58:20.261896+00:00", "monotonic_ns": 1802090228969, "rx": "EVT reading 3/24"}
+{"utc": "2026-12-08T10:58:20.944876+00:00", "monotonic_ns": 1802773206530, "rx": "EVT reading 4/24"}
+{"utc": "2026-12-08T10:58:21.628836+00:00", "monotonic_ns": 1803457172705, "rx": "EVT reading 5/24"}
+{"utc": "2026-12-08T10:58:22.314172+00:00", "monotonic_ns": 1804142501975, "rx": "EVT reading 6/24"}
+{"utc": "2026-12-08T10:58:23.000499+00:00", "monotonic_ns": 1804828833406, "rx": "EVT reading 7/24"}
+{"utc": "2026-12-08T10:58:23.688071+00:00", "monotonic_ns": 1805516408845, "rx": "EVT reading 8/24"}
+{"utc": "2026-12-08T10:58:24.376450+00:00", "monotonic_ns": 1806204788134, "rx": "EVT reading 9/24"}
+{"utc": "2026-12-08T10:58:25.065723+00:00", "monotonic_ns": 1806894055846, "rx": "EVT reading 10/24"}
+{"utc": "2026-12-08T10:58:25.756551+00:00", "monotonic_ns": 1807584885040, "rx": "EVT reading 11/24"}
+{"utc": "2026-12-08T10:58:26.449023+00:00", "monotonic_ns": 1808277355395, "rx": "EVT reading 12/24"}
+{"utc": "2026-12-08T10:58:27.141610+00:00", "monotonic_ns": 1808969947597, "rx": "EVT reading 13/24"}
+{"utc": "2026-12-08T10:58:27.835358+00:00", "monotonic_ns": 1809663693327, "rx": "EVT reading 14/24"}
+{"utc": "2026-12-08T10:58:28.530274+00:00", "monotonic_ns": 1810358611314, "rx": "EVT reading 15/24"}
+{"utc": "2026-12-08T10:58:29.226543+00:00", "monotonic_ns": 1811054873251, "rx": "EVT reading 16/24"}
+{"utc": "2026-12-08T10:58:29.923685+00:00", "monotonic_ns": 1811752022116, "rx": "EVT reading 17/24"}
+{"utc": "2026-12-08T10:58:30.622213+00:00", "monotonic_ns": 1812450550205, "rx": "EVT reading 18/24"}
+{"utc": "2026-12-08T10:58:31.321668+00:00", "monotonic_ns": 1813150012708, "rx": "EVT reading 19/24"}
+{"utc": "2026-12-08T10:58:32.022086+00:00", "monotonic_ns": 1813850424325, "rx": "EVT reading 20/24"}
+{"utc": "2026-12-08T10:58:32.723028+00:00", "monotonic_ns": 1814551363099, "rx": "EVT reading 21/24"}
+{"utc": "2026-12-08T10:58:33.425478+00:00", "monotonic_ns": 1815253815585, "rx": "EVT reading 22/24"}
+{"utc": "2026-12-08T10:58:34.128498+00:00", "monotonic_ns": 1815956844130, "rx": "EVT reading 23/24"}
+{"utc": "2026-12-08T10:58:34.832563+00:00", "monotonic_ns": 1816660893101, "rx": "EVT reading 24/24"}
+{"utc": "2026-12-08T10:58:34.837461+00:00", "monotonic_ns": 1816665787748, "rx": "EVT prefill tokens=24 ms=16612 tps=1.44 sink=192"}
+{"utc": "2026-12-08T10:58:37.670102+00:00", "monotonic_ns": 1819498436630, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:58:38.386908+00:00", "monotonic_ns": 1820215238407, "rx": "TOK name"}
+{"utc": "2026-12-08T10:58:39.105585+00:00", "monotonic_ns": 1820933920970, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:58:39.827083+00:00", "monotonic_ns": 1821655413029, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:58:40.549271+00:00", "monotonic_ns": 1822377597451, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:58:41.274414+00:00", "monotonic_ns": 1823102751155, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:58:41.998701+00:00", "monotonic_ns": 1823827038307, "rx": "TOK _"}
+{"utc": "2026-12-08T10:58:42.724562+00:00", "monotonic_ns": 1824552897090, "rx": "TOK status"}
+{"utc": "2026-12-08T10:58:43.450754+00:00", "monotonic_ns": 1825279090670, "rx": "TOK _"}
+{"utc": "2026-12-08T10:58:44.179272+00:00", "monotonic_ns": 1826007611892, "rx": "TOK col"}
+{"utc": "2026-12-08T10:58:44.908029+00:00", "monotonic_ns": 1826736366389, "rx": "TOK me"}
+{"utc": "2026-12-08T10:58:45.638373+00:00", "monotonic_ns": 1827466705243, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:58:46.370316+00:00", "monotonic_ns": 1828198653393, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:58:47.102640+00:00", "monotonic_ns": 1828930976703, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:58:47.835145+00:00", "monotonic_ns": 1829663485241, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:58:48.569156+00:00", "monotonic_ns": 1830397486342, "rx": "TOK col"}
+{"utc": "2026-12-08T10:58:49.304600+00:00", "monotonic_ns": 1831132932833, "rx": "TOK me"}
+{"utc": "2026-12-08T10:58:50.040938+00:00", "monotonic_ns": 1831869270313, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:58:50.778056+00:00", "monotonic_ns": 1832606393078, "rx": "TOK _"}
+{"utc": "2026-12-08T10:58:51.517629+00:00", "monotonic_ns": 1833345958890, "rx": "TOK id"}
+{"utc": "2026-12-08T10:58:52.257670+00:00", "monotonic_ns": 1834086014004, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:58:52.999342+00:00", "monotonic_ns": 1834827679249, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:58:53.742486+00:00", "monotonic_ns": 1835570824037, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:58:54.477058+00:00", "monotonic_ns": 1836305395803, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:58:55.211634+00:00", "monotonic_ns": 1837039967560, "rx": "CONF 0.8626"}
+{"utc": "2026-12-08T10:58:55.214478+00:00", "monotonic_ns": 1837042813094, "rx": "EVT done tokens=24 ms=17545 tps=1.37"}
+{"utc": "2026-12-08T10:58:55.220078+00:00", "monotonic_ns": 1837048407738, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:58:55.227691+00:00", "monotonic_ns": 1837056027639, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:59:05.228104+00:00", "monotonic_ns": 1847056431398, "tx": "Quem inventou o computador?"}
+{"utc": "2026-12-08T10:59:05.248128+00:00", "monotonic_ns": 1847076467680, "rx": "KV_DIAG phase=before_rewind pos=257 tail=13 layers=27 diff_k=27 diff_v=27 diff_ks=27 diff_vs=27 result=DIFF"}
+{"utc": "2026-12-08T10:59:05.260786+00:00", "monotonic_ns": 1847089122102, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:59:05.934366+00:00", "monotonic_ns": 1847762698324, "rx": "EVT reading 1/15"}
+{"utc": "2026-12-08T10:59:06.614877+00:00", "monotonic_ns": 1848443209372, "rx": "EVT reading 2/15"}
+{"utc": "2026-12-08T10:59:07.296955+00:00", "monotonic_ns": 1849125285438, "rx": "EVT reading 3/15"}
+{"utc": "2026-12-08T10:59:07.980094+00:00", "monotonic_ns": 1849808431716, "rx": "EVT reading 4/15"}
+{"utc": "2026-12-08T10:59:08.663749+00:00", "monotonic_ns": 1850492078772, "rx": "EVT reading 5/15"}
+{"utc": "2026-12-08T10:59:09.349201+00:00", "monotonic_ns": 1851177531122, "rx": "EVT reading 6/15"}
+{"utc": "2026-12-08T10:59:10.035959+00:00", "monotonic_ns": 1851864296570, "rx": "EVT reading 7/15"}
+{"utc": "2026-12-08T10:59:10.723227+00:00", "monotonic_ns": 1852551556707, "rx": "EVT reading 8/15"}
+{"utc": "2026-12-08T10:59:11.412083+00:00", "monotonic_ns": 1853240420306, "rx": "EVT reading 9/15"}
+{"utc": "2026-12-08T10:59:12.101644+00:00", "monotonic_ns": 1853929974347, "rx": "EVT reading 10/15"}
+{"utc": "2026-12-08T10:59:12.792500+00:00", "monotonic_ns": 1854620836775, "rx": "EVT reading 11/15"}
+{"utc": "2026-12-08T10:59:13.483540+00:00", "monotonic_ns": 1855311877115, "rx": "EVT reading 12/15"}
+{"utc": "2026-12-08T10:59:14.175990+00:00", "monotonic_ns": 1856004320278, "rx": "EVT reading 13/15"}
+{"utc": "2026-12-08T10:59:14.869826+00:00", "monotonic_ns": 1856698163694, "rx": "EVT reading 14/15"}
+{"utc": "2026-12-08T10:59:15.564311+00:00", "monotonic_ns": 1857392647575, "rx": "EVT reading 15/15"}
+{"utc": "2026-12-08T10:59:15.569292+00:00", "monotonic_ns": 1857397630518, "rx": "EVT prefill tokens=15 ms=10309 tps=1.46 sink=192"}
+{"utc": "2026-12-08T10:59:18.364007+00:00", "monotonic_ns": 1860192344121, "rx": "TOK [{\""}
+{"utc": "2026-12-08T10:59:19.072279+00:00", "monotonic_ns": 1860900609502, "rx": "TOK name"}
+{"utc": "2026-12-08T10:59:19.781023+00:00", "monotonic_ns": 1861609360569, "rx": "TOK \":\""}
+{"utc": "2026-12-08T10:59:20.494137+00:00", "monotonic_ns": 1862322474751, "rx": "TOK cons"}
+{"utc": "2026-12-08T10:59:21.206748+00:00", "monotonic_ns": 1863035078526, "rx": "TOK ult"}
+{"utc": "2026-12-08T10:59:21.920816+00:00", "monotonic_ns": 1863749153432, "rx": "TOK ar"}
+{"utc": "2026-12-08T10:59:22.635726+00:00", "monotonic_ns": 1864464056855, "rx": "TOK _"}
+{"utc": "2026-12-08T10:59:23.352619+00:00", "monotonic_ns": 1865180949457, "rx": "TOK status"}
+{"utc": "2026-12-08T10:59:24.069183+00:00", "monotonic_ns": 1865897513517, "rx": "TOK _"}
+{"utc": "2026-12-08T10:59:24.787813+00:00", "monotonic_ns": 1866616150298, "rx": "TOK col"}
+{"utc": "2026-12-08T10:59:25.507199+00:00", "monotonic_ns": 1867335529113, "rx": "TOK me"}
+{"utc": "2026-12-08T10:59:26.227505+00:00", "monotonic_ns": 1868055834812, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:59:26.949215+00:00", "monotonic_ns": 1868777544691, "rx": "TOK \",\""}
+{"utc": "2026-12-08T10:59:27.672243+00:00", "monotonic_ns": 1869500579918, "rx": "TOK arguments"}
+{"utc": "2026-12-08T10:59:28.394571+00:00", "monotonic_ns": 1870222908648, "rx": "TOK \":{\""}
+{"utc": "2026-12-08T10:59:29.119037+00:00", "monotonic_ns": 1870947366893, "rx": "TOK col"}
+{"utc": "2026-12-08T10:59:29.844711+00:00", "monotonic_ns": 1871673048523, "rx": "TOK me"}
+{"utc": "2026-12-08T10:59:30.571207+00:00", "monotonic_ns": 1872399541385, "rx": "TOK ia"}
+{"utc": "2026-12-08T10:59:31.299150+00:00", "monotonic_ns": 1873127481307, "rx": "TOK _"}
+{"utc": "2026-12-08T10:59:32.028492+00:00", "monotonic_ns": 1873856836055, "rx": "TOK id"}
+{"utc": "2026-12-08T10:59:32.759011+00:00", "monotonic_ns": 1874587341408, "rx": "TOK \":"}
+{"utc": "2026-12-08T10:59:33.491414+00:00", "monotonic_ns": 1875319751730, "rx": "TOK 1"}
+{"utc": "2026-12-08T10:59:34.224511+00:00", "monotonic_ns": 1876052841116, "rx": "TOK }}]"}
+{"utc": "2026-12-08T10:59:34.950086+00:00", "monotonic_ns": 1876778416722, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T10:59:35.675957+00:00", "monotonic_ns": 1877504289835, "rx": "CONF 0.5813"}
+{"utc": "2026-12-08T10:59:35.678841+00:00", "monotonic_ns": 1877507171190, "rx": "EVT done tokens=24 ms=17315 tps=1.39"}
+{"utc": "2026-12-08T10:59:35.684446+00:00", "monotonic_ns": 1877512776102, "rx": "ACT consultar_status_colmeia colmeia_id=1 simulated=1"}
+{"utc": "2026-12-08T10:59:35.692202+00:00", "monotonic_ns": 1877520540377, "rx": "RESULT status colmeia_id=1 peso_kg=25.4 temperatura_c=34.2 umidade_pct=65.0 simulated=1"}
+{"utc": "2026-12-08T10:59:45.692771+00:00", "monotonic_ns": 1887521097270, "tx": "Qual a previsão de chuva para sábado?"}
+{"utc": "2026-12-08T10:59:45.717202+00:00", "monotonic_ns": 1887545531951, "rx": "KV_DIAG phase=before_rewind pos=248 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:59:45.730783+00:00", "monotonic_ns": 1887559122562, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T10:59:46.404051+00:00", "monotonic_ns": 1888232385480, "rx": "EVT reading 1/24"}
+{"utc": "2026-12-08T10:59:47.085819+00:00", "monotonic_ns": 1888914156358, "rx": "EVT reading 2/24"}
+{"utc": "2026-12-08T10:59:47.767904+00:00", "monotonic_ns": 1889596241480, "rx": "EVT reading 3/24"}
+{"utc": "2026-12-08T10:59:48.450964+00:00", "monotonic_ns": 1890279292050, "rx": "EVT reading 4/24"}
+{"utc": "2026-12-08T10:59:49.135052+00:00", "monotonic_ns": 1890963389044, "rx": "EVT reading 5/24"}
+{"utc": "2026-12-08T10:59:49.819819+00:00", "monotonic_ns": 1891648156448, "rx": "EVT reading 6/24"}
+{"utc": "2026-12-08T10:59:50.506285+00:00", "monotonic_ns": 1892334622090, "rx": "EVT reading 7/24"}
+{"utc": "2026-12-08T10:59:51.194212+00:00", "monotonic_ns": 1893022541700, "rx": "EVT reading 8/24"}
+{"utc": "2026-12-08T10:59:51.882772+00:00", "monotonic_ns": 1893711103931, "rx": "EVT reading 9/24"}
+{"utc": "2026-12-08T10:59:52.572752+00:00", "monotonic_ns": 1894401089706, "rx": "EVT reading 10/24"}
+{"utc": "2026-12-08T10:59:53.263551+00:00", "monotonic_ns": 1895091888775, "rx": "EVT reading 11/24"}
+{"utc": "2026-12-08T10:59:53.954499+00:00", "monotonic_ns": 1895782833103, "rx": "EVT reading 12/24"}
+{"utc": "2026-12-08T10:59:54.647694+00:00", "monotonic_ns": 1896476030813, "rx": "EVT reading 13/24"}
+{"utc": "2026-12-08T10:59:55.341381+00:00", "monotonic_ns": 1897169718429, "rx": "EVT reading 14/24"}
+{"utc": "2026-12-08T10:59:56.036368+00:00", "monotonic_ns": 1897864705520, "rx": "EVT reading 15/24"}
+{"utc": "2026-12-08T10:59:56.732717+00:00", "monotonic_ns": 1898561045758, "rx": "EVT reading 16/24"}
+{"utc": "2026-12-08T10:59:57.429804+00:00", "monotonic_ns": 1899258141239, "rx": "EVT reading 17/24"}
+{"utc": "2026-12-08T10:59:58.128153+00:00", "monotonic_ns": 1899956490861, "rx": "EVT reading 18/24"}
+{"utc": "2026-12-08T10:59:58.827852+00:00", "monotonic_ns": 1900656189598, "rx": "EVT reading 19/24"}
+{"utc": "2026-12-08T10:59:59.528251+00:00", "monotonic_ns": 1901356580752, "rx": "EVT reading 20/24"}
+{"utc": "2026-12-08T11:00:00.229145+00:00", "monotonic_ns": 1902057482366, "rx": "EVT reading 21/24"}
+{"utc": "2026-12-08T11:00:00.931283+00:00", "monotonic_ns": 1902759619977, "rx": "EVT reading 22/24"}
+{"utc": "2026-12-08T11:00:01.634354+00:00", "monotonic_ns": 1903462684132, "rx": "EVT reading 23/24"}
+{"utc": "2026-12-08T11:00:02.338513+00:00", "monotonic_ns": 1904166842990, "rx": "EVT reading 24/24"}
+{"utc": "2026-12-08T11:00:02.343815+00:00", "monotonic_ns": 1904172145331, "rx": "EVT prefill tokens=24 ms=16612 tps=1.44 sink=192"}
+{"utc": "2026-12-08T11:00:05.177076+00:00", "monotonic_ns": 1907005414409, "rx": "TOK ["}
+{"utc": "2026-12-08T11:00:05.894905+00:00", "monotonic_ns": 1907723235467, "rx": "TOK ]"}
+{"utc": "2026-12-08T11:00:06.607317+00:00", "monotonic_ns": 1908435647400, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T11:00:07.320770+00:00", "monotonic_ns": 1909149101715, "rx": "CONF 0.9077"}
+{"utc": "2026-12-08T11:00:07.323368+00:00", "monotonic_ns": 1909151698450, "rx": "EVT done tokens=3 ms=2150 tps=1.40"}
+{"utc": "2026-12-08T11:00:07.326371+00:00", "monotonic_ns": 1909154701801, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T11:00:07.326428+00:00", "monotonic_ns": 1909154754358, "rx": "ACT none"}
+{"utc": "2026-12-08T11:00:17.327181+00:00", "monotonic_ns": 1919155508808, "tx": "Calcule a produção anual de mel."}
+{"utc": "2026-12-08T11:00:17.356594+00:00", "monotonic_ns": 1919184925046, "rx": "KV_DIAG phase=before_rewind pos=236 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T11:00:17.369890+00:00", "monotonic_ns": 1919198225067, "rx": "KV_DIAG phase=after_rewind pos=205 tail=13 layers=27 diff_k=0 diff_v=0 diff_ks=0 diff_vs=0 result=PASS"}
+{"utc": "2026-12-08T11:00:18.043345+00:00", "monotonic_ns": 1919871682889, "rx": "EVT reading 1/22"}
+{"utc": "2026-12-08T11:00:18.724051+00:00", "monotonic_ns": 1920552389229, "rx": "EVT reading 2/22"}
+{"utc": "2026-12-08T11:00:19.405914+00:00", "monotonic_ns": 1921234252900, "rx": "EVT reading 3/22"}
+{"utc": "2026-12-08T11:00:20.088508+00:00", "monotonic_ns": 1921916838222, "rx": "EVT reading 4/22"}
+{"utc": "2026-12-08T11:00:20.772869+00:00", "monotonic_ns": 1922601206735, "rx": "EVT reading 5/22"}
+{"utc": "2026-12-08T11:00:21.458194+00:00", "monotonic_ns": 1923286526396, "rx": "EVT reading 6/22"}
+{"utc": "2026-12-08T11:00:22.144568+00:00", "monotonic_ns": 1923972901556, "rx": "EVT reading 7/22"}
+{"utc": "2026-12-08T11:00:22.831779+00:00", "monotonic_ns": 1924660112116, "rx": "EVT reading 8/22"}
+{"utc": "2026-12-08T11:00:23.521138+00:00", "monotonic_ns": 1925349478379, "rx": "EVT reading 9/22"}
+{"utc": "2026-12-08T11:00:24.210593+00:00", "monotonic_ns": 1926038933651, "rx": "EVT reading 10/22"}
+{"utc": "2026-12-08T11:00:24.902186+00:00", "monotonic_ns": 1926730526375, "rx": "EVT reading 11/22"}
+{"utc": "2026-12-08T11:00:25.594099+00:00", "monotonic_ns": 1927422439864, "rx": "EVT reading 12/22"}
+{"utc": "2026-12-08T11:00:26.287143+00:00", "monotonic_ns": 1928115483155, "rx": "EVT reading 13/22"}
+{"utc": "2026-12-08T11:00:26.981046+00:00", "monotonic_ns": 1928809387092, "rx": "EVT reading 14/22"}
+{"utc": "2026-12-08T11:00:27.676226+00:00", "monotonic_ns": 1929504567545, "rx": "EVT reading 15/22"}
+{"utc": "2026-12-08T11:00:28.371917+00:00", "monotonic_ns": 1930200249783, "rx": "EVT reading 16/22"}
+{"utc": "2026-12-08T11:00:29.069352+00:00", "monotonic_ns": 1930897685185, "rx": "EVT reading 17/22"}
+{"utc": "2026-12-08T11:00:29.767402+00:00", "monotonic_ns": 1931595742551, "rx": "EVT reading 18/22"}
+{"utc": "2026-12-08T11:00:30.466592+00:00", "monotonic_ns": 1932294932227, "rx": "EVT reading 19/22"}
+{"utc": "2026-12-08T11:00:31.166484+00:00", "monotonic_ns": 1932994824736, "rx": "EVT reading 20/22"}
+{"utc": "2026-12-08T11:00:31.867368+00:00", "monotonic_ns": 1933695704195, "rx": "EVT reading 21/22"}
+{"utc": "2026-12-08T11:00:32.568844+00:00", "monotonic_ns": 1934397179583, "rx": "EVT reading 22/22"}
+{"utc": "2026-12-08T11:00:32.573759+00:00", "monotonic_ns": 1934402097780, "rx": "EVT prefill tokens=22 ms=15203 tps=1.45 sink=192"}
+{"utc": "2026-12-08T11:00:35.399208+00:00", "monotonic_ns": 1937227547675, "rx": "TOK ["}
+{"utc": "2026-12-08T11:00:36.115722+00:00", "monotonic_ns": 1937944055431, "rx": "TOK ]"}
+{"utc": "2026-12-08T11:00:36.826004+00:00", "monotonic_ns": 1938654341739, "rx": "TOK </tool_call>"}
+{"utc": "2026-12-08T11:00:37.536972+00:00", "monotonic_ns": 1939365316839, "rx": "CONF 0.9390"}
+{"utc": "2026-12-08T11:00:37.539643+00:00", "monotonic_ns": 1939367983585, "rx": "EVT done tokens=3 ms=2143 tps=1.40"}
+{"utc": "2026-12-08T11:00:37.542268+00:00", "monotonic_ns": 1939370614279, "rx": "ERR invalid_or_incomplete_tool_call"}
+{"utc": "2026-12-08T11:00:37.542450+00:00", "monotonic_ns": 1939370779106, "rx": "ACT none"}

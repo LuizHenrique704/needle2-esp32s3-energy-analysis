@@ -1,0 +1,11 @@
+{"utc": "2026-12-07T10:35:21.467672+00:00", "monotonic_ns": 340016492314, "tx": "!think 0"}
+{"utc": "2026-12-07T10:35:21.468073+00:00", "monotonic_ns": 340016886297, "rx": "EVT priming 24/205  12%  elapsed=11s  eta=86s"}
+{"utc": "2026-12-07T10:35:24.620042+00:00", "monotonic_ns": 343168865914, "rx": "EVT priming 32/205  16%  elapsed=15s  eta=82s"}
+{"utc": "2026-12-07T10:35:28.534673+00:00", "monotonic_ns": 347083493268, "rx": "EVT priming 40/205  20%  elapsed=19s  eta=79s"}
+{"utc": "2026-12-07T10:35:32.501145+00:00", "monotonic_ns": 351049964561, "rx": "EVT priming 48/205  23%  elapsed=23s  eta=76s"}
+{"utc": "2026-12-07T10:35:36.520287+00:00", "monotonic_ns": 355069107465, "rx": "EVT priming 56/205  27%  elapsed=27s  eta=72s"}
+{"utc": "2026-12-07T10:35:40.595832+00:00", "monotonic_ns": 359144652479, "rx": "EVT priming 64/205  31%  elapsed=31s  eta=69s"}
+{"utc": "2026-12-07T10:35:44.730037+00:00", "monotonic_ns": 363278860939, "rx": "EVT priming 72/205  35%  elapsed=35s  eta=65s"}
+{"utc": "2026-12-07T10:35:48.918789+00:00", "monotonic_ns": 367467611946, "rx": "EVT priming 80/205  39%  elapsed=39s  eta=62s"}
+{"utc": "2026-12-07T10:35:53.169722+00:00", "monotonic_ns": 371718542173, "rx": "EVT priming 88/205  43%  elapsed=44s  eta=58s"}
+{"utc": "2026-12-07T10:35:57.480643+00:00", "monotonic_ns": 376029456566, "rx": "EVT priming 96/205  47%  elapsed=48s  eta=55s"}

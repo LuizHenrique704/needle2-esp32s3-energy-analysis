@@ -1,0 +1,99 @@
+{"utc": "2026-12-04T10:51:49.365549+00:00", "monotonic_ns": 184625363015, "tx": "!think 0"}
+{"utc": "2026-12-04T10:51:49.365966+00:00", "monotonic_ns": 184625780558, "rx": "ESP-ROM:esp32s3-20210327"}
+{"utc": "2026-12-04T10:51:49.366185+00:00", "monotonic_ns": 184625996308, "rx": "Build:Mar 27 2021"}
+{"utc": "2026-12-04T10:51:49.366675+00:00", "monotonic_ns": 184626486602, "rx": "rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)"}
+{"utc": "2026-12-04T10:51:49.366815+00:00", "monotonic_ns": 184626626885, "rx": "SPIWP:0xee"}
+{"utc": "2026-12-04T10:51:49.367055+00:00", "monotonic_ns": 184626866051, "rx": "mode:DIO, clock div:1"}
+{"utc": "2026-12-04T10:51:49.367354+00:00", "monotonic_ns": 184627164893, "rx": "load:0x3fce2820,len:0x1710"}
+{"utc": "2026-12-04T10:51:49.367619+00:00", "monotonic_ns": 184627430015, "rx": "load:0x403c8700,len:0xec0"}
+{"utc": "2026-12-04T10:51:49.367873+00:00", "monotonic_ns": 184627683547, "rx": "load:0x403cb700,len:0x31d4"}
+{"utc": "2026-12-04T10:51:49.368043+00:00", "monotonic_ns": 184627853968, "rx": "entry 0x403c894c"}
+{"utc": "2026-12-04T10:51:49.368472+00:00", "monotonic_ns": 184628283037, "rx": "I (25) boot: ESP-IDF v5.5 2nd stage bootloader"}
+{"utc": "2026-12-04T10:51:49.368866+00:00", "monotonic_ns": 184628675978, "rx": "I (25) boot: compile time Nov 30 2026 10:50:59"}
+{"utc": "2026-12-04T10:51:49.369152+00:00", "monotonic_ns": 184628962608, "rx": "I (25) boot: Multicore bootloader"}
+{"utc": "2026-12-04T10:51:49.369439+00:00", "monotonic_ns": 184629249335, "rx": "I (25) boot: chip revision: v0.2"}
+{"utc": "2026-12-04T10:51:49.369753+00:00", "monotonic_ns": 184629562979, "rx": "I (28) boot: efuse block revision: v1.4"}
+{"utc": "2026-12-04T10:51:49.370120+00:00", "monotonic_ns": 184629930346, "rx": "I (31) qio_mode: Enabling default flash chip QIO"}
+{"utc": "2026-12-04T10:51:49.370458+00:00", "monotonic_ns": 184630267778, "rx": "I (36) boot.esp32s3: Boot SPI Speed : 80MHz"}
+{"utc": "2026-12-04T10:51:49.370761+00:00", "monotonic_ns": 184630570887, "rx": "I (40) boot.esp32s3: SPI Mode       : QIO"}
+{"utc": "2026-12-04T10:51:49.371065+00:00", "monotonic_ns": 184630874472, "rx": "I (43) boot.esp32s3: SPI Flash Size : 16MB"}
+{"utc": "2026-12-04T10:51:49.371418+00:00", "monotonic_ns": 184631228300, "rx": "I (47) boot: Enabling RNG early entropy source..."}
+{"utc": "2026-12-04T10:51:49.371632+00:00", "monotonic_ns": 184631441412, "rx": "I (52) boot: Partition Table:"}
+{"utc": "2026-12-04T10:51:49.372092+00:00", "monotonic_ns": 184631901809, "rx": "I (54) boot: ## Label            Usage          Type ST Offset   Length"}
+{"utc": "2026-12-04T10:51:49.372803+00:00", "monotonic_ns": 184632613118, "rx": "I (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000"}
+{"utc": "2026-12-04T10:51:49.373428+00:00", "monotonic_ns": 184633237432, "rx": "I (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000"}
+{"utc": "2026-12-04T10:51:49.374039+00:00", "monotonic_ns": 184633848212, "rx": "I (74) boot:  2 factory          factory app      00 00 00010000 00200000"}
+{"utc": "2026-12-04T10:51:49.374572+00:00", "monotonic_ns": 184634381349, "rx": "I (80) boot:  3 model            Unknown data     01 40 00210000 00d20000"}
+{"utc": "2026-12-04T10:51:49.374756+00:00", "monotonic_ns": 184634565128, "rx": "I (87) boot: End of partition table"}
+{"utc": "2026-12-04T10:51:49.375249+00:00", "monotonic_ns": 184635058371, "rx": "I (90) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0b4b4h ( 46260) map"}
+{"utc": "2026-12-04T10:51:49.375740+00:00", "monotonic_ns": 184635548789, "rx": "I (104) esp_image: segment 1: paddr=0001b4dc vaddr=3fc97500 size=02e68h ( 11880) load"}
+{"utc": "2026-12-04T10:51:49.376055+00:00", "monotonic_ns": 184635863383, "rx": "I (107) esp_image: segment 2: paddr=0001e34c vaddr=40378000 size=01ccch (  7372) load"}
+{"utc": "2026-12-04T10:51:49.376353+00:00", "monotonic_ns": 184636161011, "rx": "I (114) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=233a0h (144288) map"}
+{"utc": "2026-12-04T10:51:49.376644+00:00", "monotonic_ns": 184636451932, "rx": "I (141) esp_image: segment 4: paddr=000433c8 vaddr=40379ccc size=0d7b8h ( 55224) load"}
+{"utc": "2026-12-04T10:51:49.376910+00:00", "monotonic_ns": 184636718583, "rx": "I (152) esp_image: segment 5: paddr=00050b88 vaddr=600fe000 size=00020h (    32) load"}
+{"utc": "2026-12-04T10:51:49.377087+00:00", "monotonic_ns": 184636895172, "rx": "I (158) boot: Loaded app from partition at offset 0x10000"}
+{"utc": "2026-12-04T10:51:49.377243+00:00", "monotonic_ns": 184637051589, "rx": "I (159) boot: Disabling RNG early entropy source..."}
+{"utc": "2026-12-04T10:51:49.377380+00:00", "monotonic_ns": 184637188014, "rx": "I (170) octal_psram: vendor id    : 0x0d (AP)"}
+{"utc": "2026-12-04T10:51:49.377540+00:00", "monotonic_ns": 184637348322, "rx": "I (170) octal_psram: dev id       : 0x02 (generation 3)"}
+{"utc": "2026-12-04T10:51:49.377678+00:00", "monotonic_ns": 184637485571, "rx": "I (170) octal_psram: density      : 0x03 (64 Mbit)"}
+{"utc": "2026-12-04T10:51:49.377802+00:00", "monotonic_ns": 184637609924, "rx": "I (172) octal_psram: good-die     : 0x01 (Pass)"}
+{"utc": "2026-12-04T10:51:49.377927+00:00", "monotonic_ns": 184637735102, "rx": "I (177) octal_psram: Latency      : 0x01 (Fixed)"}
+{"utc": "2026-12-04T10:51:49.378043+00:00", "monotonic_ns": 184637851135, "rx": "I (181) octal_psram: VCC          : 0x01 (3V)"}
+{"utc": "2026-12-04T10:51:49.378178+00:00", "monotonic_ns": 184637986477, "rx": "I (185) octal_psram: SRF          : 0x01 (Fast Refresh)"}
+{"utc": "2026-12-04T10:51:49.378311+00:00", "monotonic_ns": 184638118936, "rx": "I (190) octal_psram: BurstType    : 0x01 (Hybrid Wrap)"}
+{"utc": "2026-12-04T10:51:49.378431+00:00", "monotonic_ns": 184638239408, "rx": "I (195) octal_psram: BurstLen     : 0x01 (32 Byte)"}
+{"utc": "2026-12-04T10:51:49.378570+00:00", "monotonic_ns": 184638377576, "rx": "I (199) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)"}
+{"utc": "2026-12-04T10:51:49.378682+00:00", "monotonic_ns": 184638490373, "rx": "I (205) octal_psram: DriveStrength: 0x00 (1/1)"}
+{"utc": "2026-12-04T10:51:49.378803+00:00", "monotonic_ns": 184638610953, "rx": "I (209) MSPI Timing: PSRAM timing tuning index: 4"}
+{"utc": "2026-12-04T10:51:49.378905+00:00", "monotonic_ns": 184638713268, "rx": "I (213) esp_psram: Found 8MB PSRAM device"}
+{"utc": "2026-12-04T10:51:49.378985+00:00", "monotonic_ns": 184638792805, "rx": "I (217) esp_psram: Speed: 80MHz"}
+{"utc": "2026-12-04T10:51:49.379066+00:00", "monotonic_ns": 184638874265, "rx": "I (220) cpu_start: Multicore app"}
+{"utc": "2026-12-04T10:51:49.379169+00:00", "monotonic_ns": 184638977173, "rx": "I (505) esp_psram: SPI SRAM memory test OK"}
+{"utc": "2026-12-04T10:51:49.379277+00:00", "monotonic_ns": 184639084584, "rx": "I (513) cpu_start: Pro cpu start user code"}
+{"utc": "2026-12-04T10:51:49.379378+00:00", "monotonic_ns": 184639185986, "rx": "I (513) cpu_start: cpu freq: 240000000 Hz"}
+{"utc": "2026-12-04T10:51:49.379480+00:00", "monotonic_ns": 184639288182, "rx": "I (513) app_init: Application information:"}
+{"utc": "2026-12-04T10:51:49.379594+00:00", "monotonic_ns": 184639402192, "rx": "I (513) app_init: Project name:     needle_demo"}
+{"utc": "2026-12-04T10:51:49.379700+00:00", "monotonic_ns": 184639507613, "rx": "I (518) app_init: App version:      8d0d2fc"}
+{"utc": "2026-12-04T10:51:49.379834+00:00", "monotonic_ns": 184639641836, "rx": "I (522) app_init: Compile time:     Nov 30 2026 10:50:54"}
+{"utc": "2026-12-04T10:51:49.379950+00:00", "monotonic_ns": 184639758143, "rx": "I (527) app_init: ELF file SHA256:  725bb9f11..."}
+{"utc": "2026-12-04T10:51:49.380049+00:00", "monotonic_ns": 184639857118, "rx": "I (531) app_init: ESP-IDF:          v5.5"}
+{"utc": "2026-12-04T10:51:49.380152+00:00", "monotonic_ns": 184639959658, "rx": "I (535) efuse_init: Min chip rev:     v0.0"}
+{"utc": "2026-12-04T10:51:49.380264+00:00", "monotonic_ns": 184640071544, "rx": "I (538) efuse_init: Max chip rev:     v0.99 "}
+{"utc": "2026-12-04T10:51:49.380367+00:00", "monotonic_ns": 184640175007, "rx": "I (542) efuse_init: Chip rev:         v0.2"}
+{"utc": "2026-12-04T10:51:49.380532+00:00", "monotonic_ns": 184640339922, "rx": "I (546) heap_init: Initializing. RAM available for dynamic allocation:"}
+{"utc": "2026-12-04T10:51:49.380673+00:00", "monotonic_ns": 184640481064, "rx": "I (552) heap_init: At 3FCAEEC0 len 0003A850 (234 KiB): RAM"}
+{"utc": "2026-12-04T10:51:49.380812+00:00", "monotonic_ns": 184640620399, "rx": "I (558) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM"}
+{"utc": "2026-12-04T10:51:49.380953+00:00", "monotonic_ns": 184640760928, "rx": "I (563) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM"}
+{"utc": "2026-12-04T10:51:49.381124+00:00", "monotonic_ns": 184640931698, "rx": "I (568) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator"}
+{"utc": "2026-12-04T10:51:49.381222+00:00", "monotonic_ns": 184641030062, "rx": "I (575) spi_flash: detected chip: boya"}
+{"utc": "2026-12-04T10:51:49.381303+00:00", "monotonic_ns": 184641110621, "rx": "I (578) spi_flash: flash io: qio"}
+{"utc": "2026-12-04T10:51:49.381465+00:00", "monotonic_ns": 184641272873, "rx": "I (581) sleep_gpio: Configure to isolate all GPIO pins in sleep state"}
+{"utc": "2026-12-04T10:51:49.381640+00:00", "monotonic_ns": 184641447871, "rx": "I (587) sleep_gpio: Enable automatic switching of GPIO sleep configuration"}
+{"utc": "2026-12-04T10:51:49.381725+00:00", "monotonic_ns": 184641532929, "rx": "I (594) main_task: Started on CPU0"}
+{"utc": "2026-12-04T10:51:49.381930+00:00", "monotonic_ns": 184641737739, "rx": "I (618) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations"}
+{"utc": "2026-12-04T10:51:49.382028+00:00", "monotonic_ns": 184641836389, "rx": "I (618) main_task: Calling app_main()"}
+{"utc": "2026-12-04T10:51:49.382210+00:00", "monotonic_ns": 184642018396, "rx": "EVT mapped partition=13762560 bytes at 0x3c840000"}
+{"utc": "2026-12-04T10:51:49.382518+00:00", "monotonic_ns": 184642325914, "rx": "EVT ready model=needle2 layers=27 d_model=512 vocab=8192 window=256 tools=3 psram_free=4337212 internal_free=134979"}
+{"utc": "2026-12-04T10:51:49.382689+00:00", "monotonic_ns": 184642497009, "rx": "EVT priming tokens=205 (one-time; every later request reuses this)"}
+{"utc": "2026-12-04T10:51:52.903776+00:00", "monotonic_ns": 188163598500, "rx": "EVT priming 8/205  4%  elapsed=4s  eta=94s"}
+{"utc": "2026-12-04T10:51:56.651342+00:00", "monotonic_ns": 191911173784, "rx": "EVT priming 16/205  8%  elapsed=8s  eta=89s"}
+{"utc": "2026-12-04T10:52:00.453495+00:00", "monotonic_ns": 195713308448, "rx": "EVT priming 24/205  12%  elapsed=11s  eta=86s"}
+{"utc": "2026-12-04T10:52:04.310588+00:00", "monotonic_ns": 199570416974, "rx": "EVT priming 32/205  16%  elapsed=15s  eta=82s"}
+{"utc": "2026-12-04T10:52:08.222103+00:00", "monotonic_ns": 203481939965, "rx": "EVT priming 40/205  20%  elapsed=19s  eta=79s"}
+{"utc": "2026-12-04T10:52:12.185372+00:00", "monotonic_ns": 207445184497, "rx": "EVT priming 48/205  23%  elapsed=23s  eta=76s"}
+{"utc": "2026-12-04T10:52:16.203348+00:00", "monotonic_ns": 211463162491, "rx": "EVT priming 56/205  27%  elapsed=27s  eta=72s"}
+{"utc": "2026-12-04T10:52:20.276511+00:00", "monotonic_ns": 215536349661, "rx": "EVT priming 64/205  31%  elapsed=31s  eta=69s"}
+{"utc": "2026-12-04T10:52:24.409373+00:00", "monotonic_ns": 219669200128, "rx": "EVT priming 72/205  35%  elapsed=35s  eta=65s"}
+{"utc": "2026-12-04T10:52:28.597066+00:00", "monotonic_ns": 223856886551, "rx": "EVT priming 80/205  39%  elapsed=39s  eta=62s"}
+{"utc": "2026-12-04T10:52:32.846503+00:00", "monotonic_ns": 228106319121, "rx": "EVT priming 88/205  43%  elapsed=44s  eta=58s"}
+{"utc": "2026-12-04T10:52:37.155464+00:00", "monotonic_ns": 232415284917, "rx": "EVT priming 96/205  47%  elapsed=48s  eta=55s"}
+{"utc": "2026-12-04T10:52:41.527405+00:00", "monotonic_ns": 236787224238, "rx": "EVT priming 104/205  51%  elapsed=52s  eta=51s"}
+{"utc": "2026-12-04T10:52:45.959731+00:00", "monotonic_ns": 241219569610, "rx": "EVT priming 112/205  55%  elapsed=57s  eta=47s"}
+{"utc": "2026-12-04T10:52:50.456185+00:00", "monotonic_ns": 245716027858, "rx": "EVT priming 120/205  59%  elapsed=61s  eta=43s"}
+{"utc": "2026-12-04T10:52:55.018707+00:00", "monotonic_ns": 250278548087, "rx": "EVT priming 128/205  62%  elapsed=66s  eta=40s"}
+{"utc": "2026-12-04T10:52:59.653795+00:00", "monotonic_ns": 254913626084, "rx": "EVT priming 136/205  66%  elapsed=71s  eta=36s"}
+{"utc": "2026-12-04T10:53:04.381045+00:00", "monotonic_ns": 259640857477, "rx": "EVT priming 144/205  70%  elapsed=75s  eta=32s"}
+{"utc": "2026-12-04T10:53:09.198934+00:00", "monotonic_ns": 264458773226, "rx": "EVT priming 152/205  74%  elapsed=80s  eta=28s"}
+{"utc": "2026-12-04T10:53:14.104510+00:00", "monotonic_ns": 269364350909, "rx": "EVT priming 160/205  78%  elapsed=85s  eta=24s"}
+{"utc": "2026-12-04T10:53:19.104140+00:00", "monotonic_ns": 274363967757, "rx": "EVT priming 168/205  82%  elapsed=90s  eta=20s"}
+{"utc": "2026-12-04T10:53:24.190865+00:00", "monotonic_ns": 279450692822, "rx": "EVT priming 176/205  86%  elapsed=95s  eta=16s"}
